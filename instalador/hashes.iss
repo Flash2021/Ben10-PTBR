@@ -4,7 +4,7 @@ begin
   Pacote[0] := 'resources.assets';
   Rel[0] := 'Ben10_Data\resources.assets';
   HOrig[0] := '70b9df1d794740b6f54fdde94a8835d95a517d92';
-  HTrad[0] := 'f9a42d8fb16b44c0aca50cbae49679b87a91a64b';
+  HTrad[0] := 'c99f9bfc8dd6b30fd4982a023bb55d0c2811bc22';
   Pacote[1] := 'sharedassets5.assets';
   Rel[1] := 'Ben10_Data\sharedassets5.assets';
   HOrig[1] := '22b450d66b0222a5752f824d2ae3fb4adafed408';
