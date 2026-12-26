@@ -1,0 +1,150 @@
+Wildvine_CombatStart_01	Você vai levar uma poda desta cerca-viva.
+Wildvine_CombatStart_02	Relaxa… você vai criar raízes comigo.
+Wildvine_CombatStart_03	O negócio vai ficar espinhoso…
+Wildvine_CombatEnd_01	Você caiu numa emboscada no mato.
+Wildvine_CombatEnd_02	Plantando sementes de dor.
+Wildvine_CombatEnd_03	…e é por isso que todo mundo torce pra mim pela raiz.
+Wildvine_Counter_01	Surpresa!
+Wildvine_Counter_02	…e uma pra você!
+Wildvine_Counter_03	Toma de volta!
+Wildvine_Block_01	Quase…
+Wildvine_Block_02	Por pouco…
+Wildvine_Block_03	Vi isso a quilômetros…
+Wildvine_IsHit_06	Cuidado com a casca!
+Wildvine_IsHit_07	Para com isso!
+Wildvine_IsHit_08	Ai!
+Wildvine_IsHit_09	Credo!
+Wildvine_IsHit_10	Argh!
+Wildvine_UltReady_01	Hora do Supremo!
+Wildvine_UltReady_02	Pronto pra virar Supremo!
+Wildvine_UltReady_03	Supremo carregado e pronto!
+Wildvine_UltUse_01	Quer dar uma voltinha?
+Wildvine_UltUse_02	Relaxa… vai dar cipó-certo!
+Wildvine_UltUse_03	Isso acaba num segundo…
+Wildvine_FinalHit_01	Faz que nem árvore no outono… e cai fora.
+Wildvine_FinalHit_02	Minha casca é tão dura quanto a minha mordida.
+Wildvine_FinalHit_03	E pronto.
+Wildvine_CombatAbility_01	Lá vou eu!
+Wildvine_CombatAbility_02	Vou te levar pra dar uma volta.
+Wildvine_CombatAbility_03	Isso vai arder um pouco...
+Wildvine_Transform_01	Vamos dar uma volta pelo lado selvagem.
+Wildvine_Transform_02	Acho que é hora de ficar verde.
+Wildvine_Transform_03	Hora de cortar o mal pela raiz…
+Wildvine_NavigationalElement_01	Para frente e para o alto.
+Wildvine_NavigationalElement_02	Hora de escalar.
+Wildvine_NavigationalElement_03	Quem precisa de corda quando é feito de cipó?
+Wildvine_WrongAlienNav_01	Essa não é muito uma situação pro Cipó Selvagem…
+Wildvine_WrongAlienNav_02	Acha mesmo que uma planta dá conta disso?
+Wildvine_WrongAlienNav_03	Isso claramente não é a minha praia…
+Wildvine_CardCollect_01	Essa é das boas!
+Wildvine_HealthCollect_01	Eu estava meio murcho… mas agora estou viçoso!
+Wildvine_HealthCollect_02	Que alívio! Folhas novas!
+Wildvine_HealthCollect_03	Boa! Eu já estava começando a murchar!
+Wildvine_Idle_01	Se eu não me mexer logo, vou criar raiz!
+Wildvine_Idle_02	Se vai me deixar aqui, pelo menos me rega!
+Wildvine_Idle_03	Vou só tentar me camuflar.
+Wildvine_Checkpoint_01	Devo estar indo pelo caminho certo…
+Wildvine_Checkpoint_02	Bom sinal. Seguindo em frente!
+Wildvine_Checkpoint_03	É sempre bom saber que está no rumo certo.
+Wildvine_OmnitrixFritz_03	Às vezes acho que esse relógio me odeia.
+Wildvine_Upgrade_01	Crescendo mais a cada minuto!
+Upgrade_CombatStart_01	Eu sou mais ameaçador do que pareço.
+Upgrade_CombatStart_02	Não vou mentir… isso vai doer.
+Upgrade_CombatStart_03	Quem é o primeiro?
+Upgrade_CombatEnd_01	Rebaixados pelo Ultra-T.
+Upgrade_CombatEnd_02	Vocês nunca tiveram chance.
+Upgrade_CombatEnd_03	Estou numa forma rara.
+Upgrade_Counter_01	Toma essa!
+Upgrade_Counter_02	Surpresa!
+Upgrade_Counter_03	Peguei!
+Upgrade_Block_01	Quase!
+Upgrade_Block_02	Boa tentativa.
+Upgrade_Block_03	Ih… foi por pouco.
+Upgrade_IsHit_06	Para com isso!
+Upgrade_IsHit_07	Ui!
+Upgrade_IsHit_08	Para!
+Upgrade_IsHit_09	Ei!
+Upgrade_IsHit_10	Pelo amor de…
+Upgrade_UltReady_01	Quem está pronto pro Ultra-T Supremo?
+Upgrade_UltReady_02	Supremo pronto!
+Upgrade_UltReady_03	Supremo carregado e pronto pra ação!
+Upgrade_UltUse_01	Estou de olho em vocês!
+Upgrade_UltUse_02	Olho no olho, pessoal!
+Upgrade_UltUse_03	Parece que vocês precisam de uma cirurgia a laser nos olhos...
+Upgrade_FinalHit_01	Você levou um upgrade.
+Upgrade_FinalHit_02	E lá vai você pro chão.
+Upgrade_FinalHit_03	Isso dói mais em mim do que em você. Só que não.
+Upgrade_CombatAbility_01	Estou derretendo!
+Upgrade_CombatAbility_02	Espera só…
+Upgrade_CombatAbility_03	É mais ameaçador do que parece…
+Upgrade_Transform_01	Já passou da hora de um upgrade.
+Upgrade_Transform_02	Alguém precisa de um upgrade?
+Upgrade_Transform_03	Que tal um upgrade?
+Upgrade_NavigationalElement_01	Que tal dar uma voltinha com isso…
+Upgrade_NavigationalElement_02	Uma broca gigante? Isso eu furo… digo, curto.
+Upgrade_NavigationalElement_03	Emoção, arrepio e uma broca de arrepiar!
+Upgrade_WrongAlienNav_01	Não vejo nada aqui precisando de upgrade…
+Upgrade_WrongAlienNav_02	Isso não combina muito com as minhas habilidades.
+Upgrade_WrongAlienNav_03	Não. Foi mal. Numa situação dessas eu sou pior que inútil.
+Upgrade_CardCollect_01	Ótimo! Isso vai dar um upgrade na minha coleção!
+Upgrade_HealthCollect_01	Bem o que eu precisava… um upgrade de saúde!
+Upgrade_HealthCollect_02	Isso dá um upgrade no meu ânimo…
+Upgrade_HealthCollect_03	Já estou me sentindo melhor!
+Upgrade_Idle_01	Hum. Acho que a situação não é tão urgente quanto eu pensava.
+Upgrade_Idle_02	Eeeeeee… ainda estamos aqui.
+Upgrade_Idle_03	Pelo menos tem umas coisas meio interessantes pra olhar…
+Upgrade_Checkpoint_01	Confere! Seguindo em frente…
+Upgrade_Checkpoint_02	Bem no caminho.
+Upgrade_Checkpoint_03	Seguindo em frente…
+Upgrade_OmnitrixFritz_03	Acho que ESSA coisa é que precisa de um upgrade…
+Upgrade_Upgrade_01	Upgrade no Ultra-T. Legal!
+Overflow_CombatStart_01	Vou jogar um balde de água fria no seu humor.
+Overflow_CombatStart_02	Tá esperando a maré subir? Sacou o que eu fiz?
+Overflow_CombatStart_03	Você vai levar um banho.
+Overflow_CombatEnd_01	Você ainda tem muita água pra beber.
+Overflow_CombatEnd_02	Vocês já eram. Foram por água abaixo.
+Overflow_CombatEnd_03	Deixa isso molhar um pouquinho…
+Overflow_Counter_01	Sou surpreendentemente ágil.
+Overflow_Counter_02	Surpresa!
+Overflow_Counter_03	…e uma pra você!
+Overflow_Block_01	Quase.
+Overflow_Block_02	Está chegando perto…
+Overflow_Block_03	Você vai melhorar.
+Overflow_IsHit_06	Puxa!
+Overflow_IsHit_07	Ah, qual é!
+Overflow_IsHit_08	Para com isso!
+Overflow_IsHit_09	Para!
+Overflow_IsHit_10	Ei!
+Overflow_UltReady_01	Supremo cheio e pronto!
+Overflow_UltReady_02	Pronto pro Supremo!
+Overflow_UltReady_03	Supremo pronto.
+Overflow_UltUse_01	Preparem-se pro encharcamento máximo!
+Overflow_UltUse_02	Está meio seco aqui. Deixa que eu resolvo…
+Overflow_UltUse_03	Desculpa se isso respingar um pouco…
+Overflow_FinalHit_01	Desculpa ter jogado água na sua festa.
+Overflow_FinalHit_02	Não sobrou um inimigo seco na casa.
+Overflow_FinalHit_03	Sempre se mantenha hidratado.
+Overflow_CombatAbility_01	Hora de quicar…
+Overflow_CombatAbility_02	Vou dar uma girada.
+Overflow_CombatAbility_03	Pra cima, pra cima… mas sem ir embora.
+Overflow_Transform_01	Hora de fazer onda.
+Overflow_Transform_02	Você vai ficar sem pé!
+Overflow_Transform_03	Isso vai esfriar a sua cabeça.
+Overflow_NavigationalElement_01	Pra cima e por cima!
+Overflow_NavigationalElement_02	Hora de voar!
+Overflow_NavigationalElement_03	Decolagem!
+Overflow_WrongAlienNav_01	Isso não é uma situação que envolve água.
+Overflow_WrongAlienNav_02	Nenhuma quantidade de água vai resolver isso.
+Overflow_WrongAlienNav_03	Às vezes, o serviço pede outro alien.
+Overflow_CardCollect_01	Nunca é demais ter dessas.
+Overflow_HealthCollect_01	Aaah! Refrescante!
+Overflow_HealthCollect_02	Assim é melhor.
+Overflow_HealthCollect_03	Ufa! Achei que eu tinha ido por água abaixo!
+Overflow_Idle_01	Tá esperando o quê? A água baixar?
+Overflow_Idle_02	Tem alguma coisa interessante aqui?
+Overflow_Idle_03	Algum motivo pra gente não estar, sei lá… andando?
+Overflow_Checkpoint_01	Com certeza é o caminho certo.
+Overflow_Checkpoint_02	Ainda no rumo certo.
+Overflow_Checkpoint_03	Acho que é só continuar por onde estamos indo.
+Overflow_OmnitrixFritz_03	Ah, qual é… tomara que eu não tenha molhado o relógio.
+Overflow_Upgrade_01	Ei! Que coisa boa!

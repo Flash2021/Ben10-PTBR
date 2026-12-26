@@ -1,0 +1,1423 @@
+GameName	Ben 10
+UI_FourArms	Four Arms
+UI_Cannonbolt	Cannonbolt
+UI_Wildvine	Wildvine
+UI_Upgrade	Upgrade
+UI_Overflow	Overflow
+UI_GreyMatter	Grey Matter
+UI_Heatblast	Heatblast
+UI_Diamondhead	Diamondhead
+UI_Stinkfly	Stinkfly
+UI_XLR8	XLR8
+UI_Ben	Ben
+UI_Gwen	Gwen
+UI_Max	Max
+UI_Zombozo	Zombozo
+UI_QueenBee	Queen Bee
+UI_WeatherHeadPrime	Weather Head Prime
+UI_Version	PS4_005	##GB:XboxOne_004
+UI_StartGame	Press &StartGame; to start the Game
+UI_OutOfMemory	There is not enough free space on the hard disk drive for saving.
+UI_OutOfMemory_Switch	Your Nintendo Switch(TM) is out of system memory.  (Debug Text)
+UI_SaveGameCorrupted	Data is corrupt. Your previous save file will be overwritten.
+UI_SwitchUsers	Press &SwapAccounts; to Switch Users
+UI_UserSignOutHeader	User Signed Out
+UI_UserSignOutMessage	You have signed out. Please sign in again to play.
+UI_ControllerDisconnectHeader	Wireless Controller Disconnected
+UI_ControllerDisconnectMessage	Your controller has disconnected. Please connect any controller again to play.
+UI_AutosaveMessage	This game uses an autosave feature. \n This icon will be displayed to indicate that the game is saving.
+UI_Loading	Loading Game...
+UI_Continue	Continue
+UI_NewGame	New Game
+UI_Paused	Paused
+UI_Locked	Locked
+UI_AlienBoostPoints	Alien Boost Points
+UI_LevelSelect	Level Select
+UI_LevelNumber	Level {0}
+UI_LevelLocked	Locked	##GB:Level Locked
+UI_Level1_name	The City
+UI_Level2_name	The Funhouse
+UI_Level3_name	The Scrapyard
+UI_Level4_name	The Hive
+UI_Level5_name	The Canyon
+UI_Level6_name	The Tornado
+UI_Jump	Jump
+UI_Counter	Counter
+UI_Dash	Dash
+UI_Dash_2	Dash	##GB:Dash2
+UI_CombatAbility	Alien Ability
+UI_Ultimate	Ultimate
+UI_Move	Move
+UI_Finisher	Finisher
+UI_Attack	Attack
+UI_NavAbility	Navigation Ability
+UI_AlienSelect	Alien Select
+UI_Stinkfly_Glide	Hold to glide
+UI_Resume	Resume
+UI_Settings	Settings
+UI_Boost	Boost
+UI_Quit	Quit
+UI_QuitDesktop	Quit to Desktop
+UI_RestartMission	Restart Mission
+UI_ReturnToCampsite	Return to Campsite
+UI_LevelComplete	Level Complete
+ui_leveltime	Completion Time:
+ui_DamageTaken	Damage Taken:
+ui_HighestCombo	Highest Combo:
+ui_AlienPointsCollected	Total Alien Points Collected:
+ui_bonusAlienPoints	Bonus Alien Points Rewarded:
+UI_SumoCards	Sumo Cards
+UI_AlienUnlocked	Alien Unlocked
+UI_EnemiesRemaining	Enemies Remaining
+UI_Go	GO!
+UI_Alien_Locked	Locked Alien
+UI_Graphics	Graphics
+UI_Sound	Sound
+UI_Gameplay	Gameplay
+UI_Quality	Quality
+UI_Low	Low
+UI_Medium	Medium
+UI_High	High  
+UI_Ultra	Ultra
+UI_Resolution	Resolution
+UI_Windowed	Windowed
+UI_Subtitles	Cutscene Subtitles
+UI_Off	Off
+UI_On	On
+ui_Difficulty	Difficulty
+UI_Easy	Easy
+UI_Normal	Normal
+UI_Hard	Hard
+UI_Language	Language
+UI_English	English
+UI_MasterVol	Master Volume
+UI_MusicVol	Music Volume
+UI_DialogVol	Dialog Volume
+UI_CounterIndicator	Counter Indicator
+UI_EffectsVol	Effects Volume
+UI_Controls	Controls
+UI_Credits	Credits
+UI_ConfirmBoost	Are you sure you want to Boost this alien?
+UI_ConfirmExit	Are you sure you want to quit?
+UI_ConfirmSettings	Do you want to apply these changes?
+UI_ConfirmNewGame	Starting a new game will delete your current progress. Are you sure you want to start a new game?
+UI_ConfirmSkipCutscene	Are you sure you want to skip this cutscene?
+UI_ConfirmExitToCampsite	Do you want to return to the campsite? You lose your current progress in this level.
+UI_Confirm	Confirm
+UI_Confirmation	Confirmation
+UI_Exit	Exit
+UI_Cancel	Cancel
+UI_Yes	Yes
+UI_No	No
+UI_Accept	Accept
+UI_Back	Back
+UI_Enter	Enter
+UI_CombatAbility	Alien Ability Ready
+UI_DefeatEnemies	Knockout {0} Enemies as {1}
+UI_CounterAttacks	Counter {0} Attacks
+UI_UseUltimateAbility	Perform an Ultimate ability as {1}
+UI_UseCombatAbility	Use the alien ability of {1}
+UI_ComboScore	Reach a Combo of {0}
+UI_TakeNoDamage	Take No Damage
+UI_TimedCombat	Knockout All Enemies in under {2} seconds
+UI_ObjectiveComplete	Objective Complete!
+UI_FourArms_Unlocked	Four Arms is now selectable from the Omnitrix	##GB:Four Arms unlocked! Capable of laying the smackdown on any enemy, Four Arms is Ben's most reliable alien form. Time to throw stuff!
+UI_Cannonbolt_Unlocked	Cannonbolt is now selectable from the Omnitrix	##GB:Cannonbolt unlocked! Able to turn into a ball and roll at incredible speeds, Cannonbolt is way more agile than he looks. Take him for a spin!
+UI_Wildvine_Unlocked	Wildvine is now selectable from the Omnitrix	##GB:Wildvine unlocked! Capable of fighting from either short or long range, Wildvine is the most versatile alien in Ben's arsenal. Don't worry; he'll grow on you.
+UI_Upgrade_Unlocked	Upgrade is now selectable from the Omnitrix	##GB:Upgrade unlocked! Is he a liquid, a machine or an alien? The answer is: yes! Fight foes by morphing into liquid or with his deadly eye laser. Time for an upgrade!
+UI_Overflow_Unlocked	Overflow is now selectable from the Omnitrix	##GB:Overflow unlocked! Leap into the fray and fight with liquid blades to put a damper on your enemies' spirits. 
+UI_GreyMatter_Unlocked	Grey Matter is now selectable from the Omnitrix	##GB:Grey Matter unlocked! More of a thinker than a fighter, what he lacks in size he makes up for with a powerful alien laser weapon. What is the mind? Doesn't matter! 
+UI_Heatblast_Unlocked	Heatblast is now selectable from the Omnitrix	##GB:Heatblast unlocked! Naturally light up dark areas and defeat your foes from range by flinging fireballs by the dozen. Time to have a blast!
+UI_Diamondhead_Unlocked	Diamondhead is now selectable from the Omnitrix	##GB:Diamondhead unlocked! Made from living diamond, he's able to transform his arms into swords or shields or even fire shards of diamond as weapons. Time to rock!
+UI_Stinkfly_Unlocked	Stinkfly is now selectable from the Omnitrix	##GB:Stinkfly unlocked! Stinkfly is able to...well, stink and fly. Surprisingly strong and fast, the goo he emits is a deadly weapon. Don't underestimate him!
+UI_XLR8_Unlocked	XLR8 is now selectable from the Omnitrix	##GB:XLR8 unlocked! The fastest living creature, XLR8 is able to move so quickly it seems that time itself has slowed to a crawl. If you want to be the best, you better think fast!
+UI_ComboLevel_2	Crazy Cool!
+UI_ComboLevel_3	Ludicrous!
+UI_ComboLevel_4	TENacious!
+UI_ComboLevel_5	Hero Time!
+UI_FourArms_Boost1_Title	Time to Throw Stuff
+UI_FourArms_Boost2_Title	Stomping Grounds
+UI_FourArms_Boost3_Title	Stun Guns
+UI_FourArms_Boost1_Desc	Enemies take more damage from being thrown
+UI_FourArms_Boost2_Desc	Finisher attacks hurt nearby enemies
+UI_FourArms_Boost3_Desc	Attacks stun enemies
+UI_Cannonbolt_Boost1_Title	Rolling On
+UI_Cannonbolt_Boost2_Title	Down for the Counter
+UI_Cannonbolt_Boost3_Title	Roll Up
+UI_Cannonbolt_Boost1_Desc	Rolling into enemies heals Cannonbolt
+UI_Cannonbolt_Boost2_Desc	Improve counter knockback
+UI_Cannonbolt_Boost3_Desc	Cannonbolt's ability charges more quickly
+UI_Wildvine_Boost1_Title	Leaf me Alone
+UI_Wildvine_Boost2_Title	Releaved of Duty
+UI_Wildvine_Boost3_Title	Tree-mend-us
+UI_Wildvine_Boost1_Desc	Finishers knock nearby enemies away
+UI_Wildvine_Boost2_Desc	Improve counter knockback
+UI_Wildvine_Boost3_Desc	Wildvine's spin attack also heals
+UI_Upgrade_Boost1_Title	Re-energize
+UI_Upgrade_Boost2_Title	Overcharge
+UI_Upgrade_Boost3_Title	The Gathering Storm	##GB:Focused Punch
+UI_Upgrade_Boost1_Desc	Enemies drop Chilli Fries when defeated with a finisher
+UI_Upgrade_Boost2_Desc	Finishers temporarily increase Upgrade's damage
+UI_Upgrade_Boost3_Desc	Upgrade's ability does more damage if it only hits a single enemy
+UI_Overflow_Boost1_Title	Rising Tide
+UI_Overflow_Boost2_Title	Smooth Sailing
+UI_Overflow_Boost3_Title	Typhoon
+UI_Overflow_Boost1_Desc	Counters give a damage boost
+UI_Overflow_Boost2_Desc	Finisher attacks heal Overflow
+UI_Overflow_Boost3_Desc	Overflow's ability charges faster
+UI_GreyMatter_Boost1_Title	Don't mind if I do
+UI_GreyMatter_Boost2_Title	Gotta Bounce	##GB:Dark Matter
+UI_GreyMatter_Boost3_Title	Gravity Sucks
+UI_GreyMatter_Boost1_Desc	Lasers deal more damage for every enemy hit in a single explosion
+UI_GreyMatter_Boost2_Desc	Lasers explosions double in size
+UI_GreyMatter_Boost3_Desc	Grey Matter's alien ability now deals damage
+UI_Heatblast_Boost1_Title	Meet Your Match
+UI_Heatblast_Boost2_Title	Bring the Heat
+UI_Heatblast_Boost3_Title	You're Fired
+UI_Heatblast_Boost1_Desc	Heatblast's ability knocks enemies back further
+UI_Heatblast_Boost2_Desc	Heatblast's fireballs pierce through enemies
+UI_Heatblast_Boost3_Desc	Heatblast's fireballs deal more damage for every enemy they hit
+UI_Diamondhead_Boost1_Title	Under Pressure
+UI_Diamondhead_Boost2_Title	Taken for Granite
+UI_Diamondhead_Boost3_Title	Rock On
+UI_Diamondhead_Boost1_Desc	Enemies are more likely to drop Chilli Fries
+UI_Diamondhead_Boost2_Desc	Attacks heal Diamondhead
+UI_Diamondhead_Boost3_Desc	Diamondhead's ability increases his defense
+UI_Stinkfly_Boost1_Title	Grand Slam
+UI_Stinkfly_Boost2_Title	He Who Dealt It
+UI_Stinkfly_Boost3_Title	Sole Slammer
+UI_Stinkfly_Boost1_Desc	The shockwave from Stinkfly's alien ability gets bigger
+UI_Stinkfly_Boost2_Desc	Counters now stun enemies
+UI_Stinkfly_Boost3_Desc	Stinkfly's drop attack does more damage if it only hits a single enemy
+UI_XLR8_Boost1_Title	In a Flash
+UI_XLR8_Boost2_Title	Keeping Pace
+UI_XLR8_Boost3_Title	Perpetual Motion
+UI_XLR8_Boost1_Desc	Counters stun enemies
+UI_XLR8_Boost2_Desc	Finishers award 5 combo points
+UI_XLR8_Boost3_Desc	Damage increases with combo points
+Ben_CombatStart_01	Uh-oh, here they come!
+Ben_CombatStart_02	Incoming!
+Ben_CombatStart_03	I can take you with ten aliens tied behind my watch!
+Ben_CombatEnd_01	I didn't even need an alien!
+Ben_CombatEnd_02	Skills.
+Ben_CombatEnd_03	Am I good or what?
+Ben_LastChance_01	<Groan> I gotta take it easy…
+Ben_LastChance_02	Ugh…not good!
+Ben_LastChance_03	This is NOT going well.
+Ben_LastChance_04	Okay, I'm starting to…OW!
+Ben_LastChance_05	Is that…<pant>…the best you got?
+Ben_LastChance_06	You're…<pant>…gonna pay for this!
+Ben_LastChance_07	You…ugh…had enough?
+Ben_LastChance_08	This is bad…
+Ben_LastChance_09	This is starting to hurt…
+Ben_LastChance_10	Come on! Quit it already!
+Ben_Counter_01	Ha! Missed me!
+Ben_Counter_02	Too slow!
+Ben_Counter_03	Back atcha!
+Ben_Block_01	Whew! That was close!
+Ben_Block_02	Oof! Didn't see that coming!
+Ben_Block_03	Woah…almost got me!
+Ben_Death_01	This really sucks.
+Ben_Death_02	Aww, man!
+Ben_Death_03	Skills…ugh.
+Ben_IsHit_06	Ow!
+Ben_IsHit_07	Hey!
+Ben_IsHit_08	Quit it!
+Ben_IsHit_09	Enough already!
+Ben_IsHit_10	Ouch!
+Ben_Fritz_01	Huh?
+Ben_Fritz_02	What?
+Ben_Fritz_03	Oh, come on!
+Ben_Fritz_04	Not again!
+Ben_UltReady_01	Ultimate is ready!
+Ben_UltReady_02	Ready to go ultimate!
+Ben_UltReady_03	It's ultimate time!
+Ben_FinalHit_01	And…you're done.
+Ben_FinalHit_02	You just got your butt kicked by a kid!
+Ben_FinalHit_03	Ben one, bad guy zero.
+Ben_NeedAlien_01	Maybe I should try one of my aliens.
+Ben_NeedAlien_02	I think it's ALIEN hero time…
+Ben_NeedAlien_03	Some things are a lot easier when you're an alien…
+Ben_FallRespawn_01	OK, so not that way…
+Ben_FallRespawn_02	That first step's a doozy…
+Ben_FallRespawn_03	Aaaaand…we're back.
+Ben_Checkpoint_01	Looks like I'm going the right way.
+Ben_Checkpoint_02	On course? Check.
+Ben_Checkpoint_03	Definitely on the right track.
+Ben_OmnitrixFritz_01	Aw man, what's going on with this thing?
+Ben_Idle_01	Where are your Sumo Slammer cards when you need 'em?
+Ben_Idle_02	This is fun. Not.
+Ben_Idle_03	If I wanted to do nothing, I'd have stayed in the Rust Bucket…
+Ben_CardCollect_01	Alright! I didn't have this one!
+Ben_HealthCollect_01	I needed that!
+Ben_HealthCollect_02	Phew! That's better!
+Ben_HealthCollect_03	I feel better already!
+Ben_TutoriaFourArmsChange_01	As awesome as I am, fighting as me is lame. I know a way to make this four times as fun!
+Ben_CounterHint_01	Let's see how many counterattacks I can do.
+Ben_BlockHint_01	Wonder how many attacks I can block?
+Ben_ComboHint_01	Start hitting and just don't stop…that's my motto.
+Ben_NoDamageHint_01	I'm not gonna let 'em lay a hand on me!
+Ben_WinFastHint_01	Let's get this over with quick!
+Ben_InspectTent_01	Sure beats spending six months allowance on a new tent.
+Ben_InspectTent_02	Zombozo's not gonna need that tent where he's going.
+Ben_InspectTent_03	I think Grandpa Max'll like that better than his other tent.
+Ben_InspectCamera_01	I could film a wicked action movie with this bad boy…
+Ben_InspectCamera_02	I am SO ready for my close-up…
+Ben_InspectCamera_03	Hey…maybe Ishould start my own talk show! "Ben Tennyson's Alien Force!" Working title.
+Ben_InspectLightningRod_01	Wouldn't want to be too close to that during a storm…
+Ben_InspectLightningRod_02	Most people would think a lightning rod's a weird souvenir. Not me, though.
+Ben_InspectLightningRod_03	We could use this as a tent pole. Or a baseball bat. Or, you know…a lightning rod.
+Ben_InspectGeneric_01	Mmm hmm. Yup.
+Ben_InspectGeneric_02	That's pretty cool. I guess.
+Ben_InspectGeneric_03	You can never have too much stuff.
+Ben_Hello_01	Hey!
+Ben_Hello_02	sup?
+Ben_Hello_03	How's it goin'?
+Ben_Goodbye_01	Later!
+Ben_Goodbye_02	See ya!
+Ben_Goodbye_03	Bye!
+Ben_Yes_01	Yes.
+Ben_Yes_02	Yup!
+Ben_Yes_03	Uh-huh.
+Ben_No_01	No.
+Ben_No_02	Nope!
+Ben_No_03	Uh-uh.
+Fourarms_CombatStart_01	Time to throw stuff!
+Fourarms_CombatStart_02	I'm gonna beat you four ways to Sunday.
+Fourarms_CombatStart_03	Armed to the teeth. My arms…your teeth.
+Fourarms_CombatEnd_01	And that's how it's done!
+Fourarms_CombatEnd_02	There's four where that came from!
+Fourarms_CombatEnd_03	High twenty! Anyone?
+Fourarms_Counter_01	Betcha didn't see that one coming!
+Fourarms_Counter_02	Forewarned is four-armed!
+Fourarms_Counter_03	Back atcha!
+Fourarms_Block_01	Good try!
+Fourarms_Block_02	Missed me!
+Fourarms_Block_03	What else you got?
+Fourarms_IsHit_06	Ouch!
+Fourarms_IsHit_07	Stop that!
+Fourarms_IsHit_08	Hey! That hurts!
+Fourarms_IsHit_09	Aw, man!
+Fourarms_IsHit_10	No fair!
+Fourarms_UltReady_01	Ultimate is ready!
+Fourarms_UltReady_02	Time FOUR ultimate!
+Fourarms_UltReady_03	Ultimate anyone?
+Fourarms_UltUse_01	Ohhh yeah!
+Fourarms_UltUse_02	Heh. This is gonna hurt!
+Fourarms_UltUse_03	Oh, baby!
+Fourarms_FinalHit_01	Do you even lift?
+Fourarms_FinalHit_02	Aaaand…done.
+Fourarms_FinalHit_03	Thanks for playing.
+Fourarms_CombatAbility_01	Come here!
+Fourarms_CombatAbility_02	Let's do this!
+Fourarms_CombatAbility_03	This might sting a little...
+Fourarms_Transform_01	Who's ready for a beatdown?
+Fourarms_Transform_02	Four fists, no waiting!
+Fourarms_Transform_03	Four-armed and dangerous!
+Fourarms_NavigationalElement_01	What's behind door number one?
+Fourarms_NavigationalElement_02	When life closes one door…I rip it off its hinges.
+Fourarms_NavigationalElement_03	Knock, knock! Aw, the heck with it…
+Fourarms_WrongAlienNav_01	This isn't a Fourarms kind of gig…
+Fourarms_WrongAlienNav_02	This isn't exactly my area of expertise.
+Fourarms_WrongAlienNav_03	Hate to admit it, but I'm not the right alien for this job.
+Fourarms_CardCollect_01	Woah! This is a good one!
+Fourarms_HealthCollect_01	Whoa! I could punch for days!
+Fourarms_HealthCollect_02	That's more like it!
+Fourarms_HealthCollect_03	I feel better already!
+Fourarms_Idle_01	Let's get going already!
+Fourarms_Idle_02	This is taking FOUR-ever!
+Fourarms_Idle_03	Isn't there someplace I gotta be?
+Fourarms_Checkpoint_01	More stuff to smash over here.
+Fourarms_Checkpoint_02	FOUR-ward progress! Get it?
+Fourarms_Checkpoint_03	Great! Movin' on…
+Fourarms_OmnitrixFritz_03	What is this thing doin'?
+Fourarms_Upgrade_01	Awesome!
+Fourarms_TutoriaFourArmsChange_01	Awww yeah! That's more like it!
+Fourarms_TutorialNoCounter_01	I think there was something I was supposed to be doing…
+Fourarms_TutorialNoCounter_02	I should probably do something to make this stop…
+Cannonbolt_CombatStart_01	Ready to roll!
+Cannonbolt_CombatStart_02	Let's get this ball rollin'!
+Cannonbolt_CombatStart_03	I am on the ball! Well…I am the ball.
+Cannonbolt_CombatEnd_01	And that's how it's done!
+Cannonbolt_CombatEnd_02	Rock and roll!
+Cannonbolt_CombatEnd_03	Don't I just bowl you over?
+Cannonbolt_Counter_01	Surprise!
+Cannonbolt_Counter_02	Oops! Sorry! Not.
+Cannonbolt_Counter_03	I can do this all day.
+Cannonbolt_Block_01	"A" for effort…
+Cannonbolt_Block_02	Ha ha! Missed!
+Cannonbolt_Block_03	You gotta do better than that!
+Cannonbolt_IsHit_06	Ouch!
+Cannonbolt_IsHit_07	Whoa!
+Cannonbolt_IsHit_08	Yow!
+Cannonbolt_IsHit_09	Quit that!
+Cannonbolt_IsHit_10	That'll leave a mark…
+Cannonbolt_UltReady_01	Ultimate is ready!
+Cannonbolt_UltReady_02	Ultimate, ready to roll!
+Cannonbolt_UltReady_03	Ready to go ultimate!
+Cannonbolt_UltUse_01	This is gonna bowl you over!
+Cannonbolt_UltUse_02	Let's roll!
+Cannonbolt_UltUse_03	No time to spare…time to strike!
+Cannonbolt_FinalHit_01	That was easy.
+Cannonbolt_FinalHit_02	You're having a bad day.
+Cannonbolt_FinalHit_03	And…done.
+Cannonbolt_CombatAbility_01	Incoming!
+Cannonbolt_CombatAbility_02	Let's roll!
+Cannonbolt_CombatAbility_03	I'm quite the roll model…
+Cannonbolt_Transform_01	Who's up for some roll-playing?
+Cannonbolt_Transform_02	Ready to go ball-istic!
+Cannonbolt_Transform_03	This is how I roll!
+Cannonbolt_NavigationalElement_01	One smashed wall, coming up!
+Cannonbolt_NavigationalElement_02	That wall's no match for me!
+Cannonbolt_NavigationalElement_03	Scuse me while I smash this wall.
+Cannonbolt_WrongAlienNav_01	Yeah…I'll take care of that. Wait. No I won't.
+Cannonbolt_WrongAlienNav_02	This just isn't a Cannonbolt kind of thing…
+Cannonbolt_WrongAlienNav_03	Yeah…I don't think I'm much use here.
+Cannonbolt_CardCollect_01	Sweet! This is a good one!
+Cannonbolt_HealthCollect_01	This'll keep the ball rollin'!
+Cannonbolt_HealthCollect_02	That puts some bolt back in the old cannon!
+Cannonbolt_HealthCollect_03	Yeah! That's the stuff!
+Cannonbolt_Idle_01	Any time you're ready…
+Cannonbolt_Idle_02	Take your time. I'll be right here. Being bored.
+Cannonbolt_Idle_03	Places to go…bad guys to beat!
+Cannonbolt_Checkpoint_01	Rollin', rollin', rollin'…
+Cannonbolt_Checkpoint_02	Moving right along…
+Cannonbolt_Checkpoint_03	Check and point!
+Cannonbolt_OmnitrixFritz_03	Is this thing on the fritz again?
+Cannonbolt_Upgrade_01	Nice!
+Heatblast_CombatStart_01	I'm gonna go fireball-istic on you!
+Heatblast_CombatStart_02	The heat is on!
+Heatblast_CombatStart_03	You know what they say about playing with fire…
+Heatblast_CombatEnd_01	Smokin'!
+Heatblast_CombatEnd_02	I am on FIRE! As usual.
+Heatblast_CombatEnd_03	Cool! Figuratively speaking.
+Heatblast_Counter_01	Surprise!
+Heatblast_Counter_02	Gotcha!
+Heatblast_Counter_03	Bet that hurt!
+Heatblast_Block_01	I'm unTORCHable!
+Heatblast_Block_02	You missed!
+Heatblast_Block_03	Can't torch this!
+Heatblast_IsHit_06	Hey!
+Heatblast_IsHit_07	Stop it!
+Heatblast_IsHit_08	You…OW!
+Heatblast_IsHit_09	Yowch!
+Heatblast_IsHit_10	Quit that!
+Heatblast_UltReady_01	Ultimate is fired up!
+Heatblast_UltReady_02	Ready to go ultimate!
+Heatblast_UltReady_03	Ultimate fire standing by!
+Heatblast_UltUse_01	If you can't stand the heat…too late!
+Heatblast_UltUse_02	Is it hot in here, or is it just me?
+Heatblast_UltUse_03	Don't fry this at home!
+Heatblast_FinalHit_01	You're fired.
+Heatblast_FinalHit_02	Burn!
+Heatblast_FinalHit_03	You might want to put ice on that…
+Heatblast_CombatAbility_01	Hot stuff!
+Heatblast_CombatAbility_02	Turn up the heat!
+Heatblast_CombatAbility_03	I've got real flare!
+Heatblast_Transform_01	Let's heat things up a little.
+Heatblast_Transform_02	If you want to play with fire, prepare to be heat-blasted.
+Heatblast_Transform_03	Fired up and ready to go!
+Heatblast_NavigationalElement_01	Allow me to shed some light on the situation…
+Heatblast_NavigationalElement_02	Need a light?
+Heatblast_NavigationalElement_03	Who says I'm not so bright?
+Heatblast_WrongAlienNav_01	Playing with fire isn't going to help here…
+Heatblast_WrongAlienNav_02	Sometimes fire isn't the answer.
+Heatblast_WrongAlienNav_03	This isn't exactly a Heatblast kind of situation...
+Heatblast_CardCollect_01	Nice! I needed this one!
+Heatblast_HealthCollect_01	That'll fuel the fire nicely!
+Heatblast_HealthCollect_02	Suddenly, I'm fired up!
+Heatblast_HealthCollect_03	Turning up the heat!
+Heatblast_Idle_01	We're burning daylight here…let's go!
+Heatblast_Idle_02	I get burned out just standing around…
+Heatblast_Idle_03	I could stand here forever. Already about halfway there…
+Heatblast_Checkpoint_01	Blazing trails…that's my specialty.
+Heatblast_Checkpoint_02	Still heading the right way. Good.
+Heatblast_Checkpoint_03	Moving on. Check.
+Heatblast_OmnitrixFritz_03	Aw man…hope this thing isn't burned out.
+Heatblast_Upgrade_01	Hot dang!
+Heatblast_TutorialUltimate_01	Yeah, right. Who needs restraint when you've already mastered control of your powers?
+Wildvine_CombatStart_01	You're about to get pruned by a hedge.
+Wildvine_CombatStart_02	Don't worry…I grow on you.
+Wildvine_CombatStart_03	This is gonna get a little thorny…
+Wildvine_CombatEnd_01	You've been bushwacked.
+Wildvine_CombatEnd_02	Sowing the seeds of hurt.
+Wildvine_CombatEnd_03	…and that's why they root for me.
+Wildvine_Counter_01	Surprise!
+Wildvine_Counter_02	…and one for you!
+Wildvine_Counter_03	Right back at you!
+Wildvine_Block_01	So close…
+Wildvine_Block_02	Almost…
+Wildvine_Block_03	Saw that a mile away…
+Wildvine_IsHit_06	Watch the bark!
+Wildvine_IsHit_07	Quit that!
+Wildvine_IsHit_08	Ow!
+Wildvine_IsHit_09	Geez!
+Wildvine_IsHit_10	Ugh!
+Wildvine_UltReady_01	Ultimate time!
+Wildvine_UltReady_02	Ready to go ultimate!
+Wildvine_UltReady_03	Ultimate charged and ready!
+Wildvine_UltUse_01	Wanna go for spin?
+Wildvine_UltUse_02	Don't worry…it'll be vine!
+Wildvine_UltUse_03	This'll be over in a second…
+Wildvine_FinalHit_01	Make like a me…and leave.
+Wildvine_FinalHit_02	My bark is just as bad as my bite.
+Wildvine_FinalHit_03	That's that.
+Wildvine_CombatAbility_01	Incoming!
+Wildvine_CombatAbility_02	I'm gonna take you for a spin.
+Wildvine_CombatAbility_03	This'll sting a little...
+Wildvine_Transform_01	Let's take a walk on the wild side.
+Wildvine_Transform_02	Think it's time to go green.
+Wildvine_Transform_03	Time to get to the root of the problem…
+Wildvine_NavigationalElement_01	Onward and upward.
+Wildvine_NavigationalElement_02	Time to climb.
+Wildvine_NavigationalElement_03	Who needs ropes when you're made of vines?
+Wildvine_WrongAlienNav_01	This isn't a particularly Wildevine-ish situation…
+Wildvine_WrongAlienNav_02	You really think this is something a plant can handle?
+Wildvine_WrongAlienNav_03	This is clearly not in my wheelhouse…
+Wildvine_CardCollect_01	This is a good one!
+Wildvine_HealthCollect_01	I was a little bushed…but I'm vine now!
+Wildvine_HealthCollect_02	What a re-leaf!
+Wildvine_HealthCollect_03	Nice! I was starting to wilt!
+Wildvine_Idle_01	If I don't move soon, I'm gonna take root!
+Wildvine_Idle_02	If you're gonna leave me here, at least water me!
+Wildvine_Idle_03	I'll just try to blend in.
+Wildvine_Checkpoint_01	Must be going the right way…
+Wildvine_Checkpoint_02	That's a good sign. Moving on!
+Wildvine_Checkpoint_03	Always nice to know you're on the right course.
+Wildvine_OmnitrixFritz_03	Sometimes, I think this watch hates me.
+Wildvine_Upgrade_01	Growing better by the minute!
+Upgrade_CombatStart_01	I'm more threatening than I look.
+Upgrade_CombatStart_02	Not gonna lie…this is gonna hurt.
+Upgrade_CombatStart_03	Who's first?
+Upgrade_CombatEnd_01	Downgraded by Upgrade.
+Upgrade_CombatEnd_02	You never had a chance.
+Upgrade_CombatEnd_03	I'm in rare form.
+Upgrade_Counter_01	Take that!
+Upgrade_Counter_02	Surprise!
+Upgrade_Counter_03	Gotcha!
+Upgrade_Block_01	Almost!
+Upgrade_Block_02	Good try.
+Upgrade_Block_03	Ooh…so close.
+Upgrade_IsHit_06	Quit that!
+Upgrade_IsHit_07	Ouch!
+Upgrade_IsHit_08	Stop!
+Upgrade_IsHit_09	Hey!
+Upgrade_IsHit_10	For the love of…
+Upgrade_UltReady_01	Who's ready for ultimate Ugrade?
+Upgrade_UltReady_02	Ultimate is ready!
+Upgrade_UltReady_03	Ultimate charged and ready to go!
+Upgrade_UltUse_01	I got my eye on you!
+Upgrade_UltUse_02	Here's looking at you, kids!
+Upgrade_UltUse_03	Looks like you could use some laser eye surgery...
+Upgrade_FinalHit_01	You've been Upgraded.
+Upgrade_FinalHit_02	And down you go.
+Upgrade_FinalHit_03	This hurts me more than it hurts you. Not.
+Upgrade_CombatAbility_01	I'm melting!
+Upgrade_CombatAbility_02	Wait for it…
+Upgrade_CombatAbility_03	It's more threatening than it looks…
+Upgrade_Transform_01	It's way past time to Upgrade.
+Upgrade_Transform_02	Somebody need an Upgrade?
+Upgrade_Transform_03	How 'bout an Upgrade?
+Upgrade_NavigationalElement_01	What say we take this for a spin…
+Upgrade_NavigationalElement_02	Giant drill? I can dig it.
+Upgrade_NavigationalElement_03	Thrills, chills, and giant drills!
+Upgrade_WrongAlienNav_01	I don't see anything that needs Upgrading…
+Upgrade_WrongAlienNav_02	This doesn't exactly fit my skillset.
+Upgrade_WrongAlienNav_03	Nope. Sorry. I am worse than useless in situations like this.
+Upgrade_CardCollect_01	Great! This'll upgrade my collection!
+Upgrade_HealthCollect_01	Just what I needed…a health upgrade!
+Upgrade_HealthCollect_02	That upgrades my outlook on life…
+Upgrade_HealthCollect_03	Feeling better already!
+Upgrade_Idle_01	Hmm. Guess the situation's not as urgent as I thought.	##GB:Hmm. Guess the situation's not as urgent as I though.
+Upgrade_Idle_02	Aaaaaaaand…we're still here.
+Upgrade_Idle_03	At least there are some semi-interesting things to look at…
+Upgrade_Checkpoint_01	Check! Moving on…
+Upgrade_Checkpoint_02	Right on track.
+Upgrade_Checkpoint_03	Moving right along…
+Upgrade_OmnitrixFritz_03	I think THIS thing needs an upgrade…
+Upgrade_Upgrade_01	Upgrade upgrade. Nice!
+Overflow_CombatStart_01	I'm about to put a damper on your mood.
+Overflow_CombatStart_02	Water you waiting for? See what I did there?
+Overflow_CombatStart_03	You're hosed.
+Overflow_CombatEnd_01	You're still wet behind the ears.
+Overflow_CombatEnd_02	You're all washed up.
+Overflow_CombatEnd_03	Let that soak in for a minute…
+Overflow_Counter_01	I'm unexpectedly agile.
+Overflow_Counter_02	Surprise!
+Overflow_Counter_03	…and one for you!
+Overflow_Block_01	So close.
+Overflow_Block_02	Getting closer…
+Overflow_Block_03	You'll get better.
+Overflow_IsHit_06	Gosh!
+Overflow_IsHit_07	Aw, man!
+Overflow_IsHit_08	Stop that!
+Overflow_IsHit_09	Quit it!
+Overflow_IsHit_10	Hey!
+Overflow_UltReady_01	Ultimate is filled and ready!
+Overflow_UltReady_02	Ready for ultimate!
+Overflow_UltReady_03	Ultimate ready.
+Overflow_UltUse_01	Prepare for maximum soak!
+Overflow_UltUse_02	It's a little dry in here. I'll fix that…
+Overflow_UltUse_03	Sorry if this seems a little splashy…
+Overflow_FinalHit_01	Sorry to dampen your spirits.
+Overflow_FinalHit_02	Not a dry enemy in the house.
+Overflow_FinalHit_03	You should always stay hydrated.
+Overflow_CombatAbility_01	Gotta bounce…
+Overflow_CombatAbility_02	I'll give it a whirl.
+Overflow_CombatAbility_03	Up, up…but not away.
+Overflow_Transform_01	Time to make a splash.
+Overflow_Transform_02	You're about to be out of your depth!
+Overflow_Transform_03	This'll cool your jets.
+Overflow_NavigationalElement_01	Up and over!
+Overflow_NavigationalElement_02	Gotta fly!
+Overflow_NavigationalElement_03	We have liftoff!
+Overflow_WrongAlienNav_01	This is not a water-related situation.
+Overflow_WrongAlienNav_02	No amount of water is gonna solve this.
+Overflow_WrongAlienNav_03	Sometimes, you just need another alien for the job.
+Overflow_CardCollect_01	You can never have too many of these.
+Overflow_HealthCollect_01	Aaah! Refreshing!
+Overflow_HealthCollect_02	That's better.
+Overflow_HealthCollect_03	Phew! I thought I was hosed!
+Overflow_Idle_01	Water we waiting for?
+Overflow_Idle_02	Is there something interesting here?
+Overflow_Idle_03	Any reason we're not, you know…moving?
+Overflow_Checkpoint_01	Definitely the right path.
+Overflow_Checkpoint_02	Still right on track.
+Overflow_Checkpoint_03	Guess we just keep going the way we're going.
+Overflow_OmnitrixFritz_03	Aw, man…I hope I didn't get the watch wet.
+Overflow_Upgrade_01	Hey! Good stuff!
+GreyMatter_CombatStart_01	Let's ponder this for a moment…
+GreyMatter_CombatStart_02	I'm usually more of a thinker than a fighter.
+GreyMatter_CombatStart_03	What I lack in size, I make up for intellect.
+GreyMatter_CombatEnd_01	This matter is now closed.
+GreyMatter_CombatEnd_02	We could have reasoned this out, but NO…
+GreyMatter_CombatEnd_03	Consider yourself schooled.
+GreyMatter_Counter_01	Think fast!
+GreyMatter_Counter_02	I'm surprisingly good.
+GreyMatter_Counter_03	Didn't see that coming?
+GreyMatter_Block_01	Classic mislead.
+GreyMatter_Block_02	I anticipated that.
+GreyMatter_Block_03	Unscathed.
+GreyMatter_IsHit_06	That smarts!
+GreyMatter_IsHit_07	Let's talk about this…
+GreyMatter_IsHit_08	Is this necessary?
+GreyMatter_IsHit_09	I call foul!
+GreyMatter_IsHit_10	Ouch!
+GreyMatter_UltReady_01	Ultimate is charged and ready.
+GreyMatter_UltReady_02	Ultimate is online.
+GreyMatter_UltReady_03	Ultimate, standing by.
+GreyMatter_UltUse_01	You're in big trouble!
+GreyMatter_UltUse_02	Who's tiny now?
+GreyMatter_UltUse_03	Grey Matter SMASH!
+GreyMatter_FinalHit_01	The end.
+GreyMatter_FinalHit_02	Done and done.
+GreyMatter_FinalHit_03	…and stay down!
+GreyMatter_CombatAbility_01	Let's see what you can do.
+GreyMatter_CombatAbility_02	This should be fun…
+GreyMatter_CombatAbility_03	I'll be leaving you now...
+GreyMatter_Transform_01	Need to make a small adjustment.
+GreyMatter_Transform_02	Brains over biceps!
+GreyMatter_Transform_03	Let's give this a little thought…
+GreyMatter_NavigationalElement_01	Let's see where this leads.
+GreyMatter_NavigationalElement_02	In I go…
+GreyMatter_NavigationalElement_03	Let's get this over with…
+GreyMatter_WrongAlienNav_01	This is not at all my forte…
+GreyMatter_WrongAlienNav_02	Well? What do you expect ME to do?
+GreyMatter_WrongAlienNav_03	Brains sometimes win over brawn. But not in this case.
+GreyMatter_CardCollect_01	Excellent. This will nicely augment my collection.
+GreyMatter_HealthCollect_01	My constitution has been re-fortified.
+GreyMatter_HealthCollect_02	Much better indeed.
+GreyMatter_HealthCollect_03	Good. I was feeling somewhat depleted.
+GreyMatter_Idle_01	Don't mind me. I'll just stand here and think.
+GreyMatter_Idle_02	Any equations you want solved while we wait?
+GreyMatter_Idle_03	I'm sure there's a reason for wasting time…but it's lost on me.
+GreyMatter_Checkpoint_01	Excellent. Onward!
+GreyMatter_Checkpoint_02	I am certain this is the correct path.
+GreyMatter_Checkpoint_03	Good. On we go.
+GreyMatter_OmnitrixFritz_03	It would appear that the watch is malfunctioning…
+GreyMatter_Upgrade_01	A marked improvement.
+Diamondhead_CombatStart_01	Let me make things crystal clear…
+Diamondhead_CombatStart_02	Punks like you are a diamond a dozen.
+Diamondhead_CombatStart_03	Let's rock…
+Diamondhead_CombatEnd_01	Consider your world rocked.
+Diamondhead_CombatEnd_02	That diamond ringing in your ears is normal…
+Diamondhead_CombatEnd_03	I'm definitely a cut above average.
+Diamondhead_Counter_01	Gotcha.
+Diamondhead_Counter_02	Rockin'!
+Diamondhead_Counter_03	Surprisingly fast, aren't I?
+Diamondhead_Block_01	Missed!
+Diamondhead_Block_02	Ha!
+Diamondhead_Block_03	Ooops! Close, though…
+Diamondhead_IsHit_06	Don't chip the finish!
+Diamondhead_IsHit_07	Stop that!
+Diamondhead_IsHit_08	I'm diamond here!
+Diamondhead_IsHit_09	Yow!
+Diamondhead_IsHit_10	Owie!
+Diamondhead_UltReady_01	I am ready to go ultimate!
+Diamondhead_UltReady_02	Ultimate is charged and ready!
+Diamondhead_UltReady_03	Let's do this ultimate thing!
+Diamondhead_UltUse_01	Hammer time!
+Diamondhead_UltUse_02	Not lying. This is gonna hurt.
+Diamondhead_UltUse_03	Upsie daisy!
+Diamondhead_FinalHit_01	You're not so tough.
+Diamondhead_FinalHit_02	Rock on!
+Diamondhead_FinalHit_03	Better luck next time.
+Diamondhead_CombatAbility_01	Get outta here.
+Diamondhead_CombatAbility_02	Scuse me.
+Diamondhead_CombatAbility_03	Down you go!
+Diamondhead_Transform_01	Diamondhead! That has a nice ring to it…
+Diamondhead_Transform_02	Who's ready to rock?
+Diamondhead_Transform_03	Time to put your nose to the grindstone.
+Diamondhead_NavigationalElement_01	Going up!
+Diamondhead_NavigationalElement_02	Onward and upward.
+Diamondhead_NavigationalElement_03	I'll try not to have an elevated opinion of myself.
+Diamondhead_WrongAlienNav_01	Diamonds are NOT your best friend in this case.
+Diamondhead_WrongAlienNav_02	Not much I can do here.
+Diamondhead_WrongAlienNav_03	Yeah…I got nothin'.
+Diamondhead_CardCollect_01	Rock on! This a good one!
+Diamondhead_HealthCollect_01	Oooh. I polish up nicely.
+Diamondhead_HealthCollect_02	Ahhh. That's better.
+Diamondhead_HealthCollect_03	Good! I was losing my luster!
+Diamondhead_Idle_01	I'll just stand here and refract or something…
+Diamondhead_Idle_02	This isn't boring at ALL…
+Diamondhead_Idle_03	Let's get moving. My joints are starting to crystalize.
+Diamondhead_Checkpoint_01	Must be headed the right way.
+Diamondhead_Checkpoint_02	So…keep going, I guess.
+Diamondhead_Checkpoint_03	Making pretty good progress!
+Diamondhead_OmnitrixFritz_03	This is thing is not exactly reliable…
+Diamondhead_Upgrade_01	Shiny!
+Stinkfly_CombatStart_01	Things are about to get stinky…
+Stinkfly_CombatStart_02	If you can't stand the stink…you'd better fly.
+Stinkfly_CombatStart_03	Let the stink fly!
+Stinkfly_CombatEnd_01	You guys stink! Wait…that's me.
+Stinkfly_CombatEnd_02	Smell ya later!
+Stinkfly_CombatEnd_03	For the record…I didn't start that.
+Stinkfly_Counter_01	Unexpected!
+Stinkfly_Counter_02	And one for YOU!
+Stinkfly_Counter_03	How'd you like that?
+Stinkfly_Block_01	Nope.
+Stinkfly_Block_02	Uh uh.
+Stinkfly_Block_03	Didn't even feel it.
+Stinkfly_IsHit_06	Ow ow ow!
+Stinkfly_IsHit_07	This reeks!
+Stinkfly_IsHit_08	Watch it!
+Stinkfly_IsHit_09	Enough already!
+Stinkfly_IsHit_10	Ouch!
+Stinkfly_UltReady_01	Ready to get my ultimate stink on!
+Stinkfly_UltReady_02	Ultimate is ready to go!
+Stinkfly_UltReady_03	I am SO ready for ultimate right now.
+Stinkfly_UltUse_01	This is gonna be a GAS!
+Stinkfly_UltUse_02	How long can you hold your breath?
+Stinkfly_UltUse_03	It's about to get stinky! Er.
+Stinkfly_FinalHit_01	Stink, stank, stunk.
+Stinkfly_FinalHit_02	That was kinda easy.
+Stinkfly_FinalHit_03	I stink at this. Which is a good thing!
+Stinkfly_CombatAbility_01	Ka-BAM!
+Stinkfly_CombatAbility_02	Going up!
+Stinkfly_CombatAbility_03	Fly! Be free!
+Stinkfly_Stinkfly_01	Hold your noses!
+Stinkfly_Stinkfly_02	Smell you later…or sooner.
+Stinkfly_Stinkfly_03	I stink therefore I fly.
+Stinkfly_NavigationalElement_01	Time to glide!
+Stinkfly_NavigationalElement_02	Thank you for flying Stinkfly Airways!
+Stinkfly_NavigationalElement_03	I believe it's time for me to fly!
+Stinkfly_WrongAlienNav_01	I stink and I fly. That's pretty much it.
+Stinkfly_WrongAlienNav_02	I would stink at this. In a bad way.
+Stinkfly_WrongAlienNav_03	This is not the alien you're looking for…
+Stinkfly_CardCollect_01	Woah! This doesn't stink at all!
+Stinkfly_HealthCollect_01	Phew. I was starting to smell the stench of defeat…
+Stinkfly_HealthCollect_02	That is a WHOLE lot better.
+Stinkfly_HealthCollect_03	Yeah. That's the stuff.
+Stinkfly_Idle_01	I'm bored…and it reeks!
+Stinkfly_Idle_02	What's the good of being Stinkfly if all I'm gonna do is stink?
+Stinkfly_Idle_03	Stinkin'…but definitely not flyin'.
+Stinkfly_Checkpoint_01	Follow me, I know the way!
+Stinkfly_Checkpoint_02	On course and lookin' good!
+Stinkfly_Checkpoint_03	Apparently I DON'T stink at navigating!
+Stinkfly_OmnitrixFritz_03	This watch reeks of failure.
+Stinkfly_Upgrade_01	I feel stinkier already!
+XLR8_CombatStart_01	Try to keep up…
+XLR8_CombatStart_02	Think fast…
+XLR8_CombatStart_03	This'll be quick and painless. Well…quick.
+XLR8_CombatEnd_01	I don't like to draw these things out.
+XLR8_CombatEnd_02	And to think…I've been fasting!
+XLR8_CombatEnd_03	I hope you have a speedy recovery.
+XLR8_Counter_01	Too quick for you?
+XLR8_Counter_02	Gotcha!
+XLR8_Counter_03	Counter punch!
+XLR8_Block_01	Too slow!
+XLR8_Block_02	Missed me!
+XLR8_Block_03	Ha ha!
+XLR8_IsHit_06	Watch it…I have a quick temper!
+XLR8_IsHit_07	Slow down!
+XLR8_IsHit_08	No fair!
+XLR8_IsHit_09	Hey! Quit it!
+XLR8_IsHit_10	Ow!
+XLR8_UltReady_01	Quick! Ultimate is ready!
+XLR8_UltReady_02	Time to get my ultimate on!
+XLR8_UltReady_03	Ultimate charged and ready!
+XLR8_UltUse_01	All the time in the world!
+XLR8_UltUse_02	I'll make fast work of this!
+XLR8_UltUse_03	Back in a flash!
+XLR8_FinalHit_01	Slowpokes!
+XLR8_FinalHit_02	Geez! You're slow!
+XLR8_FinalHit_03	You gotta be faster than THAT!
+XLR8_CombatAbility_01	Beg your pardon!
+XLR8_CombatAbility_02	Scuse me!
+XLR8_CombatAbility_03	Incoming!
+XLR8_Transform_01	I feel the need for speed!
+XLR8_Transform_02	Let me make this quick…
+XLR8_Transform_03	Think fast!
+XLR8_NavigationalElement_01	Coming through!
+XLR8_NavigationalElement_02	Here goes nothing!
+XLR8_NavigationalElement_03	Piece of cake!
+XLR8_WrongAlienNav_01	A fast alien is NOT what you need here.
+XLR8_WrongAlienNav_02	I'm fast…but that's not going to help here.
+XLR8_WrongAlienNav_03	This is definitely outside my wheelhouse.
+XLR8_CardCollect_01	Nice! My collection is growing fast!
+XLR8_HealthCollect_01	Hey! That's better!
+XLR8_HealthCollect_02	Luckily, I'm a fast healer.
+XLR8_HealthCollect_03	That was just the boost I needed!
+XLR8_Idle_01	Standing still is NOT my thing…
+XLR8_Idle_02	Let's go, let's go, let's GO!
+XLR8_Idle_03	Come ON already!
+XLR8_Checkpoint_01	Checkpoint! Nice!
+XLR8_Checkpoint_02	Doing great! Let's keep going!
+XLR8_Checkpoint_03	Definitely on the right path.
+XLR8_OmnitrixFritz_03	Is this thing running fast or something?
+XLR8_Upgrade_01	Nothing I like better than a quick boost!
+Gwen_TutorialNoCounter_01	I can do this all day…
+Gwen_TutorialNoCounter_02	Don't you think you should…I don't know. Try to stop me?
+Gwen_Tutorial_HurryUp_01	Come on! Do something!
+Gwen_Tutorial_HurryUp_02	<sigh> We haven't got all day, Ben.
+Gwen_Tutorial_HurryUp_03	Do something already!
+Gwen_DefeatXasY_00	You don't need an alien to take these guys, Ben.
+Gwen_DefeatXasY_01	Bet Four Arms could take them down.
+Gwen_DefeatXasY_02	Cannonbolt would be perfect against these guys.
+Gwen_DefeatXasY_03	How about trying Wildvine on these guys?
+Gwen_DefeatXasY_04	I'm Overflowing with ideas for how to take out this bunch.
+Gwen_DefeatXasY_05	You might want to try brains over brawn…
+Gwen_DefeatXasY_06	The best choice for taking these guys is crystal clear.
+Gwen_DefeatXasY_07	Time for you to Stinkfly!
+Gwen_DefeatXasY_08	Turn up the heat on these guys!
+Gwen_DefeatXasY_09	Picking the right alien could XLR8 your victory.
+Gwen_DefeatXasY_10	Bet Upgrade can put the beatdown on them.
+Gwen_CounterHint_01	You can counterattack, remember?
+Gwen_BlockHint_01	It would hurt les if you blocked…
+Gwen_UltimateAsY_01	Four Arms! Ultimate time!
+Gwen_UltimateAsY_02	Time to bowl 'em over!
+Gwen_UltimateAsY_03	Time to take your Ultimate for a spin!
+Gwen_UltimateAsY_04	Water you waiting for? Use your Ultimate!
+Gwen_UltimateAsY_05	This is the Ultimate time for Grey Matter to come up big!
+Gwen_UltimateAsY_06	Make it crystal-clear who's in charge.
+Gwen_UltimateAsY_07	Lay the Ultimate stink on these guys!
+Gwen_UltimateAsY_08	Time to go fireball-istic on these guys!
+Gwen_UltimateAsY_09	Time for you to dash their hopes.
+Gwen_UltimateAsY_10	Time for Upgrade to give these guys the evil eye!
+Gwen_CombatAsY_01	Four Arms! Use your combat ability!
+Gwen_CombatAsY_02	It's spin time!
+Gwen_CombatAsY_03	It's a vine time for your combat ability.
+Gwen_CombatAsY_04	Wham and slam time!
+Gwen_CombatAsY_05	Time to crank up the gravity!
+Gwen_CombatAsY_06	Bring 'em close and beat 'em down!
+Gwen_CombatAsY_07	Slam them…use your combat ability!
+Gwen_CombatAsY_08	Time to…well, heat blast!
+Gwen_CombatAsY_09	Time to slow things down…
+Gwen_CombatAsY_10	Time to melt!
+Gwen_ComboHint_01	Hit 'em some more, Ben!
+Gwen_NoDamageHint_01	Try it without getting hit this time.
+Gwen_WinFastHint_01	Finish this quickly, please…
+Gwen_Campsite1_01	I have had my fill of creepy, happiness-sucking clowns for a while.
+Gwen_Campsite1_02	Maybe Zombozo should get a job doing birthday parties for evil kids…
+Gwen_Campsite1_03	Hey, Ben. Burn down any more tents lately?
+Gwen_Campsite2_01	Killer bees, killer storms…the fun never ends.
+Gwen_Campsite2_02	A storm like this isn't exactly the best time for a casual conversation, cuz.
+Gwen_Campsite2_03	We're all about to get blown away and you want to stand around and talk?
+Gwen_Campsite3_01	I hate to admit it…but you did a great job taking down the Weatherheads.
+Gwen_Campsite3_02	Those Weatherheads never learn, do they?
+Gwen_Campsite3_03	Guess we could just relax for a while now…
+Gwen_CampsiteGeneral_01	Hey.
+Gwen_CampsiteGeneral_02	What?
+Gwen_CampsiteGeneral_03	What do you want?
+Max_TutorialStart_01	Nice work! And nice restraint, just breaking the stick.
+Max_TutorialStart_02	Now let's move on. You'll need to stay in shape if you want to make the most of that watch.
+Max_TutorialWarmup_Instruct_01	Of course, it's always a good idea to warm up first.
+Max_TutorialWarmup_Congrats_01	That's good, Ben. I think you're ready to go.
+Max_TutorialWarmup_Interrupted_01	Oh. You're done. I guess we'll just move on.
+Max_TutorialJump_Instruct_01	Silly as it might sound, jumping is a really important skill. So…come on. Hop to it!
+Max_TutorialJump_Congrats_01	I knew you were bound to do well. Nice job!	##GB:I knew you were boundto do well. Nice job!
+Max_TutorialJump_Interrupted_01	Alright, then. Guess we'll just jump to the next exercise.
+Max_TutorialDash_Instruct_01	The best way to avoid being hit is to get out of the way. Let's see how fast you can move.
+Max_TutorialDash_Congrats_01	That was a dash faster than I expected. Nice work!	##GB:That was a dashfaster than I expected. Nice work!
+Max_TutorialDash_Interrupted_01	I see you're good at avoiding my instructions, too. But…good job.
+Max_TutorialBenAttack_Instruct_01	Your watch is unreliable sometimes, so it's a good idea to learn to fight on your own. Go ahead and give that attack dummy the what-for.
+Max_TutorialBenAttack_Congrats_01	That dummy never saw it coming! Great work!
+Max_TutorialBenAttack_Interrupted_01	You in a hurry or something? <sigh> Moving on.
+Max_TutorialBenCombo_Instruct_01	The more hits you get in, the faster you'll take down the bad guys. Go on…give it a try.
+Max_TutorialBenCombo_Congrats_01	If that was a real bad guy, he'd be reeling now. Nice work!
+Max_TutorialBenCombo_Interrupted_01	Either you're getting faster or I'm getting slower.
+Max_TutorialFourArmsAttack_Instruct_01	<sigh> All right. Let's see what Four Arms can do, then. Go ahead. The dummy's waiting.
+Max_TutorialFourArmsAttack_Congrats_01	Okay. The dummy has had enough for now. Good job.
+Max_TutorialFourArmsAttack_Interrupted_01	Aren't we eager to fight today?
+Max_TutorialNoCounter_01	Any time you're ready.
+Max_TutorialNoCounter_02	I'm sure your cousin appreciates this…but we do have a few more things to get to.
+Max_TutorialFormChange_Instruct_01	Since we've moved on to your aliens, why not give one of your other forms a try now?
+Max_TutorialFormChange_Congrats_01	Yeah…didn't think that would take too much encouragement.
+Max_TutorialFormChange_Interrupted_01	And I see you're way ahead of me. Patience is a virtue, you know.
+Max_TutorialHBRanged_Instruct_01	All of your aliens have different strengths. For example, Heatblast is good at attacking from a distance. Go ahead. Give it a try.
+Max_TutorialHBRanged_Congrats_01	Nice. Glad I made that dummy fireproof.
+Max_TutorialHBRanged_Interrupted_01	You're obviously in a hurry, so…next topic.
+Max_TutorialCombatAbility_Instruct_01	Basic attacks won't get you far. You need to make use of your abilities.
+Max_TutorialCombatAbility_Congrats_01	Well done, Ben. Make sure you experiment with your different forms.
+Max_TutorialCombatAbility_Interrupted_01	I wish you'd utilise your patience a bit more, too.
+Max_TutorialHBUltimate_Instruct_01	You can do a lot of damage if you aren't careful, so use your abilities wisely. With great power comes great…um…need for restraint.
+Max_Tutorial_HurryUp_01	Whenever you're ready.
+Max_Tutorial_HurryUp_02	Did you not understand my instructions?
+Max_Tutorial_HurryUp_03	It's okay. Take your time.
+Max_DefeatXasY_00	Why don't you try it without the watch this time?
+Max_DefeatXasY_01	Give Four Arms a try.
+Max_DefeatXasY_02	Show them how Cannonbolt rolls. Heh. Get it?
+Max_DefeatXasY_03	Why not try Wildvine for a while?
+Max_DefeatXasY_04	Overflow might just get the job done.
+Max_DefeatXasY_05	You should use your grey matter. Or just switch to Grey Matter.
+Max_DefeatXasY_06	How about trying Diamondhead?
+Max_DefeatXasY_07	Go ahead and try Stinkfly. We can't smell you from here.
+Max_DefeatXasY_08	I'd go with Heatblast about now.
+Max_DefeatXasY_09	Quick! Use XLR8! See what I did there?
+Max_DefeatXasY_10	Maybe you should give Upgrade a shot.
+Max_CounterHint_01	Remember, Ben…counter attack!
+Max_BlockHint_01	Ben, don't forget to block!
+Max_UltimateAsY_01	Time to see what Four Arms' Ultimate can do!
+Max_UltimateAsY_02	Time for some Cannonbolt bowling!
+Max_UltimateAsY_03	It's a perfect time to spin some vines!
+Max_UltimateAsY_04	Time to make a splash with that Ultimate of yours…
+Max_UltimateAsY_05	Ultimate Grey Matter time!
+Max_UltimateAsY_06	Diamonds are a bad guy's worst friend.
+Max_UltimateAsY_07	Cry Stinkfly and let loose the clouds of gas!
+Max_UltimateAsY_08	No tents in sight…fire away!
+Max_UltimateAsY_09	Think fast and use your Ultimate!
+Max_UltimateAsY_10	The eyes have it…it's Ultimate time!
+Max_CombatAsY_01	Combat ability time, times four!
+Max_CombatAsY_02	Spin up that combat ability.
+Max_CombatAsY_03	Combat abilities time. Go wild!
+Max_CombatAsY_04	Overflow slam time!
+Max_CombatAsY_05	Show them the gravity of the situation…
+Max_CombatAsY_06	Show 'em what Diamondhead can do.
+Max_CombatAsY_07	What goes up must come down!
+Max_CombatAsY_08	Heatblast? Heat blast!
+Max_CombatAsY_09	Slow and steady loses the fight.
+Max_CombatAsY_10	It's a great time for a meltdown.
+Max_ComboHint_01	Make those combos count, Ben!
+Max_NoDamageHint_01	You should try not to get hit…
+Max_WinFastHint_01	The faster you get through this, the better!
+Max_Campsite1_01	I sure hope you've learned a lesson. Your actions have consequences!
+Max_Campsite1_02	You're really starting to get the hang of that watch. I'm impressed.
+Max_Campsite1_03	Maybe Zombozo had an unhappy childhood. Bet his grandpa never took him on a cross-country adventure!
+Max_Campsite2_01	I think this storm is actually getting worse!
+Max_Campsite2_02	No way this storm is natural. We should find out what's happening.
+Max_Campsite2_03	I thought Queen Bee was a blowhard…but she's got nothing on this storm!
+Max_Campsite3_01	Nice work dealing with that giant Weatherhead. Hope that's the only one they had…
+Max_Campsite3_02	It's nice not to have a crisis to deal with for a change.
+Max_Campsite3_03	Is it just me, or are the Weatherheads getting a little predictable?
+Max_CampsiteGeneral_01	Hi.
+Max_CampsiteGeneral_02	What's up?
+Max_CampsiteGeneral_03	You need something?
+Zombozo_Taunt_01	Are we having fun yet?
+Zombozo_Taunt_02	This is a BLAST!
+Zombozo_Taunt_03	Are you even trying to win?
+Zombozo_Cheer_01	Ooo! That'll leave a mark!
+Zombozo_Cheer_02	Boom! Ha ha ha!
+Zombozo_Cheer_03	Bullseye!
+Zombozo_Frustrated_01	Stand still!
+Zombozo_Frustrated_02	Aaaagh!
+Zombozo_Frustrated_03	I want a do-over!
+Zombozo_Frustrated_04	Grrrr!
+Zombozo_Frustrated_05	NO!!!!!
+Zombozo_Activate_01	Come on, come ON!
+Zombozo_Activate_02	Stupid cannon, I oughta…
+Zombozo_Activate_03	What is WRONG with you?
+Zombozo_PhaseSwitch_01	You're not playing fair!
+Zombozo_PhaseSwitch_02	I demand that you stop winning!
+Zombozo_PhaseSwitch_03	This isn't funny anymore!
+Zombozo_Victory_01	Despite appearances, I'm not clowning around.
+Zombozo_Victory_02	Thanks for playing.
+Zombozo_Victory_03	That's life in the bigtop, kid.
+Zombozo_IsHit_04	Ow!
+Zombozo_IsHit_05	Stop doing that!
+QueenBee_OpeningLine_01	This severe beating is being filmed before a live studio audience!
+QueenBee_Fans_01	Activate the fans!
+QueenBee_Fans_02	Fans on!
+QueenBee_Fans_03	Fans to maximum blow!
+QueenBee_Curtains_01	Curtains!
+QueenBee_Curtains_02	Pull the curtains!
+QueenBee_Curtains_03	Curtains…now!
+QueenBee_BigBomb_01	Fire in the hive!
+QueenBee_BigBomb_02	Incoming!
+QueenBee_BigBomb_03	Catch!
+QueenBee_Frustrated_01	That's not in the script!
+QueenBee_Frustrated_02	You're ruining my big scene!
+QueenBee_Frustrated_03	Quit killing my buzz!
+QueenBee_Frustrated_04	Aaagh!
+QueenBee_Frustrated_05	Grrrrr!
+QueenBee_DoItMyself_01	Idiots! I'll handle him myself!
+QueenBee_DoItMyself_02	Ugh! What am I under-paying you for?
+QueenBee_DoItMyself_03	<sigh> If you want something done right...
+QueenBee_Taunt_01	Keep it up! It's great for the ratings!
+QueenBee_Taunt_02	I smell a syndication deal!
+QueenBee_Taunt_03	Best. Show. EVER!
+QueenBee_CallMinions_01	Drones! Attend!
+QueenBee_CallMinions_02	What are you waiting for? Get him!
+QueenBee_CallMinions_03	Get in there and fight, you fools!
+QueenBee_Victory_01	Aaaaaand…scene.
+QueenBee_Victory_02	You'll never work in this town again.
+QueenBee_Victory_03	I'm afraid you've been cancelled.
+QueenBee_IsHit_04	Ow! My ratings!
+QueenBee_IsHit_05	Stop it!
+WHPrime_Taunt_01	You are being taunted. So there.
+WHPrime_Taunt_02	I would boast of my prowess, but Weatherheads do not boast.
+WHPrime_Taunt_03	My success subroutine indicates that a taunt is appropriate at this juncture.
+WHPrime_RArm_Destroyed_01	Ow. My arm.
+WHPrime_RArm_Destroyed_02	Right arm non-functional.
+WHPrime_LArm_Destroyed_01	I have been disarmed.
+WHPrime_LArm_Destroyed_02	Left arm destroyed.
+WHPrime_ChestDamaged_01	Upper body injury detected.
+WHPrime_ChestDamaged_02	If I felt pain, I would currently feel it in my chest.
+WHPrime_ChestDamaged_03	My chest area has been compromised.
+WHPrime_ChestDestroyed_01	Chest failure. Cannon disabled.
+WHPrime_ChestDestroyed_02	Chest systems offline.
+WHPrime_ChestDestroyed_03	Chest destroyed. My heart would break if I had a heart. But I do not.
+WHPrime_HeadDamaged_01	I am half-facing defeat.
+WHPrime_HeadDamaged_02	Cranial region malfunction detected.
+WHPrime_HeadDamaged_03	I compute that that will leave a mark.
+WHPrime_Defeated_01	This must be what defeat feels like. I wouldn't know.
+WHPrime_Defeated_02	Failure is not an option. Oh. Wait.
+WHPrime_Defeated_03	This will void my warranty.
+WHPrime_Victory_01	I would revel in my success if I reveled. Which I don't.
+WHPrime_Victory_02	If I gloated--which I don't--I would now be gloating.
+WHPrime_Victory_03	Insert appropriate robot superiority boast and/or victory pun here.
+CPJuggler_Taunt_02	Come and get me!
+CPJuggler_Taunt_03	That all you got?
+CPJuggler_IsHit_04	Ow!
+CPJuggler_IsHit_05	Hey!
+CPJuggler_IncomingUltimate_04	WOW!
+CPJuggler_IncomingUltimate_05	Yowza!
+Tweedledee_Taunt_01	Check out this clown!
+Tweedledee_Taunt_02	Huh huh ha ha ha!
+Tweedledee_Taunt_03	Come get some!
+Tweedledee_IsHit_04	Ouch!
+Tweedledee_IsHit_05	Ooof!
+Tweedledee_Attack_05	Hammer time!
+Tweedledee_IncomingUltimate_04	WOAH!
+Tweedledee_IncomingUltimate_05	YIKES!
+CBoxer_Taunt_01	Get over here!
+CBoxer_Taunt_02	Put up yer dukes!
+CBoxer_IsHit_04	Owie!
+CBoxer_IsHit_05	Oooch!
+CBoxer_IncomingUltimate_04	GEEZ!
+CBoxer_IncomingUltimate_05	WOAH NELLY!
+BGSpider_Taunt_02	Armed and dangerous!
+BGSpider_Taunt_03	I got a leg up on you…
+BGSpider_IsHit_04	Yow!
+BGSpider_IsHit_05	Ugh!
+BGSpider_IncomingUltimate_04	Uh oh.
+BGSpider_IncomingUltimate_05	Oh boy.
+BGBee_Taunt_01	Float like a butterfly, sting like a me.
+BGBee_Taunt_02	I got a point to make…
+BGBee_IsHit_04	D'oh!
+BGBee_IsHit_05	Ow!
+BGBee_Attack_05	Poke!
+BGBee_Defeated_05	Buzz kill!
+BGBee_IncomingUltimate_04	Eep!
+BGBee_IncomingUltimate_05	Yikes!
+BGScorpion_Taunt_02	Feel my sting!
+BGScorpion_Taunt_03	You got nothin'!
+BGScorpion_IsHit_04	My tail!
+BGScorpion_IsHit_05	Ouch!
+BGScorpion_IncomingUltimate_04	Yipe!
+BGScorpion_IncomingUltimate_05	Gaaah!
+WHRain_Taunt_01	Insert taunt here.
+WHRain_Taunt_02	I am not programmed to taunt.
+WHRain_Taunt_03	I would laugh if I laughed. But I do not.
+WHRain_IsHit_01	Hit registered.
+WHRain_IsHit_02	Ow.
+WHRain_IsHit_03	Ugh.
+WHRain_IsHit_04	Oof.
+WHRain_IsHit_05	Ouch.
+WHRain_Attack_05	Attack activated.
+WHRain_Defeated_01	Deactivated.
+WHRain_IncomingUltimate_04	Woah.
+WHRain_IncomingUltimate_05	Wow.
+WHLightning_Taunt_01	Taunt subroutine activated.
+WHLightning_Taunt_02	I would make a shock pun if I punned. But I do not.
+WHLightning_Taunt_03	Ha. Ha. Ha.
+WHLightning_IsHit_01	Impact detected.
+WHLightning_IsHit_02	Ugh.
+WHLightning_IsHit_03	Ouch.
+WHLightning_IsHit_04	Owie.
+WHLightning_IsHit_05	Ow.
+WHLightning_Attack_01	Attacking…
+WHLightning_Attack_02	Zap.
+WHLightning_Defeated_01	Unit destroyed.
+WHLightning_IncomingUltimate_04	Danger detected.
+WHLightning_IncomingUltimate_05	Oh no.
+WHWind_Taunt_01	Attempting witty wind-related rejoinder…
+WHWind_Taunt_02	I would taunt if I taunted. Which I don't.
+WHWind_Taunt_03	Activate evil laugh. Muwahaha.
+WHWind_IsHit_01	Impact registered.
+WHWind_IsHit_02	Ugh.
+WHWind_IsHit_03	Oof.
+WHWind_IsHit_04	Ouch.
+WHWind_IsHit_05	Ow.
+WHWind_Attack_01	Activating attack.
+WHWind_Attack_02	Blowing…
+WHWind_Defeated_01	I've blown a fuse…
+WHWind_IncomingUltimate_04	Uh oh.
+WHWind_IncomingUltimate_05	Not good.
+Vox_Scn1_Tut_01	Don’t fry this at home!
+Vox_Scn1_Tut_02	Oops.
+Vox_Scn1_Tut_03	What do you call THAT?!?
+Vox_Scn1_Tut_04	Awesome? No, wait...ULTIMATE!
+Vox_Scn1_Tut_05	I just bought that tent last week.
+Vox_Scn1_Tut_06	You’re in for it this time!
+Vox_Scn1_Tut_07	Sorry, Grandpa Max.
+Vox_Scn1_Tut_08	No big deal. Just gives me an excuse to visit that new sporting goods store when we get to town!
+Vox_Scn1_Tut_10	Besides, that’s what your allowance is for. I think six months worth or so should buy a really nice replacement...
+Vox_Scn2_PARADE_01	...maybe they’ll be having a grand opening tent sale! Maybe something in the three- to four-month’s allowance range.
+Vox_Scn2_PARADE_02	I guess we won’t be finding out any time soon. Looks like it’s parade day. No way we’re getting past that crowd.
+Vox_Scn2_PARADE_03	Nice! Looks fun! Let’s check it out!
+Vox_Scn2_PARADE_04	It sure doesn’t look like they’re having fun...
+Vox_Scn2_PARADE_05	Yeah...and I see why!
+Vox_Scn2_PARADE_06	Is this the most fun EVER or is it just me? Oh right. It IS just me! Your happiness should be just about sucked dry by now!
+Vox_Scn2_PARADE_07	I gotta stop him! He’s stealing people’s happiness!
+Vox_Scn2_PARADE_08	I’m not happy about you going up against Zombozo alone...
+Vox_Scn2_PARADE_09	Yeah...that might not be such a great idea...
+Vox_Scn2_PARADE_10	It must already be affecting you guys! Don’t worry...I got this!
+Vox_Scn2_PARADE_11	Well, look who’s here! Luckily, I’m ready for you this time!
+Vox_Scn2_PARADE_12	Whoa, whoa, WOAH!
+Vox_Scn2_PARADE_14	Hah! I’d love to stick around for the fun, but I can’t stand being around all these sad sacks! Take him, boys.
+Vox_Scn3_RELAYS_01	Good work, Ben! But it looks like Zombozo got away.
+Vox_Scn3_RELAYS_02	Yeah. And it looks like the townspeople are still down in the dumps. Whatever Zombozo is doing to steal their happiness, he must still be doing it. How ‘bout you guys? You still happy?
+Vox_Scn3_RELAYS_03	As much as we ever are when you’re being all...you.
+Vox_Scn3_RELAYS_04	Now is not the time. Gwen, tell Ben what you found.
+Vox_Scn3_RELAYS_05	Right! Well, I noticed that there are a bunch of weird devices around here. They look like some kind of transmitter or relay...
+Vox_Scn3_RELAYS_06	Huh? What? Sorry...science nap. You were saying?
+Vox_Scn3_RELAYS_07	I was saying that these relays or transmitters are...
+Vox_Scn3_RELAYS_09	...that they MIGHT be what Zombozo is using to suck away people’s happiness!
+Vox_Scn3_RELAYS_10	Huh? I mean...yeah. That’s why I was so bored. I figured that out, like, forever ago.
+Vox_Scn3_RELAYS_11	Uh huh. Ben...why don’t you try to track down Zombozo and maybe look into finding a way to stop all of this.
+Vox_Scn3_RELAYS_12	But what about the happiness sucker? Won’t it, you know...suck my happiness, too?
+Vox_Scn3_RELAYS_13	The watch should protect you. But I’m taking Gwen back to the Rust Bucket. We should be safe from the effects in there.
+Vox_Scn3_RELAYS_14	I'll be fine! You guys better get as far away as you can!
+Vox_Scn3_RELAYS_15	Good idea! I feel happier already!
+Vox_Scn4_CHASE_01	Hey, clown face! Step away from the happiness sucker.
+Vox_Scn4_CHASE_02	It’s called a Buzzkill Battery.
+Vox_Scn4_CHASE_03	Yeah…that is better. Anyway, you’re finished, Zombozo.
+Vox_Scn4_CHASE_04	Actually, I’m just getting started!
+Vox_Scn4_CHASE_05	I’m just gonna catch you, you know!
+Vox_Scn5_PUZZLE_01	Don't just stand there, you idiots. He’s right behind me! Open the gate!
+Vox_Scn5_PUZZLE_02	And don’t forget the keycard again!
+Vox_Scn5_PUZZLE_03	Why do I surround myself with idiots?
+Vox_Scn5_PUZZLE_04	Hmm. Guess I gotta get my hands on that key card.
+Vox_Scn6_ZOMBOZO_01	You never give up, do you?
+Vox_Scn6_ZOMBOZO_02	Only on cleaning my room. And math homework. And this isn’t either of those things.
+Vox_Scn6_ZOMBOZO_03	Right you are! It so happens, you’ve dropped right into my favorite snare…the Wheel of Misfortune!
+Vox_Scn6_ZOMBOZO_04	You do know I’m just gonna get out of your unnecessarily elaborate trap and kick your butt, right?
+Vox_Scn6_ZOMBOZO_05	Are not.
+Vox_Scn6_ZOMBOZO_06	Am too!
+Vox_Scn6_ZOMBOZO_07	Are not, are not!
+Vox_Scn6_ZOMBOZO_08	Am too, am too!
+Vox_Scn6_ZOMBOZO_09	Are n…AAGGH! Just…
+Vox_Scn7_ZOMDEFEAT_01	Ben! You did it!
+Vox_Scn7_ZOMDEFEAT_02	Nice work, Ben!
+Vox_Scn7_ZOMDEFEAT_03	Piece of cake. Which, by the way, I could go for about now. Oh, almost forgot. Your tent problems are officially solved. And this one is way roomier than the old one.
+Vox_Scn7_ZOMDEFEAT_04	Thanks, Ben. I hope you’ve learned something from this.
+Vox_Scn7_ZOMDEFEAT_05	Yeah…next time, I’ll be more careful when I’m testing out a new power. I might end up hurting more than a tent.
+Vox_Scn7_ZOMDEFEAT_06	It was a pretty cool power, though…
+Vox_Scn7_ZOMDEFEAT_07	I know, right? Wonder if all of my forms have an Ultimate power like that?
+Vox_Scn7_ZOMDEFEAT_08	Let’s figure that out…later.
+Vox_Scn7_ZOMDEFEAT_09	That’ll teach you. Stupid…
+Vox_Scn7_ZOMDEFEAT_10	Beeeeeeeeeeeeeeeeeeeeeees!!!!!
+Vox_Scn8_START2_01	If you keep doing that, you’re only gonna make it mad.
+Vox_Scn8_START2_02	If you want my advice…
+Vox_Scn8_START2_03	Which <ugh>. I <ergh>. Do <oof>. Not <agh>.
+Vox_Scn8_START2_04	Whatever. Just don’t come crying to me when you get stung.
+Vox_Scn8_START2_05	After all the bad guys I’ve taken down—some of which are, like, a gazillion times the size of a bee—you should show some respect for my awesome moves.
+Vox_Scn8_START2_06	Yaaaaah!
+Vox_Scn8_START2_07	This seems like deja vu…or bee ja-vu…but you really need to keep that ego in check, Ben. An inflated ego always gets in the way of success.
+Vox_Scn8_START2_08	Yeah…but this isn’t about ego. It’s about…
+Vox_Scn8_START2_09	Heeee-YAH!
+Vox_Scn8_START2_10	…BEE go.
+Vox_Scn8_START2_11	Ben!!!!!
+Vox_Scn8_START2_12	Aw, come on…that’s A-game pun material.
+Vox_Scn8_START2_13	Not worried about puns at the moment…
+Vox_Scn8_START2_14	Oh.
+Vox_Scn8_START2_15	Little help?
+Vox_Scn8_START2_16	The Bug Gang! Don’t worry, Gwen and Grandpa!
+Vox_Scn8_START2_17	XLR8 is on the case!
+Vox_Scn9_RAVINE_01	Hey! You’re got here just in time to see us…
+Vox_Scn9_RAVINE_02	…TRASH this place.
+Vox_Scn9_RAVINE_03	Really? That’s what you’re going with?
+Vox_Scn9_RAVINE_04	Bad guys get to do puns, too!
+Vox_Scn9_RAVINE_05	I gotta find a way through!
+Vox_Scn9_RAVINE_06	Hmmmm…
+Vox_Scn10_BOMB_01	I’m just sayin’, Queen Bee is not gonna be happy if we wreck her door.
+Vox_Scn10_BOMB_02	And she’ll be mad if we told her we lost the keys, too. I say we do it.
+Vox_Scn10_BOMB_03	Geez. Another one? Do you guys own a bomb factory or what?
+Vox_Scn10_BOMB_04	You! Come on…let’s give the kid a SWARM welcome!
+Vox_Scn10_BOMB_05	Okay…that one was actually kinda good.
+Vox_Scn11_HIVE_01	What the…?
+Vox_Scn11_HIVE_02	Before I introduce my next guest…me…let’s have a big round of applause for….
+Vox_Scn11_HIVE_03	ME!
+Vox_Scn11_HIVE_04	Booooooo!
+Vox_Scn11_HIVE_05	Booooooo!
+Vox_Scn11_HIVE_06	I’m having a really bad daaaaaaaaaaaaay!
+Vox_Scn11_HIVE_07	We’ll BEE right back.
+Vox_Scn11_HIVE_08	Aw, man! I gotta find that place and rescue Gwen and Grandpa Max!
+Vox_Scn12_QUEEN_01	Whoa! Um…ahem.
+Vox_Scn12_QUEEN_02	To BEE or not to BEE!
+Vox_Scn12_QUEEN_03	Boo!
+Vox_Scn12_QUEEN_04	Boo! Boo!
+Vox_Scn12_QUEEN_05	Geez. Tough room.
+Vox_Scn12_QUEEN_06	No, you walking water balloon…it’s just MY room. I am about to make history with the highest-rated live show featuring an insectoid host ever produced.
+Vox_Scn12_QUEEN_07	Well, I’m sorry, but I have to put a DAMPER on your plans.
+Vox_Scn12_QUEEN_08	Boo!
+Vox_Scn12_QUEEN_09	Oh, I don't think so. I have a feeling my ratings will go through the roof. When I put you through the roof!
+Vox_Scn12_QUEEN_10	Bring it on, bee lady!
+Vox_Scn13_EP2END_01	No need to thank me, world…but you are welcome!
+Vox_Scn13_EP2END_02	Um…Ben? Hate to break it to you but, when you two started fighting, the transmitter was destroyed.
+Vox_Scn13_EP2END_03	Aw, man! Then nobody saw it.
+Vox_Scn13_EP2END_04	We did, Ben. And you saved us…and all of these people.
+Vox_Scn13_EP2END_05	Right!
+Vox_Scn13_EP2END_06	Alright, everyone…selfie line forms to the right! No pushing and shoving. I’ll make time for everybody.
+Vox_Scn13_EP2END_07	…AND it’s what you do when nobody is watching and WITHOUT expectation of a reward that’s really important.
+Vox_Scn13_EP2END_08	Yeah. Sorry. Ego in check…check. Guess we should call the police to pick up Queen Bee. Then, we…
+Vox_Scn13_EP2END_09	I regret nothiiiiiiiiiiiiiiiiing…
+Vox_Scn13_EP2END_10	Whoa!
+Vox_Scn13_EP2END_11	This does not look good!
+Vox_Scn13_EP2END_12	I gotta do something to stop it!
+Vox_Scn13_EP2END_13	Not yet! We need to come up with a plan to deal with this! Let’s get these people out of here and regroup at the campsite.
+Vox_Scn14_START3_01	I’ve never seen a storm this bad!
+Vox_Scn14_START3_02	Something’s not right about this. It appeared too suddenly and it’s way too strong to be natural.
+Vox_Scn14_START3_03	Grandpa! Ben! I think I see somebody over that way!
+Vox_Scn14_START3_04	Come on, kids. They might need our help!
+Vox_Scn14_START3_05	Guess we should have known…
+Vox_Scn14_START3_06	Our successful return to this world has been followed by an equally successful start to our new terraforming initiative.
+Vox_Scn14_START3_07	I would be ecstatic about this turn of events, if I felt emotions. Which I do not.
+Vox_Scn14_START3_08	So much for investigating what they’re up to. Gotta love villains who monologue.
+Vox_Scn14_START3_09	Nothing left now but the beat down.
+Vox_Scn14_START3_10	We should feel shame at revealing our plans in such a stereotypical manner—and concern for the approaching alien.
+Vox_Scn14_START3_11	If we felt shame. Or fear.
+Vox_Scn14_START3_12	Which we do not.
+Vox_Scn14_START3_13	Come on, Grandpa!
+Vox_Scn14_START3_14	No! The storm is too dangerous. Let’s head back to the Rust Bucket. Ben can handle this.
+Vox_Scn15_UPGRADE_01	Whoooooooooaaaaaaa!
+Vox_Scn15_UPGRADE_02	Ben! Are you alright?
+Vox_Scn15_UPGRADE_03	Yeah. Actually, I feel awesome! That lightning kind of upgraded Upgrade!
+Vox_Scn15_UPGRADE_04	Great! How ‘bout you put that Upgrade drill upgrade to good use?	##GB:Great! How ‘bout you put that Upgrade drill to good use?
+Vox_Scn15_UPGRADE_05	I’ll try to do my BIT.
+Vox_Scn15_UPGRADE_06	Yeaaaah. You should probably keep working on that…
+Vox_Scn16_TORNADO_01	Uggh! Gotta work on those landings…
+Vox_Scn16_TORNADO_02	Hello! That looks important.
+Vox_Scn16_TORNADO_03	Looks like there’s some kind of switch at the top. I bet if I shut this tower down, the storm stops.
+Vox_Scn16_TORNADO_04	Guess I better find a way up there, then.
+Vox_Scn16_TORNADO_05	And the faster, the better.
+Vox_Scn17_PRIME_01	Aw, man. I should have known this was too easy…
+Vox_Scn17_PRIME_02	Hey, big guy. How’s the weather up there?
+Vox_Scn17_PRIME_03	Your pun would lack humor even if that were something I could appreciate. And I, Weatherhead Prime, would be filled with rage at your meddling if I felt rage, which…
+Vox_Scn17_PRIME_04	Yeah, yeah, yeah. Which you don’t. I think you guys have pretty much beaten that into the ground at this point.
+Vox_Scn17_PRIME_05	No. The beating into the ground commences…now.
+Vox_Scn17_PRIME_06	Oh boy…
+Vox_Scn18_ENDING_01	Cannot compensate for gravity and momentum. Plot-ending collision imminent!
+Vox_Scn18_ENDING_02	Aaaaaaaaaaaaah!
+Vox_Scn18_ENDING_03	Oh, no!
+Vox_Scn18_ENDING_04	Ben!!!!!
+Vox_Scn18_ENDING_05	I don’t see him! Do you see him? BEN!!!!!
+Vox_Scn18_ENDING_06	Somebody call for a hero?
+Vox_Scn18_ENDING_07	Ow! What was that for?
+Vox_Scn18_ENDING_08	For scaring us, that’s what!
+Vox_Scn18_ENDING_09	So…um. Don’t do that again.
+Vox_Scn18_ENDING_10	We’re just glad you’re alright.
+Vox_Scn18_ENDING_11	Alright? I was, like, super AWESOME!
+Vox_Scn18_ENDING_12	I was all like, “BAM!” And giant robot guy was like, “RAWR!”
+Vox_Scn18_ENDING_13	Then he was all like, “I don’t feel feelings,” and I was like, “Bet you’ll feel THIS!” And, then…
+Vox_Scn18_ENDING_14	There’s nothing we can do to shut you up, is there?
+Vox_Scn18_ENDING_15	Nope.
+Vox_Scn18_ENDING_16	Alright. You were saying?
+Vox_Scn18_ENDING_17	Where was I. Oh, yeah! So I was like, “you’ll feel this,” and he was like BOOSH! …
+Achievement_Name_01	Hero Time
+Achievement_Name_02	The Prime Destructive
+Achievement_Name_03	And Then There Were Ten
+Achievement_Name_04	Ben 10%
+Achievement_Name_05	SUMO Blue
+Achievement_Name_06	SUMO Red
+Achievement_Name_07	SUMO Gold
+Achievement_Name_08	Last Laugh
+Achievement_Name_09	Buzz Off
+Achievement_Name_10	Collateral Damage
+Achievement_Name_11	City Escape
+Achievement_Name_12	Not Much Funhouse
+Achievement_Name_13	In a Scrap
+Achievement_Name_14	Hive Five
+Achievement_Name_15	Canyonot?
+Achievement_Name_16	Torn-ay-do Torn-ah-do
+Achievement_Name_17	Sweet Moves
+Achievement_Name_18	Action Hero
+Achievement_Name_19	Strike!
+Achievement_Name_20	Having a Blast
+Achievement_Name_21	Riding the Storm
+Achievement_Name_22	No Small Feet
+Achievement_Name_23	To Bee or not to Bee
+Achievement_Name_24	Time to Throw Stuff
+Achievement_Name_25	...at the Speed of Sound
+Achievement_Name_26	Well Done
+Achievement_Name_27	Mind Over Matter
+Achievement_Name_28	Power Plant
+Achievement_Name_29	Gotta Go Slow
+Achievement_Name_30	Punchline
+Achievement_Name_31	Diamond Ring
+Achievement_Name_32	Body Surfing
+Achievement_Name_33	A Stunning Display
+Achievement_Name_34	Objectively Skilled
+Achievement_Name_35	Didn’t Feel a Thing
+Achievement_Name_36	Ultimate Force
+Achievement_Name_37	They Felt That One
+Achievement_Name_38	Omnitricks
+Achievement_Name_39	Bentuition
+Achievement_Descr_01	Earn every trophy in the game
+Achievement_Descr_02	Finish the game on any difficulty
+Achievement_Descr_03	Completely upgrade all aliens
+Achievement_Descr_04	Completely upgrade one alien
+Achievement_Descr_05	Collect a Sumo Slammer card
+Achievement_Descr_06	Collect half of the Sumo Slammer cards
+Achievement_Descr_07	Collect every Sumo Slammer card
+Achievement_Descr_08	Defeat Zombozo
+Achievement_Descr_09	Defeat Queen Bee
+Achievement_Descr_10	Destroy 5 objects with a thrown enemy
+Achievement_Descr_11	Complete “The City” in under 15 minutes
+Achievement_Descr_12	Complete ‘The Funhouse’ in under 15 minutes
+Achievement_Descr_13	Complete ‘The Scrapyard’ in under 15 minutes
+Achievement_Descr_14	Complete ‘The Hive’ in under 15 minutes
+Achievement_Descr_15	Complete ‘The Canyon’ in under 15 minutes
+Achievement_Descr_16	Complete ‘The Tornado’ in under 15 minutes
+Achievement_Descr_17	Achieve a combo of 50
+Achievement_Descr_18	Achieve a combo of 100
+Achievement_Descr_19	Hit 5 enemies with a single rolling Tweedledee
+Achievement_Descr_20	Cause a chain reaction of 5 exploding Bumblebees
+Achievement_Descr_21	Reach the top of the Weatherhead Tower without falling off
+Achievement_Descr_22	Defeat Zombozo without taking damage
+Achievement_Descr_23	Defeat Queen Bee without taking damage
+Achievement_Descr_24	Defeat 3 enemies with a single Four Arms throw
+Achievement_Descr_25	Defeat 5 enemies with a single Cannonbolt roll
+Achievement_Descr_26	Defeat 3 enemies with a single use of Heatblast’s ability.
+Achievement_Descr_27	Hit 5 different enemies with a single shot from Grey Matter
+Achievement_Descr_28	Defeat 5 enemies with a single use of Wildvine’s ability
+Achievement_Descr_29	Defeat a Pie Juggler before their pie hits the ground with XLR8’s ability
+Achievement_Descr_30	Dodge Weatherhead lightning, then hit the attacking enemy by using Upgrade’s ability
+Achievement_Descr_31	Hit 10 enemies with a single use of Diamondhead’s ability.
+Achievement_Descr_32	Defeat 3 enemies with a single use of Overflow’s ability.
+Achievement_Descr_33	Stun a self-destructing Bumblebee with Stinkfly’s ability
+Achievement_Descr_34	Complete 30 Bonus Objectives
+Achievement_Descr_35	Defeat the Weatherhead Prime without taking damage
+Achievement_Descr_36	Defeat 10 enemies with a single Ultimate Ability
+Achievement_Descr_37	Defeat 2 enemies with a Weatherhead Drone
+Achievement_Descr_38	Defeat an enemy as each of the 10 aliens in one fight
+Achievement_Descr_39	Defeat 10 enemies as Ben
+Achievement_Descr_40	Catch up to the Rustbucket without taking damage
+Tutorial_Prompt_01	Press &Counter; to counter an enemy attack
+Tutorial_Prompt_02	Use &Move; to move around
+Tutorial_Prompt_03	Use &Move; or &Move2; to move around
+Tutorial_Prompt_04	Press &Jump; to jump
+Tutorial_Prompt_05	Press &Attack; to attack
+Tutorial_Prompt_06	Use &Alien Select; to switch to a different alien
+Tutorial_Prompt_07	Press &Combat Ability; to use your alien's unique ability	##GB:Press and hold &Combat Ability; to use your alien's unique ability
+Tutorial_Prompt_08	Press &Ultimate; to unleash your true power!
+Tutorial_Prompt_09	Press &Dash; to quickly dash forward
+Tutorial_Prompt_10	Press &Dash; or &Dash2; to quickly dash forward
+Tutorial_Prompt_11	Press &Coup-de-gras; to perform a finishing blow
+Tutorial_Prompt_12	Press &Interact; to bypass certain obstacles
+Tutorial_Prompt_13	Press &Alien Select; to switch to Four Arms
+Tutorial_Prompt_14	Press &Alien Select; to switch to Cannonbolt
+Tutorial_Prompt_15	Press &Alien Select; to switch to Wildvine
+Tutorial_Prompt_16	Press &Alien Select; to switch to Upgrade
+Tutorial_Prompt_17	Press &Alien Select; to switch to Heatblast
+Tutorial_Prompt_18	Press &Alien Select; to switch to Grey Matter
+Tutorial_Prompt_19	Press &Alien Select; to switch to XLR8
+Tutorial_Prompt_20	Press &Alien Select; to switch to Diamondhead
+Tutorial_Prompt_21	Press &Alien Select; to switch to Stinkfly
+Tutorial_Prompt_22	Press &Alien Select; to switch to Overflow
+Tutorial_Prompt_23	Do you wish to skip the tutorial?
+Time_01	Seconds
+Time_02	Minutes
+Time_03	Hours
+Loading_Screen_01	You'll get tired if you dash too often. Try to only dash when you really need it!
+Loading_Screen_02	Power up your aliens by spending collected points on the Boost screen.
+Loading_Screen_03	Certain aliens are better against certain enemies.
+Loading_Screen_04	More powerful alien abilities cost more energy to use. Keep an eye on how much you have remaining!
+Loading_Screen_05	Wildvine and Four Arms can throw enemies off ledges for an easy KO.
+Loading_Screen_06	Can't keep up with a fast enemy? Try an alien with long range attacks.
+Loading_Screen_07	There's no penalty for switching to a different alien. Don't be afraid to experiment!
+Loading_Screen_08	Bonus Objectives are a great way to earn points for Boosts. Try to do as many as you can!
+Loading_Screen_09	There are 3 Sumo Slammer cards hidden in each level. Try to find them all!
+Loading_Screen_10	If you take too much damage, you'll revert to human form. Avoid danger until you can transform again!
+Loading_Screen_11	Smash objects and enemies to get boost points.  You can spend these at boost stations to make your aliens more powerful!	##GB:Smash objects and enemies to get boost points. You can spend these at boost stations to make your aliens more powerful!
+Loading_Screen_12	Each alien can perform a unique combat ability by pressing &Combat Ability;.  Each time you use one, it uses up energy.  But don't worry, punching enemies fills it back up again.	##GB:Each alien can perform a unique combat ability by pressing &Combat Ability;. Each time you use one, it uses up energy. But don't worry, punching enemies fills it back up again.
+Loading_Screen_13	Knocking out enemies will fill up your Omnitrix.  When full, press &Ultimate; to unleash an aliens ultimate power!	##GB:Knocking out enemies will fill up your Omnitrix. When full, press &Ultimate; to unleash an aliens ultimate power!
+Loading_Screen_14	If you need to make a quick getaway, press &Dash; to dash.
+XB1_Achievement_Description_01	You've completed every Achievement in Ben 10! Congratulations!
+XB1_Achievement_Description_02	You've completed the game. Thanks for playing!
+XB1_Achievement_Description_03	You've unlocked every Boost for all your alien forms! Time to show off your awesome skills!
+XB1_Achievement_Description_04	You've unlocked every Boost for one of your aliens! Don't forget to try the others.
+XB1_Achievement_Description_05	You've found your first Sumo Slammer card. Keep building your collection!
+XB1_Achievement_Description_06	You've discovered half of the Sumo Slammer cards in the game!
+XB1_Achievement_Description_07	You've found every Sumo Slammer card in the game! Great job!
+XB1_Achievement_Description_08	You've survived the Wheel of Misfortune and put an end to Zombozo's evil schemes.
+XB1_Achievement_Description_09	You've survived the Hive and saved Queen Bee's "captive" audience.
+XB1_Achievement_Description_10	You've ruined five objects and an enemy's day in a single throw.
+XB1_Achievement_Description_11	It must be rush hour! You've completed "The City" in under 15 minutes.
+XB1_Achievement_Description_12	You've ruined Zombozo's day by completing "The Funhouse" in under 15 minutes!
+XB1_Achievement_Description_13	Gotta rescue Gwen and Max! You've completed "The Scrapyard" in under 15 minutes.
+XB1_Achievement_Description_14	You've survived the worst show ever made and completed "The Hive" in under 15 minutes!
+XB1_Achievement_Description_15	You've moved like lightning and completed "The Canyon" in under 15 minutes!
+XB1_Achievement_Description_16	Bet they felt that! You've completed "The Tornado" in under 15 minutes!
+XB1_Achievement_Description_17	You've achieved a combo of 50 or more, and upset 50 or so bad guys in the process.
+XB1_Achievement_Description_18	You've achieved a combo of 100 or more, showcasing your mastery of punching a whole lot.
+XB1_Achievement_Description_19	You've mastered the long-lost art of clown bowling and hit 5 enemies with a rolling Tweedledee.
+XB1_Achievement_Description_20	You've defeated 5 Bumblebees by barely lifting a finger.
+XB1_Achievement_Description_21	Reach the top of the Weatherhead Tower without falling off.
+XB1_Achievement_Description_22	You've defeated Zombozo without taking a single point of damage! Great job!
+XB1_Achievement_Description_23	You've defeated the Queen Bee without taking a single point of damage! Amazing!
+XB1_Achievement_Description_24	You've defeated three especially aerodynamic enemies with a single Four Arms throw.
+XB1_Achievement_Description_25	You've flattened 6 enemies with a single Cannonbolt roll!
+XB1_Achievement_Description_26	You're heating up! You've defeated 3 enemies with a single use of Heatblast's combat ability.
+XB1_Achievement_Description_27	Who needs brains when you have lasers? You've hit 5 enemies with a single shot from Grey Matter!
+XB1_Achievement_Description_28	You've taken 5 enemies for a spin and defeated them all with a single use of Wildvine's ability!
+XB1_Achievement_Description_29	You've confused a Pie Juggler by defeating them while their pie was airborne with XLR8's ability.
+XB1_Achievement_Description_30	You've shocked a Weatherhead by dodging lightning and following up with a punch from Upgrade.
+XB1_Achievement_Description_31	You've ruined 10 enemies days by hitting them simultaneously with Diamondhead's ability.
+XB1_Achievement_Description_32	Three enemies are all washed up after you defeated them with a single use of Overflow's ability.
+XB1_Achievement_Description_33	You saved a Bumblebee by stunning it out of it's self-destruct (then probably defeated it anyway).
+XB1_Achievement_Description_34	You proved that you're a skilled combatant (and a good listener) by completing 30 bonus objectives.
+XB1_Achievement_Description_35	You've defeated the Weatherhead Prime without being hit! Incredible!
+XB1_Achievement_Description_36	You've shown remarkably little restraint by defeating 10 enemies with a single Ultimate Ability.
+XB1_Achievement_Description_37	Gotta bounce! You've defeated 2 enemies with a spinning Weatherhead Drone.
+XB1_Achievement_Description_38	You've shown mastery over the Omnitrix by using all forms in one fight.
+XB1_Achievement_Description_39	It's great that you're so enthusiastic, but please use the Omnitrix. It took a lot of time to make.
+UI_NobodyisSignedIn	Nobody is signed in
+UI_OutOfMemory_ps4	Your PlayStation®4 system is out of memory.
+UI_HappinessSucker_01	Destroy Happiness Sucker
+UI_HappinessSucker_02	Destroy Buzzkill Battery
+UI_Generator	Destroy Generator
+XB1_HeroStats_Name_01	Highest Combo
+XB1_HeroStats_Name_02	Quickest Canyon Run
+XB1_HeroStats_Name_03	Quickest City Run
+XB1_HeroStats_Name_04	Quickest Funhouse Run
+XB1_HeroStats_Name_05	Quickest Hive Run
+XB1_HeroStats_Name_06	Quickest Scrapyard Run
+XB1_HeroStats_Name_07	Quickest Tornado Run
+XB1_Presence_01	At the Campsite
+XB1_Presence_02	Being a Hero in the City
+XB1_Presence_03	Being a Hero in "Fun" House
+XB1_Presence_04	Being a Hero in The Scrapyard
+XB1_Presence_05	Being a Hero in Queen Bee's Hive
+XB1_Presence_06	Being a Hero in The Canyon
+XB1_Presence_07	Being a Hero in the Tornado

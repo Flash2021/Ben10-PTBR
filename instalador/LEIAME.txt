@@ -1,0 +1,46 @@
+﻿BEN 10 - TRADUÇÃO PT-BR v1.0
+============================
+
+Tradução PT-BR: Flash21
+Apoie o tradutor (opcional): https://livepix.gg/flash21
+Arquivos da tradução: https://github.com/Flash2021/Ben10-PTBR
+
+Jogo original: Ben 10 (2017), da Torus Games / Outright Games (versão Steam).
+
+O QUE É TRADUZIDO
+- Menus (principal, pausa, opções, controles, loja de reforços, cartas Sumô),
+  inclusive os nomes dos idiomas.
+- Legendas de todas as cenas e falas do Ben, dos aliens, da Gwen, do Vovô Max
+  e dos vilões durante as fases.
+- Tutoriais, dicas da tela de carregamento e textos das conquistas no jogo.
+- Placas do cenário: Ferro-Velho do Doce Sam, entrada do parque, cabines de
+  ingressos, placas de rua e caixa do correio.
+
+O português entra no lugar do inglês (os outros idiomas não mudam). As vozes
+continuam em inglês, com legendas em português.
+
+Continuam no original: os nomes nos créditos, as teclas do teclado na tela
+de controles (SHIFT, CTRL, ESC...) e o que a Steam mostra fora do jogo
+(página da loja, nomes das conquistas na Steam).
+
+COMO INSTALAR
+1. Feche o jogo.
+2. Execute o instalador. Ele procura o jogo sozinho; confira o caminho
+   do "Ben10.exe" (ou clique em Procurar e selecione o executável na
+   pasta do jogo) e clique em Avançar.
+3. Abra o jogo normalmente pela Steam.
+
+O instalador confere se os arquivos do jogo são da versão esperada antes
+de mexer em qualquer coisa, e guarda uma cópia dos originais em
+"PTBR_Traducao\originais", dentro da pasta do jogo.
+
+COMO DESINSTALAR
+Painel de Controle > Programas > "Ben 10 - Tradução PT-BR".
+Os arquivos originais do jogo são restaurados.
+(Também funciona usar "Verificar integridade dos arquivos" na Steam.)
+
+SE A STEAM ATUALIZAR O JOGO
+Se a Steam restaurar os arquivos, o jogo volta para o inglês: basta
+executar o instalador de novo. Se o instalador disser que os arquivos
+não são da versão esperada, o jogo recebeu uma atualização e a
+tradução precisa ser ajustada para a nova versão.

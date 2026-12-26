@@ -1,0 +1,197 @@
+GameName	Ben 10
+UI_FourArms	Quatro Braços
+UI_Cannonbolt	Bala de Canhão
+UI_Wildvine	Cipó Selvagem
+UI_Upgrade	Ultra-T
+UI_Overflow	Ameaça Aquática
+UI_GreyMatter	Massa Cinzenta
+UI_Heatblast	Chama
+UI_Diamondhead	Diamante
+UI_Stinkfly	Insectóide
+UI_XLR8	XLR8
+UI_Ben	Ben
+UI_Gwen	Gwen
+UI_Max	Max
+UI_Zombozo	Zombozo
+UI_QueenBee	Rainha Abelha
+UI_WeatherHeadPrime	Cabeça-do-Tempo Prime
+UI_Version	PS4_005	XboxOne_004
+UI_StartGame	Aperte &StartGame; para começar o jogo
+UI_OutOfMemory	Não há espaço livre suficiente no disco rígido para salvar.
+UI_OutOfMemory_Switch	O sistema do seu Nintendo Switch(TM) está sem memória.  (Texto de depuração)
+UI_SaveGameCorrupted	Os dados estão corrompidos. Seu arquivo salvo anterior será substituído.
+UI_SwitchUsers	Aperte &SwapAccounts; para trocar de usuário
+UI_UserSignOutHeader	Usuário desconectado
+UI_UserSignOutMessage	Você se desconectou. Conecte-se de novo para jogar.
+UI_ControllerDisconnectHeader	Controle sem fio desconectado
+UI_ControllerDisconnectMessage	Seu controle foi desconectado. Conecte qualquer controle de novo para jogar.
+UI_AutosaveMessage	Este jogo salva automaticamente.\n Este ícone aparece para indicar que o jogo está salvando.
+UI_Loading	Carregando o jogo...
+UI_Continue	Continuar
+UI_NewGame	Novo jogo
+UI_Paused	Pausado
+UI_Locked	Bloqueado
+UI_AlienBoostPoints	Pontos de Reforço
+UI_LevelSelect	Escolher fase
+UI_LevelNumber	Fase {0}
+UI_LevelLocked	Bloqueada	Fase bloqueada
+UI_Level1_name	A Cidade
+UI_Level2_name	A Casa Maluca
+UI_Level3_name	O Ferro-Velho
+UI_Level4_name	A Colmeia
+UI_Level5_name	O Cânion
+UI_Level6_name	O Tornado
+UI_Jump	Pular
+UI_Counter	Contra-atacar
+UI_Dash	Arrancada
+UI_Dash_2	Arrancada	Arrancada 2
+UI_CombatAbility	Habilidade Alienígena
+UI_Ultimate	Supremo
+UI_Move	Mover
+UI_Finisher	Golpe Final
+UI_Attack	Atacar
+UI_NavAbility	Habilidade de Navegação
+UI_AlienSelect	Escolher alien
+UI_Stinkfly_Glide	Segure para planar
+UI_Resume	Continuar
+UI_Settings	Opções
+UI_Boost	Reforçar
+UI_Quit	Sair
+UI_QuitDesktop	Sair para a área de trabalho
+UI_RestartMission	Reiniciar missão
+UI_ReturnToCampsite	Voltar ao acampamento
+UI_LevelComplete	Fase concluída
+ui_leveltime	Tempo para concluir:
+ui_DamageTaken	Dano sofrido:
+ui_HighestCombo	Maior combo:
+ui_AlienPointsCollected	Total de Pontos Alienígenas coletados:
+ui_bonusAlienPoints	Pontos Alienígenas de bônus ganhos:
+UI_SumoCards	Cartas Sumô
+UI_AlienUnlocked	Alien liberado
+UI_EnemiesRemaining	Inimigos restantes
+UI_Go	JÁ!
+UI_Alien_Locked	Alien bloqueado
+UI_Graphics	Gráficos
+UI_Sound	Som
+UI_Gameplay	Jogabilidade
+UI_Quality	Qualidade
+UI_Low	Baixa
+UI_Medium	Média
+UI_High	Alta  
+UI_Ultra	Ultra
+UI_Resolution	Resolução
+UI_Windowed	Janela
+UI_Subtitles	Legendas das cenas
+UI_Off	Desligado
+UI_On	Ligado
+ui_Difficulty	Dificuldade
+UI_Easy	Fácil
+UI_Normal	Normal
+UI_Hard	Difícil
+UI_Language	Idioma
+UI_English	Português
+UI_MasterVol	Volume geral
+UI_MusicVol	Volume da música
+UI_DialogVol	Volume das falas
+UI_CounterIndicator	Aviso de contra-ataque
+UI_EffectsVol	Volume dos efeitos
+UI_Controls	Controles
+UI_Credits	Créditos
+UI_ConfirmBoost	Tem certeza de que quer reforçar este alienígena?
+UI_ConfirmExit	Tem certeza de que quer sair?
+UI_ConfirmSettings	Quer aplicar estas mudanças?
+UI_ConfirmNewGame	Começar um novo jogo vai apagar o seu progresso atual. Tem certeza de que quer começar um novo jogo?
+UI_ConfirmSkipCutscene	Tem certeza de que quer pular esta cena?
+UI_ConfirmExitToCampsite	Quer voltar ao acampamento? Você vai perder o progresso atual nesta fase.
+UI_Confirm	Confirmar
+UI_Confirmation	Confirmação
+UI_Exit	Sair
+UI_Cancel	Cancelar
+UI_Yes	Sim
+UI_No	Não
+UI_Accept	Aceitar
+UI_Back	Voltar
+UI_Enter	Entrar
+UI_CombatAbility#2	Habilidade Alienígena pronta
+UI_DefeatEnemies	Nocauteie {0} inimigos como {1}
+UI_CounterAttacks	Contra-ataque {0} ataques
+UI_UseUltimateAbility	Use um poder Supremo como {1}
+UI_UseCombatAbility	Use a habilidade alienígena de {1}
+UI_ComboScore	Chegue a um combo de {0}
+UI_TakeNoDamage	Não sofra dano
+UI_TimedCombat	Nocauteie todos os inimigos em menos de {2} segundos
+UI_ObjectiveComplete	Objetivo concluído!
+UI_FourArms_Unlocked	Quatro Braços agora pode ser escolhido no Omnitrix	Quatro Braços liberado! Capaz de dar uma surra em qualquer inimigo, Quatro Braços é a forma alienígena mais confiável do Ben. Hora de arremessar coisas!
+UI_Cannonbolt_Unlocked	Bala de Canhão agora pode ser escolhido no Omnitrix	Bala de Canhão liberado! Ele vira uma bola e rola numa velocidade incrível, e é muito mais ágil do que parece. Bota ele pra rolar!
+UI_Wildvine_Unlocked	Cipó Selvagem agora pode ser escolhido no Omnitrix	Cipó Selvagem liberado! Capaz de lutar de perto ou de longe, Cipó Selvagem é o alienígena mais versátil do arsenal do Ben. Não se preocupe: você vai criar raízes com ele.
+UI_Upgrade_Unlocked	Ultra-T agora pode ser escolhido no Omnitrix	Ultra-T liberado! Ele é líquido, máquina ou alienígena? A resposta é: sim! Lute virando líquido ou com o laser mortal do olho. Hora de dar um upgrade!
+UI_Overflow_Unlocked	Ameaça Aquática agora pode ser escolhido no Omnitrix	Ameaça Aquática liberado! Pule no meio da briga e lute com lâminas de água para dar um banho de água fria nos inimigos. 
+UI_GreyMatter_Unlocked	Massa Cinzenta agora pode ser escolhido no Omnitrix	Massa Cinzenta liberado! Mais pensador do que lutador, o que falta em tamanho ele compensa com uma poderosa arma laser alienígena. Tamanho não é documento: é a massa cinzenta que conta! 
+UI_Heatblast_Unlocked	Chama agora pode ser escolhido no Omnitrix	Chama liberado! Ilumine naturalmente as áreas escuras e derrote os inimigos de longe atirando bolas de fogo às dúzias. Hora de botar fogo na festa!
+UI_Diamondhead_Unlocked	Diamante agora pode ser escolhido no Omnitrix	Diamante liberado! Feito de diamante vivo, ele transforma os braços em espadas ou escudos e até atira lascas de diamante como arma. Hora de detonar!
+UI_Stinkfly_Unlocked	Insectóide agora pode ser escolhido no Omnitrix	Insectóide liberado! O Insectóide consegue... bem, feder e voar. Surpreendentemente forte e rápido, a gosma que ele solta é uma arma mortal. Não subestime ele!
+UI_XLR8_Unlocked	XLR8 agora pode ser escolhido no Omnitrix	XLR8 liberado! A criatura viva mais rápida que existe, o XLR8 se move tão depressa que o próprio tempo parece andar a passo de tartaruga. Se quer ser o melhor, é bom pensar rápido!
+UI_ComboLevel_2	Muito maneiro!
+UI_ComboLevel_3	Absurdo!
+UI_ComboLevel_4	DEZtruidor!
+UI_ComboLevel_5	Hora do Herói!
+UI_FourArms_Boost1_Title	Hora de arremessar coisas
+UI_FourArms_Boost2_Title	Pisão Geral
+UI_FourArms_Boost3_Title	Pancada Atordoante
+UI_FourArms_Boost1_Desc	Inimigos arremessados sofrem mais dano
+UI_FourArms_Boost2_Desc	Golpes finais ferem os inimigos por perto
+UI_FourArms_Boost3_Desc	Ataques atordoam os inimigos
+UI_Cannonbolt_Boost1_Title	Rolando Sempre
+UI_Cannonbolt_Boost2_Title	Contra-ataque Rasteiro
+UI_Cannonbolt_Boost3_Title	Enrolado
+UI_Cannonbolt_Boost1_Desc	Rolar contra inimigos cura o Bala de Canhão
+UI_Cannonbolt_Boost2_Desc	Contra-ataques arremessam mais longe
+UI_Cannonbolt_Boost3_Desc	A habilidade do Bala de Canhão carrega mais rápido
+UI_Wildvine_Boost1_Title	Vai Plantar Batata
+UI_Wildvine_Boost2_Title	Folha de Serviço
+UI_Wildvine_Boost3_Title	Cipótástico
+UI_Wildvine_Boost1_Desc	Golpes finais jogam longe os inimigos por perto
+UI_Wildvine_Boost2_Desc	Contra-ataques arremessam mais longe
+UI_Wildvine_Boost3_Desc	O giro do Cipó Selvagem também cura
+UI_Upgrade_Boost1_Title	Recarga
+UI_Upgrade_Boost2_Title	Sobrecarga
+UI_Upgrade_Boost3_Title	A Tempestade se Forma	Soco Concentrado
+UI_Upgrade_Boost1_Desc	Inimigos derrotados com golpe final deixam Batata com Chili
+UI_Upgrade_Boost2_Desc	Golpes finais aumentam por um tempo o dano do Ultra-T
+UI_Upgrade_Boost3_Desc	A habilidade do Ultra-T causa mais dano se acertar um único inimigo
+UI_Overflow_Boost1_Title	Maré Alta
+UI_Overflow_Boost2_Title	Mar de Almirante
+UI_Overflow_Boost3_Title	Tufão
+UI_Overflow_Boost1_Desc	Contra-ataques aumentam o dano
+UI_Overflow_Boost2_Desc	Golpes finais curam o Ameaça Aquática
+UI_Overflow_Boost3_Desc	A habilidade do Ameaça Aquática carrega mais rápido
+UI_GreyMatter_Boost1_Title	Já Que Insiste
+UI_GreyMatter_Boost2_Title	Pula Fora	Matéria Escura
+UI_GreyMatter_Boost3_Title	A Gravidade É Um Saco
+UI_GreyMatter_Boost1_Desc	Os lasers causam mais dano para cada inimigo atingido numa só explosão
+UI_GreyMatter_Boost2_Desc	As explosões dos lasers dobram de tamanho
+UI_GreyMatter_Boost3_Desc	A habilidade alienígena do Massa Cinzenta agora causa dano
+UI_Heatblast_Boost1_Title	Fogo Contra Fogo
+UI_Heatblast_Boost2_Title	Pegando Fogo
+UI_Heatblast_Boost3_Title	Você Está Queimado
+UI_Heatblast_Boost1_Desc	A habilidade do Chama joga os inimigos mais longe
+UI_Heatblast_Boost2_Desc	As bolas de fogo do Chama atravessam os inimigos
+UI_Heatblast_Boost3_Desc	As bolas de fogo do Chama causam mais dano para cada inimigo que acertam
+UI_Diamondhead_Boost1_Title	Sob Pressão
+UI_Diamondhead_Boost2_Title	Duro na Queda
+UI_Diamondhead_Boost3_Title	Pedrada
+UI_Diamondhead_Boost1_Desc	Os inimigos deixam Batata com Chili com mais frequência
+UI_Diamondhead_Boost2_Desc	Ataques curam o Diamante
+UI_Diamondhead_Boost3_Desc	A habilidade do Diamante aumenta a defesa dele
+UI_Stinkfly_Boost1_Title	Pancada Geral
+UI_Stinkfly_Boost2_Title	Quem Reclama Foi Quem Soltou
+UI_Stinkfly_Boost3_Title	Pisão Certeiro
+UI_Stinkfly_Boost1_Desc	A onda de choque da habilidade do Insectóide fica maior
+UI_Stinkfly_Boost2_Desc	Contra-ataques agora atordoam os inimigos
+UI_Stinkfly_Boost3_Desc	O ataque de queda do Insectóide causa mais dano se acertar um único inimigo
+UI_XLR8_Boost1_Title	Num Piscar de Olhos
+UI_XLR8_Boost2_Title	No Ritmo
+UI_XLR8_Boost3_Title	Moto-Perpétuo
+UI_XLR8_Boost1_Desc	Contra-ataques atordoam os inimigos
+UI_XLR8_Boost2_Desc	Golpes finais dão 5 pontos de combo
+UI_XLR8_Boost3_Desc	O dano aumenta com os pontos de combo

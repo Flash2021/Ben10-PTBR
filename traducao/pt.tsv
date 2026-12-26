@@ -1,0 +1,1423 @@
+GameName	Ben 10
+UI_FourArms	Quatro Braços
+UI_Cannonbolt	Bala de Canhão
+UI_Wildvine	Cipó Selvagem
+UI_Upgrade	Ultra-T
+UI_Overflow	Ameaça Aquática
+UI_GreyMatter	Massa Cinzenta
+UI_Heatblast	Chama
+UI_Diamondhead	Diamante
+UI_Stinkfly	Insectóide
+UI_XLR8	XLR8
+UI_Ben	Ben
+UI_Gwen	Gwen
+UI_Max	Max
+UI_Zombozo	Zombozo
+UI_QueenBee	Rainha Abelha
+UI_WeatherHeadPrime	Cabeça-do-Tempo Prime
+UI_Version	PS4_005	XboxOne_004
+UI_StartGame	Aperte &StartGame; para começar o jogo
+UI_OutOfMemory	Não há espaço livre suficiente no disco rígido para salvar.
+UI_OutOfMemory_Switch	O sistema do seu Nintendo Switch(TM) está sem memória.  (Texto de depuração)
+UI_SaveGameCorrupted	Os dados estão corrompidos. Seu arquivo salvo anterior será substituído.
+UI_SwitchUsers	Aperte &SwapAccounts; para trocar de usuário
+UI_UserSignOutHeader	Usuário desconectado
+UI_UserSignOutMessage	Você se desconectou. Conecte-se de novo para jogar.
+UI_ControllerDisconnectHeader	Controle sem fio desconectado
+UI_ControllerDisconnectMessage	Seu controle foi desconectado. Conecte qualquer controle de novo para jogar.
+UI_AutosaveMessage	Este jogo salva automaticamente.\n Este ícone aparece para indicar que o jogo está salvando.
+UI_Loading	Carregando o jogo...
+UI_Continue	Continuar
+UI_NewGame	Novo jogo
+UI_Paused	Pausado
+UI_Locked	Bloqueado
+UI_AlienBoostPoints	Pontos de Reforço
+UI_LevelSelect	Escolher fase
+UI_LevelNumber	Fase {0}
+UI_LevelLocked	Bloqueada	Fase bloqueada
+UI_Level1_name	A Cidade
+UI_Level2_name	A Casa Maluca
+UI_Level3_name	O Ferro-Velho
+UI_Level4_name	A Colmeia
+UI_Level5_name	O Cânion
+UI_Level6_name	O Tornado
+UI_Jump	Pular
+UI_Counter	Contra-atacar
+UI_Dash	Arrancada
+UI_Dash_2	Arrancada	Arrancada 2
+UI_CombatAbility	Habilidade Alienígena
+UI_Ultimate	Supremo
+UI_Move	Mover
+UI_Finisher	Golpe Final
+UI_Attack	Atacar
+UI_NavAbility	Habilidade de Navegação
+UI_AlienSelect	Escolher alien
+UI_Stinkfly_Glide	Segure para planar
+UI_Resume	Continuar
+UI_Settings	Opções
+UI_Boost	Reforçar
+UI_Quit	Sair
+UI_QuitDesktop	Sair para a área de trabalho
+UI_RestartMission	Reiniciar missão
+UI_ReturnToCampsite	Voltar ao acampamento
+UI_LevelComplete	Fase concluída
+ui_leveltime	Tempo para concluir:
+ui_DamageTaken	Dano sofrido:
+ui_HighestCombo	Maior combo:
+ui_AlienPointsCollected	Total de Pontos Alienígenas coletados:
+ui_bonusAlienPoints	Pontos Alienígenas de bônus ganhos:
+UI_SumoCards	Cartas Sumô
+UI_AlienUnlocked	Alien liberado
+UI_EnemiesRemaining	Inimigos restantes
+UI_Go	JÁ!
+UI_Alien_Locked	Alien bloqueado
+UI_Graphics	Gráficos
+UI_Sound	Som
+UI_Gameplay	Jogabilidade
+UI_Quality	Qualidade
+UI_Low	Baixa
+UI_Medium	Média
+UI_High	Alta  
+UI_Ultra	Ultra
+UI_Resolution	Resolução
+UI_Windowed	Janela
+UI_Subtitles	Legendas das cenas
+UI_Off	Desligado
+UI_On	Ligado
+ui_Difficulty	Dificuldade
+UI_Easy	Fácil
+UI_Normal	Normal
+UI_Hard	Difícil
+UI_Language	Idioma
+UI_English	Português
+UI_MasterVol	Volume geral
+UI_MusicVol	Volume da música
+UI_DialogVol	Volume das falas
+UI_CounterIndicator	Aviso de contra-ataque
+UI_EffectsVol	Volume dos efeitos
+UI_Controls	Controles
+UI_Credits	Créditos
+UI_ConfirmBoost	Tem certeza de que quer reforçar este alienígena?
+UI_ConfirmExit	Tem certeza de que quer sair?
+UI_ConfirmSettings	Quer aplicar estas mudanças?
+UI_ConfirmNewGame	Começar um novo jogo vai apagar o seu progresso atual. Tem certeza de que quer começar um novo jogo?
+UI_ConfirmSkipCutscene	Tem certeza de que quer pular esta cena?
+UI_ConfirmExitToCampsite	Quer voltar ao acampamento? Você vai perder o progresso atual nesta fase.
+UI_Confirm	Confirmar
+UI_Confirmation	Confirmação
+UI_Exit	Sair
+UI_Cancel	Cancelar
+UI_Yes	Sim
+UI_No	Não
+UI_Accept	Aceitar
+UI_Back	Voltar
+UI_Enter	Entrar
+UI_CombatAbility#2	Habilidade Alienígena pronta
+UI_DefeatEnemies	Nocauteie {0} inimigos como {1}
+UI_CounterAttacks	Contra-ataque {0} ataques
+UI_UseUltimateAbility	Use um poder Supremo como {1}
+UI_UseCombatAbility	Use a habilidade alienígena de {1}
+UI_ComboScore	Chegue a um combo de {0}
+UI_TakeNoDamage	Não sofra dano
+UI_TimedCombat	Nocauteie todos os inimigos em menos de {2} segundos
+UI_ObjectiveComplete	Objetivo concluído!
+UI_FourArms_Unlocked	Quatro Braços agora pode ser escolhido no Omnitrix	Quatro Braços liberado! Capaz de dar uma surra em qualquer inimigo, Quatro Braços é a forma alienígena mais confiável do Ben. Hora de arremessar coisas!
+UI_Cannonbolt_Unlocked	Bala de Canhão agora pode ser escolhido no Omnitrix	Bala de Canhão liberado! Ele vira uma bola e rola numa velocidade incrível, e é muito mais ágil do que parece. Bota ele pra rolar!
+UI_Wildvine_Unlocked	Cipó Selvagem agora pode ser escolhido no Omnitrix	Cipó Selvagem liberado! Capaz de lutar de perto ou de longe, Cipó Selvagem é o alienígena mais versátil do arsenal do Ben. Não se preocupe: você vai criar raízes com ele.
+UI_Upgrade_Unlocked	Ultra-T agora pode ser escolhido no Omnitrix	Ultra-T liberado! Ele é líquido, máquina ou alienígena? A resposta é: sim! Lute virando líquido ou com o laser mortal do olho. Hora de dar um upgrade!
+UI_Overflow_Unlocked	Ameaça Aquática agora pode ser escolhido no Omnitrix	Ameaça Aquática liberado! Pule no meio da briga e lute com lâminas de água para dar um banho de água fria nos inimigos. 
+UI_GreyMatter_Unlocked	Massa Cinzenta agora pode ser escolhido no Omnitrix	Massa Cinzenta liberado! Mais pensador do que lutador, o que falta em tamanho ele compensa com uma poderosa arma laser alienígena. Tamanho não é documento: é a massa cinzenta que conta! 
+UI_Heatblast_Unlocked	Chama agora pode ser escolhido no Omnitrix	Chama liberado! Ilumine naturalmente as áreas escuras e derrote os inimigos de longe atirando bolas de fogo às dúzias. Hora de botar fogo na festa!
+UI_Diamondhead_Unlocked	Diamante agora pode ser escolhido no Omnitrix	Diamante liberado! Feito de diamante vivo, ele transforma os braços em espadas ou escudos e até atira lascas de diamante como arma. Hora de detonar!
+UI_Stinkfly_Unlocked	Insectóide agora pode ser escolhido no Omnitrix	Insectóide liberado! O Insectóide consegue... bem, feder e voar. Surpreendentemente forte e rápido, a gosma que ele solta é uma arma mortal. Não subestime ele!
+UI_XLR8_Unlocked	XLR8 agora pode ser escolhido no Omnitrix	XLR8 liberado! A criatura viva mais rápida que existe, o XLR8 se move tão depressa que o próprio tempo parece andar a passo de tartaruga. Se quer ser o melhor, é bom pensar rápido!
+UI_ComboLevel_2	Muito maneiro!
+UI_ComboLevel_3	Absurdo!
+UI_ComboLevel_4	DEZtruidor!
+UI_ComboLevel_5	Hora do Herói!
+UI_FourArms_Boost1_Title	Hora de arremessar coisas
+UI_FourArms_Boost2_Title	Pisão Geral
+UI_FourArms_Boost3_Title	Pancada Atordoante
+UI_FourArms_Boost1_Desc	Inimigos arremessados sofrem mais dano
+UI_FourArms_Boost2_Desc	Golpes finais ferem os inimigos por perto
+UI_FourArms_Boost3_Desc	Ataques atordoam os inimigos
+UI_Cannonbolt_Boost1_Title	Rolando Sempre
+UI_Cannonbolt_Boost2_Title	Contra-ataque Rasteiro
+UI_Cannonbolt_Boost3_Title	Enrolado
+UI_Cannonbolt_Boost1_Desc	Rolar contra inimigos cura o Bala de Canhão
+UI_Cannonbolt_Boost2_Desc	Contra-ataques arremessam mais longe
+UI_Cannonbolt_Boost3_Desc	A habilidade do Bala de Canhão carrega mais rápido
+UI_Wildvine_Boost1_Title	Vai Plantar Batata
+UI_Wildvine_Boost2_Title	Folha de Serviço
+UI_Wildvine_Boost3_Title	Cipótástico
+UI_Wildvine_Boost1_Desc	Golpes finais jogam longe os inimigos por perto
+UI_Wildvine_Boost2_Desc	Contra-ataques arremessam mais longe
+UI_Wildvine_Boost3_Desc	O giro do Cipó Selvagem também cura
+UI_Upgrade_Boost1_Title	Recarga
+UI_Upgrade_Boost2_Title	Sobrecarga
+UI_Upgrade_Boost3_Title	A Tempestade se Forma	Soco Concentrado
+UI_Upgrade_Boost1_Desc	Inimigos derrotados com golpe final deixam Batata com Chili
+UI_Upgrade_Boost2_Desc	Golpes finais aumentam por um tempo o dano do Ultra-T
+UI_Upgrade_Boost3_Desc	A habilidade do Ultra-T causa mais dano se acertar um único inimigo
+UI_Overflow_Boost1_Title	Maré Alta
+UI_Overflow_Boost2_Title	Mar de Almirante
+UI_Overflow_Boost3_Title	Tufão
+UI_Overflow_Boost1_Desc	Contra-ataques aumentam o dano
+UI_Overflow_Boost2_Desc	Golpes finais curam o Ameaça Aquática
+UI_Overflow_Boost3_Desc	A habilidade do Ameaça Aquática carrega mais rápido
+UI_GreyMatter_Boost1_Title	Já Que Insiste
+UI_GreyMatter_Boost2_Title	Pula Fora	Matéria Escura
+UI_GreyMatter_Boost3_Title	A Gravidade É Um Saco
+UI_GreyMatter_Boost1_Desc	Os lasers causam mais dano para cada inimigo atingido numa só explosão
+UI_GreyMatter_Boost2_Desc	As explosões dos lasers dobram de tamanho
+UI_GreyMatter_Boost3_Desc	A habilidade alienígena do Massa Cinzenta agora causa dano
+UI_Heatblast_Boost1_Title	Fogo Contra Fogo
+UI_Heatblast_Boost2_Title	Pegando Fogo
+UI_Heatblast_Boost3_Title	Você Está Queimado
+UI_Heatblast_Boost1_Desc	A habilidade do Chama joga os inimigos mais longe
+UI_Heatblast_Boost2_Desc	As bolas de fogo do Chama atravessam os inimigos
+UI_Heatblast_Boost3_Desc	As bolas de fogo do Chama causam mais dano para cada inimigo que acertam
+UI_Diamondhead_Boost1_Title	Sob Pressão
+UI_Diamondhead_Boost2_Title	Duro na Queda
+UI_Diamondhead_Boost3_Title	Pedrada
+UI_Diamondhead_Boost1_Desc	Os inimigos deixam Batata com Chili com mais frequência
+UI_Diamondhead_Boost2_Desc	Ataques curam o Diamante
+UI_Diamondhead_Boost3_Desc	A habilidade do Diamante aumenta a defesa dele
+UI_Stinkfly_Boost1_Title	Pancada Geral
+UI_Stinkfly_Boost2_Title	Quem Reclama Foi Quem Soltou
+UI_Stinkfly_Boost3_Title	Pisão Certeiro
+UI_Stinkfly_Boost1_Desc	A onda de choque da habilidade do Insectóide fica maior
+UI_Stinkfly_Boost2_Desc	Contra-ataques agora atordoam os inimigos
+UI_Stinkfly_Boost3_Desc	O ataque de queda do Insectóide causa mais dano se acertar um único inimigo
+UI_XLR8_Boost1_Title	Num Piscar de Olhos
+UI_XLR8_Boost2_Title	No Ritmo
+UI_XLR8_Boost3_Title	Moto-Perpétuo
+UI_XLR8_Boost1_Desc	Contra-ataques atordoam os inimigos
+UI_XLR8_Boost2_Desc	Golpes finais dão 5 pontos de combo
+UI_XLR8_Boost3_Desc	O dano aumenta com os pontos de combo
+Ben_CombatStart_01	Xi, lá vêm eles!
+Ben_CombatStart_02	Lá vem!
+Ben_CombatStart_03	Eu acabo com vocês com dez aliens amarrados nas costas do relógio!
+Ben_CombatEnd_01	Nem precisei de alien!
+Ben_CombatEnd_02	Talento.
+Ben_CombatEnd_03	Sou bom ou não sou?
+Ben_LastChance_01	<Gemido> Tenho que pegar leve…
+Ben_LastChance_02	Argh… isso não é bom!
+Ben_LastChance_03	Isso NÃO está indo bem.
+Ben_LastChance_04	Tá, eu tô começando a… AI!
+Ben_LastChance_05	Isso é… <ofegante> …o melhor que você tem?
+Ben_LastChance_06	Você… <ofegante> …vai me pagar!
+Ben_LastChance_07	Já… argh… cansou?
+Ben_LastChance_08	Isso tá feio…
+Ben_LastChance_09	Isso tá começando a doer…
+Ben_LastChance_10	Qual é! Para com isso de uma vez!
+Ben_Counter_01	Rá! Errou!
+Ben_Counter_02	Lento demais!
+Ben_Counter_03	Toma de volta!
+Ben_Block_01	Ufa! Essa foi por pouco!
+Ben_Block_02	Opa! Essa eu não vi vindo!
+Ben_Block_03	Uau… quase me pegou!
+Ben_Death_01	Isso é muito chato.
+Ben_Death_02	Ah, qual é!
+Ben_Death_03	Talento… argh.
+Ben_IsHit_06	Ai!
+Ben_IsHit_07	Ei!
+Ben_IsHit_08	Para!
+Ben_IsHit_09	Já chega!
+Ben_IsHit_10	Ui!
+Ben_Fritz_01	Hã?
+Ben_Fritz_02	Quê?
+Ben_Fritz_03	Ah, qual é!
+Ben_Fritz_04	De novo, não!
+Ben_UltReady_01	Supremo pronto!
+Ben_UltReady_02	Pronto pra virar Supremo!
+Ben_UltReady_03	É hora do Supremo!
+Ben_FinalHit_01	E… acabou pra você.
+Ben_FinalHit_02	Você acabou de levar uma surra de uma criança!
+Ben_FinalHit_03	Ben um, vilão zero.
+Ben_NeedAlien_01	Acho melhor eu tentar um dos meus aliens.
+Ben_NeedAlien_02	Acho que é hora do herói… ALIENÍGENA…
+Ben_NeedAlien_03	Algumas coisas são bem mais fáceis quando você é um alien…
+Ben_FallRespawn_01	Tá, então não é por aí…
+Ben_FallRespawn_02	O primeiro passo é o mais difícil…
+Ben_FallRespawn_03	Eeeeee… voltamos.
+Ben_Checkpoint_01	Parece que estou no caminho certo.
+Ben_Checkpoint_02	No rumo certo? Confere.
+Ben_Checkpoint_03	Com certeza estou no caminho certo.
+Ben_OmnitrixFritz_01	Ah, qual é, o que está acontecendo com essa coisa?
+Ben_Idle_01	Cadê as cartas de Sumô Slammer quando a gente precisa delas?
+Ben_Idle_02	Que divertido. Só que não.
+Ben_Idle_03	Se eu quisesse ficar sem fazer nada, tinha ficado na Lata Velha…
+Ben_CardCollect_01	Maneiro! Essa eu não tinha!
+Ben_HealthCollect_01	Eu tava precisando disso!
+Ben_HealthCollect_02	Ufa! Assim é melhor!
+Ben_HealthCollect_03	Já estou me sentindo melhor!
+Ben_TutoriaFourArmsChange_01	Por mais incrível que eu seja, lutar como eu mesmo é sem graça. Conheço um jeito de deixar isso quatro vezes mais divertido!
+Ben_CounterHint_01	Vamos ver quantos contra-ataques eu consigo fazer.
+Ben_BlockHint_01	Quantos ataques será que eu consigo bloquear?
+Ben_ComboHint_01	Começar a bater e não parar mais… esse é o meu lema.
+Ben_NoDamageHint_01	Não vou deixar eles encostarem um dedo em mim!
+Ben_WinFastHint_01	Vamos acabar logo com isso!
+Ben_InspectTent_01	Muito melhor do que gastar seis meses de mesada numa barraca nova.
+Ben_InspectTent_02	O Zombozo não vai precisar daquela barraca pra onde ele vai.
+Ben_InspectTent_03	Acho que o Vovô Max vai gostar mais dessa do que da outra barraca dele.
+Ben_InspectCamera_01	Dava pra filmar um filme de ação irado com essa belezinha…
+Ben_InspectCamera_02	Estou MUITO pronto pro meu close…
+Ben_InspectCamera_03	Ei… e se eu começasse meu próprio programa de entrevistas? "A Força Alienígena de Ben Tennyson!" Título provisório.
+Ben_InspectLightningRod_01	Eu não ia querer ficar muito perto disso numa tempestade…
+Ben_InspectLightningRod_02	Muita gente acharia um para-raios uma lembrancinha esquisita. Eu não.
+Ben_InspectLightningRod_03	Dava pra usar isso como estaca de barraca. Ou taco de beisebol. Ou, sei lá… como para-raios.
+Ben_InspectGeneric_01	Hum-hum. É.
+Ben_InspectGeneric_02	Até que é legal. Acho.
+Ben_InspectGeneric_03	Coisa nunca é demais.
+Ben_Hello_01	Ei!
+Ben_Hello_02	E aí?
+Ben_Hello_03	Como é que vai?
+Ben_Goodbye_01	Até mais!
+Ben_Goodbye_02	Falou!
+Ben_Goodbye_03	Tchau!
+Ben_Yes_01	Sim.
+Ben_Yes_02	Aham!
+Ben_Yes_03	Uhum.
+Ben_No_01	Não.
+Ben_No_02	Nem!
+Ben_No_03	Nã-não.
+Fourarms_CombatStart_01	Hora de arremessar coisas!
+Fourarms_CombatStart_02	Vou te dar uma surra de quatro jeitos diferentes.
+Fourarms_CombatStart_03	Armado até os dentes. Meus braços… seus dentes.
+Fourarms_CombatEnd_01	É assim que se faz!
+Fourarms_CombatEnd_02	E ainda tenho mais quatro dessas!
+Fourarms_CombatEnd_03	Toca aqui… as vinte! Alguém?
+Fourarms_Counter_01	Aposto que essa você não viu vindo!
+Fourarms_Counter_02	Quem avisa, quatro-braço é!
+Fourarms_Counter_03	Toma de volta!
+Fourarms_Block_01	Boa tentativa!
+Fourarms_Block_02	Errou!
+Fourarms_Block_03	Que mais você tem?
+Fourarms_IsHit_06	Ui!
+Fourarms_IsHit_07	Para com isso!
+Fourarms_IsHit_08	Ei! Isso dói!
+Fourarms_IsHit_09	Ah, qual é!
+Fourarms_IsHit_10	Não vale!
+Fourarms_UltReady_01	Supremo pronto!
+Fourarms_UltReady_02	QUATRO-hora do Supremo!
+Fourarms_UltReady_03	Alguém aí quer um Supremo?
+Fourarms_UltUse_01	Ah, isso aí!
+Fourarms_UltUse_02	Hehe. Isso vai doer!
+Fourarms_UltUse_03	Ai, que delícia!
+Fourarms_FinalHit_01	Você nem faz academia?
+Fourarms_FinalHit_02	Eeeee… pronto.
+Fourarms_FinalHit_03	Obrigado por jogar.
+Fourarms_CombatAbility_01	Vem cá!
+Fourarms_CombatAbility_02	Vamos nessa!
+Fourarms_CombatAbility_03	Isso pode arder um pouquinho...
+Fourarms_Transform_01	Quem está pronto pra uma surra?
+Fourarms_Transform_02	Quatro punhos, sem fila de espera!
+Fourarms_Transform_03	Quatro braços e muito perigo!
+Fourarms_NavigationalElement_01	O que tem atrás da porta número um?
+Fourarms_NavigationalElement_02	Quando a vida fecha uma porta… eu arranco ela da parede.
+Fourarms_NavigationalElement_03	Toc, toc! Ah, quer saber…
+Fourarms_WrongAlienNav_01	Isso não é serviço pro Quatro Braços…
+Fourarms_WrongAlienNav_02	Isso não é bem a minha especialidade.
+Fourarms_WrongAlienNav_03	Odeio admitir, mas eu não sou o alien certo pra esse trabalho.
+Fourarms_CardCollect_01	Uau! Essa é das boas!
+Fourarms_HealthCollect_01	Uau! Agora eu soco o dia inteiro!
+Fourarms_HealthCollect_02	Agora sim!
+Fourarms_HealthCollect_03	Já estou me sentindo melhor!
+Fourarms_Idle_01	Vamos logo de uma vez!
+Fourarms_Idle_02	Isso está levando uma QUATRO-ternidade!
+Fourarms_Idle_03	Eu não tinha que estar em outro lugar?
+Fourarms_Checkpoint_01	Mais coisa pra quebrar ali.
+Fourarms_Checkpoint_02	Progresso QUATRO-dinário! Sacou?
+Fourarms_Checkpoint_03	Ótimo! Seguindo em frente…
+Fourarms_OmnitrixFritz_03	O que essa coisa está fazendo?
+Fourarms_Upgrade_01	Irado!
+Fourarms_TutoriaFourArmsChange_01	Ah, isso aí! Agora sim!
+Fourarms_TutorialNoCounter_01	Acho que tinha alguma coisa que eu devia estar fazendo…
+Fourarms_TutorialNoCounter_02	Acho melhor eu fazer alguma coisa pra isso parar…
+Cannonbolt_CombatStart_01	Pronto pra rolar!
+Cannonbolt_CombatStart_02	Vamos botar essa bola pra rolar!
+Cannonbolt_CombatStart_03	Eu tô ligado na bola! Bom… eu SOU a bola.
+Cannonbolt_CombatEnd_01	É assim que se faz!
+Cannonbolt_CombatEnd_02	Rock'n'roll!
+Cannonbolt_CombatEnd_03	Não te derrubei feito pino de boliche?
+Cannonbolt_Counter_01	Surpresa!
+Cannonbolt_Counter_02	Opa! Foi mal! Só que não.
+Cannonbolt_Counter_03	Faço isso o dia inteiro.
+Cannonbolt_Block_01	Nota dez pelo esforço…
+Cannonbolt_Block_02	Rá rá! Errou!
+Cannonbolt_Block_03	Vai ter que fazer melhor que isso!
+Cannonbolt_IsHit_06	Ui!
+Cannonbolt_IsHit_07	Opa!
+Cannonbolt_IsHit_08	Aiii!
+Cannonbolt_IsHit_09	Para com isso!
+Cannonbolt_IsHit_10	Isso vai deixar marca…
+Cannonbolt_UltReady_01	Supremo pronto!
+Cannonbolt_UltReady_02	Supremo pronto pra rolar!
+Cannonbolt_UltReady_03	Pronto pra virar Supremo!
+Cannonbolt_UltUse_01	Isso vai te derrubar feito pino de boliche!
+Cannonbolt_UltUse_02	Vamos rolar!
+Cannonbolt_UltUse_03	Sem tempo a perder… é hora do strike!
+Cannonbolt_FinalHit_01	Essa foi fácil.
+Cannonbolt_FinalHit_02	Seu dia não está bom.
+Cannonbolt_FinalHit_03	E… pronto.
+Cannonbolt_CombatAbility_01	Lá vou eu!
+Cannonbolt_CombatAbility_02	Vamos rolar!
+Cannonbolt_CombatAbility_03	Eu sou um exemplo de bola…
+Cannonbolt_Transform_01	Quem topa um jogo de rolar?
+Cannonbolt_Transform_02	Pronto pra ficar bolado!
+Cannonbolt_Transform_03	É assim que eu rolo!
+Cannonbolt_NavigationalElement_01	Uma parede detonada, saindo!
+Cannonbolt_NavigationalElement_02	Essa parede não é páreo pra mim!
+Cannonbolt_NavigationalElement_03	Com licença, vou só detonar essa parede.
+Cannonbolt_WrongAlienNav_01	É… deixa que eu cuido disso. Pera. Não vou, não.
+Cannonbolt_WrongAlienNav_02	Isso não é coisa pro Bala de Canhão…
+Cannonbolt_WrongAlienNav_03	É… acho que não sirvo pra muita coisa aqui.
+Cannonbolt_CardCollect_01	Maneiro! Essa é das boas!
+Cannonbolt_HealthCollect_01	Isso vai manter a bola rolando!
+Cannonbolt_HealthCollect_02	Isso devolve a pólvora pro velho canhão!
+Cannonbolt_HealthCollect_03	Isso! É disso que eu tô falando!
+Cannonbolt_Idle_01	Quando você estiver pronto…
+Cannonbolt_Idle_02	Sem pressa. Eu fico aqui. Entediado.
+Cannonbolt_Idle_03	Lugares pra ir… vilões pra derrotar!
+Cannonbolt_Checkpoint_01	Rolando, rolando, rolando…
+Cannonbolt_Checkpoint_02	Seguindo em frente…
+Cannonbolt_Checkpoint_03	Ponto de controle conferido!
+Cannonbolt_OmnitrixFritz_03	Essa coisa pifou de novo?
+Cannonbolt_Upgrade_01	Legal!
+Heatblast_CombatStart_01	Vou ficar bola-de-fogo-lístico com você!
+Heatblast_CombatStart_02	O bicho vai pegar fogo!
+Heatblast_CombatStart_03	Sabe o que dizem de quem brinca com fogo…
+Heatblast_CombatEnd_01	Fumegante!
+Heatblast_CombatEnd_02	Eu tô pegando FOGO! Como sempre.
+Heatblast_CombatEnd_03	Que frio! Modo de dizer.
+Heatblast_Counter_01	Surpresa!
+Heatblast_Counter_02	Peguei!
+Heatblast_Counter_03	Aposto que isso doeu!
+Heatblast_Block_01	Sou à prova de TOCHA!
+Heatblast_Block_02	Errou!
+Heatblast_Block_03	Não dá pra me queimar!
+Heatblast_IsHit_06	Ei!
+Heatblast_IsHit_07	Para!
+Heatblast_IsHit_08	Você… AI!
+Heatblast_IsHit_09	Aiaiai!
+Heatblast_IsHit_10	Para com isso!
+Heatblast_UltReady_01	Supremo em chamas!
+Heatblast_UltReady_02	Pronto pra virar Supremo!
+Heatblast_UltReady_03	Fogo Supremo a postos!
+Heatblast_UltUse_01	Se não aguenta o calor… tarde demais!
+Heatblast_UltUse_02	Tá quente aqui ou sou eu?
+Heatblast_UltUse_03	Não tente fritar isso em casa!
+Heatblast_FinalHit_01	Você está queimado.
+Heatblast_FinalHit_02	Queimou!
+Heatblast_FinalHit_03	Melhor botar gelo nisso aí…
+Heatblast_CombatAbility_01	Que quentura!
+Heatblast_CombatAbility_02	Aumenta o fogo!
+Heatblast_CombatAbility_03	Eu tenho um brilho próprio!
+Heatblast_Transform_01	Vamos esquentar as coisas um pouco.
+Heatblast_Transform_02	Quem brinca com fogo vai ser queimado pelo Chama.
+Heatblast_Transform_03	Aceso e pronto pra ação!
+Heatblast_NavigationalElement_01	Deixa eu trazer uma luz pra situação…
+Heatblast_NavigationalElement_02	Precisa de fogo?
+Heatblast_NavigationalElement_03	Quem disse que eu não sou brilhante?
+Heatblast_WrongAlienNav_01	Brincar com fogo não vai ajudar aqui…
+Heatblast_WrongAlienNav_02	Às vezes, fogo não é a resposta.
+Heatblast_WrongAlienNav_03	Isso não é bem uma situação pro Chama...
+Heatblast_CardCollect_01	Legal! Eu precisava dessa!
+Heatblast_HealthCollect_01	Isso vai alimentar bem o fogo!
+Heatblast_HealthCollect_02	De repente, fiquei aceso!
+Heatblast_HealthCollect_03	Aumentando o fogo!
+Heatblast_Idle_01	A gente está queimando tempo aqui… vamos!
+Heatblast_Idle_02	Ficar parado me deixa apagado…
+Heatblast_Idle_03	Eu podia ficar aqui pra sempre. Já estou quase na metade…
+Heatblast_Checkpoint_01	Abrir caminho em chamas… é a minha especialidade.
+Heatblast_Checkpoint_02	Ainda no caminho certo. Ótimo.
+Heatblast_Checkpoint_03	Seguindo em frente. Confere.
+Heatblast_OmnitrixFritz_03	Ah, qual é… tomara que essa coisa não tenha queimado.
+Heatblast_Upgrade_01	Que quente!
+Heatblast_TutorialUltimate_01	Tá bom, tá. Quem precisa de moderação quando já domina os próprios poderes?
+Wildvine_CombatStart_01	Você vai levar uma poda desta cerca-viva.
+Wildvine_CombatStart_02	Relaxa… você vai criar raízes comigo.
+Wildvine_CombatStart_03	O negócio vai ficar espinhoso…
+Wildvine_CombatEnd_01	Você caiu numa emboscada no mato.
+Wildvine_CombatEnd_02	Plantando sementes de dor.
+Wildvine_CombatEnd_03	…e é por isso que todo mundo torce pra mim pela raiz.
+Wildvine_Counter_01	Surpresa!
+Wildvine_Counter_02	…e uma pra você!
+Wildvine_Counter_03	Toma de volta!
+Wildvine_Block_01	Quase…
+Wildvine_Block_02	Por pouco…
+Wildvine_Block_03	Vi isso a quilômetros…
+Wildvine_IsHit_06	Cuidado com a casca!
+Wildvine_IsHit_07	Para com isso!
+Wildvine_IsHit_08	Ai!
+Wildvine_IsHit_09	Credo!
+Wildvine_IsHit_10	Argh!
+Wildvine_UltReady_01	Hora do Supremo!
+Wildvine_UltReady_02	Pronto pra virar Supremo!
+Wildvine_UltReady_03	Supremo carregado e pronto!
+Wildvine_UltUse_01	Quer dar uma voltinha?
+Wildvine_UltUse_02	Relaxa… vai dar cipó-certo!
+Wildvine_UltUse_03	Isso acaba num segundo…
+Wildvine_FinalHit_01	Faz que nem árvore no outono… e cai fora.
+Wildvine_FinalHit_02	Minha casca é tão dura quanto a minha mordida.
+Wildvine_FinalHit_03	E pronto.
+Wildvine_CombatAbility_01	Lá vou eu!
+Wildvine_CombatAbility_02	Vou te levar pra dar uma volta.
+Wildvine_CombatAbility_03	Isso vai arder um pouco...
+Wildvine_Transform_01	Vamos dar uma volta pelo lado selvagem.
+Wildvine_Transform_02	Acho que é hora de ficar verde.
+Wildvine_Transform_03	Hora de cortar o mal pela raiz…
+Wildvine_NavigationalElement_01	Para frente e para o alto.
+Wildvine_NavigationalElement_02	Hora de escalar.
+Wildvine_NavigationalElement_03	Quem precisa de corda quando é feito de cipó?
+Wildvine_WrongAlienNav_01	Essa não é muito uma situação pro Cipó Selvagem…
+Wildvine_WrongAlienNav_02	Acha mesmo que uma planta dá conta disso?
+Wildvine_WrongAlienNav_03	Isso claramente não é a minha praia…
+Wildvine_CardCollect_01	Essa é das boas!
+Wildvine_HealthCollect_01	Eu estava meio murcho… mas agora estou viçoso!
+Wildvine_HealthCollect_02	Que alívio! Folhas novas!
+Wildvine_HealthCollect_03	Boa! Eu já estava começando a murchar!
+Wildvine_Idle_01	Se eu não me mexer logo, vou criar raiz!
+Wildvine_Idle_02	Se vai me deixar aqui, pelo menos me rega!
+Wildvine_Idle_03	Vou só tentar me camuflar.
+Wildvine_Checkpoint_01	Devo estar indo pelo caminho certo…
+Wildvine_Checkpoint_02	Bom sinal. Seguindo em frente!
+Wildvine_Checkpoint_03	É sempre bom saber que está no rumo certo.
+Wildvine_OmnitrixFritz_03	Às vezes acho que esse relógio me odeia.
+Wildvine_Upgrade_01	Crescendo mais a cada minuto!
+Upgrade_CombatStart_01	Eu sou mais ameaçador do que pareço.
+Upgrade_CombatStart_02	Não vou mentir… isso vai doer.
+Upgrade_CombatStart_03	Quem é o primeiro?
+Upgrade_CombatEnd_01	Rebaixados pelo Ultra-T.
+Upgrade_CombatEnd_02	Vocês nunca tiveram chance.
+Upgrade_CombatEnd_03	Estou numa forma rara.
+Upgrade_Counter_01	Toma essa!
+Upgrade_Counter_02	Surpresa!
+Upgrade_Counter_03	Peguei!
+Upgrade_Block_01	Quase!
+Upgrade_Block_02	Boa tentativa.
+Upgrade_Block_03	Ih… foi por pouco.
+Upgrade_IsHit_06	Para com isso!
+Upgrade_IsHit_07	Ui!
+Upgrade_IsHit_08	Para!
+Upgrade_IsHit_09	Ei!
+Upgrade_IsHit_10	Pelo amor de…
+Upgrade_UltReady_01	Quem está pronto pro Ultra-T Supremo?
+Upgrade_UltReady_02	Supremo pronto!
+Upgrade_UltReady_03	Supremo carregado e pronto pra ação!
+Upgrade_UltUse_01	Estou de olho em vocês!
+Upgrade_UltUse_02	Olho no olho, pessoal!
+Upgrade_UltUse_03	Parece que vocês precisam de uma cirurgia a laser nos olhos...
+Upgrade_FinalHit_01	Você levou um upgrade.
+Upgrade_FinalHit_02	E lá vai você pro chão.
+Upgrade_FinalHit_03	Isso dói mais em mim do que em você. Só que não.
+Upgrade_CombatAbility_01	Estou derretendo!
+Upgrade_CombatAbility_02	Espera só…
+Upgrade_CombatAbility_03	É mais ameaçador do que parece…
+Upgrade_Transform_01	Já passou da hora de um upgrade.
+Upgrade_Transform_02	Alguém precisa de um upgrade?
+Upgrade_Transform_03	Que tal um upgrade?
+Upgrade_NavigationalElement_01	Que tal dar uma voltinha com isso…
+Upgrade_NavigationalElement_02	Uma broca gigante? Isso eu furo… digo, curto.
+Upgrade_NavigationalElement_03	Emoção, arrepio e uma broca de arrepiar!
+Upgrade_WrongAlienNav_01	Não vejo nada aqui precisando de upgrade…
+Upgrade_WrongAlienNav_02	Isso não combina muito com as minhas habilidades.
+Upgrade_WrongAlienNav_03	Não. Foi mal. Numa situação dessas eu sou pior que inútil.
+Upgrade_CardCollect_01	Ótimo! Isso vai dar um upgrade na minha coleção!
+Upgrade_HealthCollect_01	Bem o que eu precisava… um upgrade de saúde!
+Upgrade_HealthCollect_02	Isso dá um upgrade no meu ânimo…
+Upgrade_HealthCollect_03	Já estou me sentindo melhor!
+Upgrade_Idle_01	Hum. Acho que a situação não é tão urgente quanto eu pensava.
+Upgrade_Idle_02	Eeeeeee… ainda estamos aqui.
+Upgrade_Idle_03	Pelo menos tem umas coisas meio interessantes pra olhar…
+Upgrade_Checkpoint_01	Confere! Seguindo em frente…
+Upgrade_Checkpoint_02	Bem no caminho.
+Upgrade_Checkpoint_03	Seguindo em frente…
+Upgrade_OmnitrixFritz_03	Acho que ESSA coisa é que precisa de um upgrade…
+Upgrade_Upgrade_01	Upgrade no Ultra-T. Legal!
+Overflow_CombatStart_01	Vou jogar um balde de água fria no seu humor.
+Overflow_CombatStart_02	Tá esperando a maré subir? Sacou o que eu fiz?
+Overflow_CombatStart_03	Você vai levar um banho.
+Overflow_CombatEnd_01	Você ainda tem muita água pra beber.
+Overflow_CombatEnd_02	Vocês já eram. Foram por água abaixo.
+Overflow_CombatEnd_03	Deixa isso molhar um pouquinho…
+Overflow_Counter_01	Sou surpreendentemente ágil.
+Overflow_Counter_02	Surpresa!
+Overflow_Counter_03	…e uma pra você!
+Overflow_Block_01	Quase.
+Overflow_Block_02	Está chegando perto…
+Overflow_Block_03	Você vai melhorar.
+Overflow_IsHit_06	Puxa!
+Overflow_IsHit_07	Ah, qual é!
+Overflow_IsHit_08	Para com isso!
+Overflow_IsHit_09	Para!
+Overflow_IsHit_10	Ei!
+Overflow_UltReady_01	Supremo cheio e pronto!
+Overflow_UltReady_02	Pronto pro Supremo!
+Overflow_UltReady_03	Supremo pronto.
+Overflow_UltUse_01	Preparem-se pro encharcamento máximo!
+Overflow_UltUse_02	Está meio seco aqui. Deixa que eu resolvo…
+Overflow_UltUse_03	Desculpa se isso respingar um pouco…
+Overflow_FinalHit_01	Desculpa ter jogado água na sua festa.
+Overflow_FinalHit_02	Não sobrou um inimigo seco na casa.
+Overflow_FinalHit_03	Sempre se mantenha hidratado.
+Overflow_CombatAbility_01	Hora de quicar…
+Overflow_CombatAbility_02	Vou dar uma girada.
+Overflow_CombatAbility_03	Pra cima, pra cima… mas sem ir embora.
+Overflow_Transform_01	Hora de fazer onda.
+Overflow_Transform_02	Você vai ficar sem pé!
+Overflow_Transform_03	Isso vai esfriar a sua cabeça.
+Overflow_NavigationalElement_01	Pra cima e por cima!
+Overflow_NavigationalElement_02	Hora de voar!
+Overflow_NavigationalElement_03	Decolagem!
+Overflow_WrongAlienNav_01	Isso não é uma situação que envolve água.
+Overflow_WrongAlienNav_02	Nenhuma quantidade de água vai resolver isso.
+Overflow_WrongAlienNav_03	Às vezes, o serviço pede outro alien.
+Overflow_CardCollect_01	Nunca é demais ter dessas.
+Overflow_HealthCollect_01	Aaah! Refrescante!
+Overflow_HealthCollect_02	Assim é melhor.
+Overflow_HealthCollect_03	Ufa! Achei que eu tinha ido por água abaixo!
+Overflow_Idle_01	Tá esperando o quê? A água baixar?
+Overflow_Idle_02	Tem alguma coisa interessante aqui?
+Overflow_Idle_03	Algum motivo pra gente não estar, sei lá… andando?
+Overflow_Checkpoint_01	Com certeza é o caminho certo.
+Overflow_Checkpoint_02	Ainda no rumo certo.
+Overflow_Checkpoint_03	Acho que é só continuar por onde estamos indo.
+Overflow_OmnitrixFritz_03	Ah, qual é… tomara que eu não tenha molhado o relógio.
+Overflow_Upgrade_01	Ei! Que coisa boa!
+GreyMatter_CombatStart_01	Vamos ponderar sobre isso por um momento…
+GreyMatter_CombatStart_02	Normalmente, sou mais pensador do que lutador.
+GreyMatter_CombatStart_03	O que me falta em tamanho, compenso em intelecto.
+GreyMatter_CombatEnd_01	Esta questão está encerrada.
+GreyMatter_CombatEnd_02	Podíamos ter resolvido isso na base da razão, mas NÃO…
+GreyMatter_CombatEnd_03	Considere-se educado.
+GreyMatter_Counter_01	Pense rápido!
+GreyMatter_Counter_02	Sou surpreendentemente bom.
+GreyMatter_Counter_03	Não viu essa vindo?
+GreyMatter_Block_01	Distração clássica.
+GreyMatter_Block_02	Eu já previa isso.
+GreyMatter_Block_03	Ileso.
+GreyMatter_IsHit_06	Essa doeu!
+GreyMatter_IsHit_07	Vamos conversar sobre isso…
+GreyMatter_IsHit_08	Isso é mesmo necessário?
+GreyMatter_IsHit_09	Isso é falta!
+GreyMatter_IsHit_10	Ui!
+GreyMatter_UltReady_01	Supremo carregado e pronto.
+GreyMatter_UltReady_02	Supremo on-line.
+GreyMatter_UltReady_03	Supremo a postos.
+GreyMatter_UltUse_01	Vocês estão muito encrencados!
+GreyMatter_UltUse_02	Quem é o baixinho agora?
+GreyMatter_UltUse_03	Massa Cinzenta ESMAGA!
+GreyMatter_FinalHit_01	Fim.
+GreyMatter_FinalHit_02	Feito e bem-feito.
+GreyMatter_FinalHit_03	…e fique no chão!
+GreyMatter_CombatAbility_01	Vamos ver do que você é capaz.
+GreyMatter_CombatAbility_02	Isso deve ser divertido…
+GreyMatter_CombatAbility_03	Agora, se me dá licença...
+GreyMatter_Transform_01	Preciso fazer um pequeno ajuste.
+GreyMatter_Transform_02	Cérebro vence bíceps!
+GreyMatter_Transform_03	Vamos pensar um pouco nisso…
+GreyMatter_NavigationalElement_01	Vejamos aonde isso leva.
+GreyMatter_NavigationalElement_02	Lá vou eu…
+GreyMatter_NavigationalElement_03	Vamos acabar logo com isso…
+GreyMatter_WrongAlienNav_01	Isto não é nem um pouco o meu forte…
+GreyMatter_WrongAlienNav_02	E então? O que você espera que EU faça?
+GreyMatter_WrongAlienNav_03	Às vezes o cérebro vence os músculos. Mas não neste caso.
+GreyMatter_CardCollect_01	Excelente. Isto vai enriquecer bem a minha coleção.
+GreyMatter_HealthCollect_01	Minha constituição foi reforçada.
+GreyMatter_HealthCollect_02	Muito melhor, de fato.
+GreyMatter_HealthCollect_03	Ótimo. Eu estava me sentindo um tanto esgotado.
+GreyMatter_Idle_01	Não se incomode comigo. Vou só ficar aqui pensando.
+GreyMatter_Idle_02	Quer que eu resolva alguma equação enquanto esperamos?
+GreyMatter_Idle_03	Deve haver algum motivo para perder tempo assim… mas ele me escapa.
+GreyMatter_Checkpoint_01	Excelente. Avante!
+GreyMatter_Checkpoint_02	Tenho certeza de que este é o caminho correto.
+GreyMatter_Checkpoint_03	Ótimo. Vamos em frente.
+GreyMatter_OmnitrixFritz_03	Ao que parece, o relógio está com defeito…
+GreyMatter_Upgrade_01	Uma melhora notável.
+Diamondhead_CombatStart_01	Deixa eu deixar as coisas cristalinas…
+Diamondhead_CombatStart_02	Bandidinho como você é que nem cascalho: tem aos montes.
+Diamondhead_CombatStart_03	Vamos detonar…
+Diamondhead_CombatEnd_01	Considere-se detonado.
+Diamondhead_CombatEnd_02	Esse zumbido de cristal no seu ouvido é normal…
+Diamondhead_CombatEnd_03	Com certeza eu sou uma joia rara.
+Diamondhead_Counter_01	Peguei.
+Diamondhead_Counter_02	Pedrada!
+Diamondhead_Counter_03	Surpreendentemente rápido, né?
+Diamondhead_Block_01	Errou!
+Diamondhead_Block_02	Rá!
+Diamondhead_Block_03	Opa! Mas foi por pouco…
+Diamondhead_IsHit_06	Não arranha o acabamento!
+Diamondhead_IsHit_07	Para com isso!
+Diamondhead_IsHit_08	Eu sou de diamante aqui!
+Diamondhead_IsHit_09	Aiii!
+Diamondhead_IsHit_10	Dodói!
+Diamondhead_UltReady_01	Estou pronto pra virar Supremo!
+Diamondhead_UltReady_02	Supremo carregado e pronto!
+Diamondhead_UltReady_03	Vamos fazer esse lance de Supremo!
+Diamondhead_UltUse_01	Hora da marretada!
+Diamondhead_UltUse_02	Não é mentira. Isso vai doer.
+Diamondhead_UltUse_03	Upa, upa!
+Diamondhead_FinalHit_01	Você não é tão durão assim.
+Diamondhead_FinalHit_02	Arrasou!
+Diamondhead_FinalHit_03	Mais sorte na próxima.
+Diamondhead_CombatAbility_01	Sai daqui.
+Diamondhead_CombatAbility_02	Com licença.
+Diamondhead_CombatAbility_03	Pro chão!
+Diamondhead_Transform_01	Diamante! Tem um brilho bonito esse nome…
+Diamondhead_Transform_02	Quem está pronto pra detonar?
+Diamondhead_Transform_03	Hora de lapidar vocês.
+Diamondhead_NavigationalElement_01	Subindo!
+Diamondhead_NavigationalElement_02	Para frente e para o alto.
+Diamondhead_NavigationalElement_03	Vou tentar não ficar muito cheio de mim lá em cima.
+Diamondhead_WrongAlienNav_01	Os diamantes NÃO são seus melhores amigos neste caso.
+Diamondhead_WrongAlienNav_02	Não tem muito o que eu fazer aqui.
+Diamondhead_WrongAlienNav_03	É… não tenho nada.
+Diamondhead_CardCollect_01	Arrasou! Essa é das boas!
+Diamondhead_HealthCollect_01	Uuuh. Fiquei bem polido.
+Diamondhead_HealthCollect_02	Ahhh. Assim é melhor.
+Diamondhead_HealthCollect_03	Boa! Eu estava perdendo o brilho!
+Diamondhead_Idle_01	Vou ficar aqui refratando luz ou algo assim…
+Diamondhead_Idle_02	Isso não está NADA chato…
+Diamondhead_Idle_03	Vamos andando. Minhas juntas estão começando a cristalizar.
+Diamondhead_Checkpoint_01	Devo estar indo pelo caminho certo.
+Diamondhead_Checkpoint_02	Então… é continuar, eu acho.
+Diamondhead_Checkpoint_03	Estou avançando bem!
+Diamondhead_OmnitrixFritz_03	Essa coisa não é lá muito confiável…
+Diamondhead_Upgrade_01	Brilhante!
+Stinkfly_CombatStart_01	O negócio vai ficar fedido…
+Stinkfly_CombatStart_02	Se não aguenta o fedor… é melhor voar.
+Stinkfly_CombatStart_03	Que voe o fedor!
+Stinkfly_CombatEnd_01	Vocês fedem! Pera… sou eu.
+Stinkfly_CombatEnd_02	Te cheiro depois!
+Stinkfly_CombatEnd_03	Só pra constar… não fui eu que comecei.
+Stinkfly_Counter_01	Inesperado!
+Stinkfly_Counter_02	E uma pra VOCÊ!
+Stinkfly_Counter_03	Gostou dessa?
+Stinkfly_Block_01	Nada.
+Stinkfly_Block_02	Nã-não.
+Stinkfly_Block_03	Nem senti.
+Stinkfly_IsHit_06	Ai, ai, ai!
+Stinkfly_IsHit_07	Que fedor!
+Stinkfly_IsHit_08	Cuidado!
+Stinkfly_IsHit_09	Já chega!
+Stinkfly_IsHit_10	Ui!
+Stinkfly_UltReady_01	Pronto pra soltar meu fedor Supremo!
+Stinkfly_UltReady_02	Supremo pronto pra ação!
+Stinkfly_UltReady_03	Estou MUITO pronto pro Supremo agora.
+Stinkfly_UltUse_01	Isso vai ser um GÁS!
+Stinkfly_UltUse_02	Quanto tempo você aguenta prender a respiração?
+Stinkfly_UltUse_03	O negócio vai feder! Ééé.
+Stinkfly_FinalHit_01	Fede, fedeu, fedido.
+Stinkfly_FinalHit_02	Essa foi meio fácil.
+Stinkfly_FinalHit_03	Eu sou podre nisso. O que é uma coisa boa!
+Stinkfly_CombatAbility_01	Ca-BUM!
+Stinkfly_CombatAbility_02	Subindo!
+Stinkfly_CombatAbility_03	Voa! Seja livre!
+Stinkfly_Stinkfly_01	Tapem o nariz!
+Stinkfly_Stinkfly_02	Te cheiro depois… ou antes.
+Stinkfly_Stinkfly_03	Fedo, logo voo.
+Stinkfly_NavigationalElement_01	Hora de planar!
+Stinkfly_NavigationalElement_02	Obrigado por voar com a Insectóide Linhas Aéreas!
+Stinkfly_NavigationalElement_03	Acho que chegou a minha hora de voar!
+Stinkfly_WrongAlienNav_01	Eu fedo e voo. É basicamente isso.
+Stinkfly_WrongAlienNav_02	Eu seria podre nisso. No mau sentido.
+Stinkfly_WrongAlienNav_03	Este não é o alien que você está procurando…
+Stinkfly_CardCollect_01	Uau! Essa não é nada podre!
+Stinkfly_HealthCollect_01	Ufa. Eu já estava sentindo o cheiro da derrota…
+Stinkfly_HealthCollect_02	Isso está MUITO melhor.
+Stinkfly_HealthCollect_03	É. É disso que eu tô falando.
+Stinkfly_Idle_01	Que tédio… e que fedor!
+Stinkfly_Idle_02	De que adianta ser o Insectóide se tudo o que eu faço é feder?
+Stinkfly_Idle_03	Fedendo… mas com certeza não voando.
+Stinkfly_Checkpoint_01	Me sigam, eu sei o caminho!
+Stinkfly_Checkpoint_02	No rumo e mandando bem!
+Stinkfly_Checkpoint_03	Pelo jeito eu NÃO sou podre em me localizar!
+Stinkfly_OmnitrixFritz_03	Esse relógio tem cheiro de fracasso.
+Stinkfly_Upgrade_01	Já estou me sentindo mais fedido!
+XLR8_CombatStart_01	Tenta me acompanhar…
+XLR8_CombatStart_02	Pensa rápido…
+XLR8_CombatStart_03	Vai ser rápido e indolor. Bom… rápido.
+XLR8_CombatEnd_01	Não gosto de ficar enrolando.
+XLR8_CombatEnd_02	E olha que eu nem estava acelerando!
+XLR8_CombatEnd_03	Desejo uma rápida recuperação.
+XLR8_Counter_01	Rápido demais pra você?
+XLR8_Counter_02	Peguei!
+XLR8_Counter_03	Contragolpe!
+XLR8_Block_01	Lento demais!
+XLR8_Block_02	Errou!
+XLR8_Block_03	Rá rá!
+XLR8_IsHit_06	Cuidado… eu tenho pavio curto!
+XLR8_IsHit_07	Calma aí!
+XLR8_IsHit_08	Não vale!
+XLR8_IsHit_09	Ei! Para!
+XLR8_IsHit_10	Ai!
+XLR8_UltReady_01	Rápido! Supremo pronto!
+XLR8_UltReady_02	Hora de mandar ver no Supremo!
+XLR8_UltReady_03	Supremo carregado e pronto!
+XLR8_UltUse_01	Todo o tempo do mundo!
+XLR8_UltUse_02	Vou resolver isso rapidinho!
+XLR8_UltUse_03	Volto num piscar de olhos!
+XLR8_FinalHit_01	Lerdos!
+XLR8_FinalHit_02	Credo! Que lerdeza!
+XLR8_FinalHit_03	Vai ter que ser mais rápido que ISSO!
+XLR8_CombatAbility_01	Perdão!
+XLR8_CombatAbility_02	Com licença!
+XLR8_CombatAbility_03	Lá vou eu!
+XLR8_Transform_01	Estou sentindo a necessidade de velocidade!
+XLR8_Transform_02	Deixa eu fazer isso rapidinho…
+XLR8_Transform_03	Pensa rápido!
+XLR8_NavigationalElement_01	Licença, passando!
+XLR8_NavigationalElement_02	Lá vai!
+XLR8_NavigationalElement_03	Moleza!
+XLR8_WrongAlienNav_01	Um alien rápido NÃO é o que você precisa aqui.
+XLR8_WrongAlienNav_02	Sou rápido… mas isso não vai ajudar aqui.
+XLR8_WrongAlienNav_03	Isso com certeza não é a minha praia.
+XLR8_CardCollect_01	Legal! Minha coleção está crescendo rápido!
+XLR8_HealthCollect_01	Ei! Assim é melhor!
+XLR8_HealthCollect_02	Ainda bem que eu me recupero rápido.
+XLR8_HealthCollect_03	Era bem o reforço que eu precisava!
+XLR8_Idle_01	Ficar parado NÃO é a minha praia…
+XLR8_Idle_02	Vamos, vamos, VAMOS!
+XLR8_Idle_03	Anda LOGO de uma vez!
+XLR8_Checkpoint_01	Ponto de controle! Legal!
+XLR8_Checkpoint_02	Mandando bem! Vamos continuar!
+XLR8_Checkpoint_03	Com certeza no caminho certo.
+XLR8_OmnitrixFritz_03	Essa coisa está adiantada ou o quê?
+XLR8_Upgrade_01	Nada melhor do que um reforço rápido!
+Gwen_TutorialNoCounter_01	Eu faço isso o dia inteiro…
+Gwen_TutorialNoCounter_02	Você não acha que devia… sei lá. Tentar me impedir?
+Gwen_Tutorial_HurryUp_01	Vamos! Faz alguma coisa!
+Gwen_Tutorial_HurryUp_02	<suspiro> A gente não tem o dia todo, Ben.
+Gwen_Tutorial_HurryUp_03	Faz alguma coisa logo!
+Gwen_DefeatXasY_00	Você não precisa de alien pra pegar esses caras, Ben.
+Gwen_DefeatXasY_01	Aposto que o Quatro Braços dava conta deles.
+Gwen_DefeatXasY_02	O Bala de Canhão seria perfeito contra esses caras.
+Gwen_DefeatXasY_03	Que tal tentar o Cipó Selvagem contra esses caras?
+Gwen_DefeatXasY_04	Tô transbordando de ideias pra acabar com essa turma: Ameaça Aquática!
+Gwen_DefeatXasY_05	Talvez seja melhor usar o cérebro em vez dos músculos…
+Gwen_DefeatXasY_06	A melhor escolha pra pegar esses caras é cristalina.
+Gwen_DefeatXasY_07	Hora de você virar Insectóide!
+Gwen_DefeatXasY_08	Bota fogo nesses caras!
+Gwen_DefeatXasY_09	Escolher o alien certo pode acelerar a sua vitória.
+Gwen_DefeatXasY_10	Aposto que o Ultra-T dá uma surra neles.
+Gwen_CounterHint_01	Você pode contra-atacar, lembra?
+Gwen_BlockHint_01	Ia doer menos se você bloqueasse…
+Gwen_UltimateAsY_01	Quatro Braços! Hora do Supremo!
+Gwen_UltimateAsY_02	Hora de derrubar eles feito pino de boliche!
+Gwen_UltimateAsY_03	Hora de levar seu Supremo pra dar uma voltinha!
+Gwen_UltimateAsY_04	Tá esperando a maré subir? Usa o seu Supremo!
+Gwen_UltimateAsY_05	É a hora Suprema do Massa Cinzenta mostrar que é grande!
+Gwen_UltimateAsY_06	Deixa cristalino quem é que manda.
+Gwen_UltimateAsY_07	Solta o fedor Supremo nesses caras!
+Gwen_UltimateAsY_08	Hora de ficar bola-de-fogo-lístico com esses caras!
+Gwen_UltimateAsY_09	Hora de acabar com as esperanças deles num piscar de olhos.
+Gwen_UltimateAsY_10	Hora do Ultra-T botar olho gordo nesses caras!
+Gwen_CombatAsY_01	Quatro Braços! Usa a sua habilidade de combate!
+Gwen_CombatAsY_02	Hora de girar!
+Gwen_CombatAsY_03	Vai dar cipó-certo! Usa a sua habilidade de combate.
+Gwen_CombatAsY_04	Hora de bater e esmagar!
+Gwen_CombatAsY_05	Hora de aumentar a gravidade!
+Gwen_CombatAsY_06	Traz eles pra perto e senta a mão!
+Gwen_CombatAsY_07	Esmaga eles… usa a sua habilidade de combate!
+Gwen_CombatAsY_08	Hora de… bom, soltar a chama!
+Gwen_CombatAsY_09	Hora de deixar as coisas mais lentas…
+Gwen_CombatAsY_10	Hora de derreter!
+Gwen_ComboHint_01	Bate mais neles, Ben!
+Gwen_NoDamageHint_01	Tenta fazer isso sem apanhar dessa vez.
+Gwen_WinFastHint_01	Termina isso rápido, por favor…
+Gwen_Campsite1_01	Já tive a minha cota de palhaços sinistros sugadores de felicidade por um tempo.
+Gwen_Campsite1_02	Bem que o Zombozo podia arrumar um emprego animando festas de aniversário de crianças malvadas…
+Gwen_Campsite1_03	E aí, Ben? Queimou mais alguma barraca ultimamente?
+Gwen_Campsite2_01	Abelhas assassinas, tempestades assassinas… a diversão não acaba nunca.
+Gwen_Campsite2_02	Uma tempestade dessas não é bem a melhor hora pra bater papo, primo.
+Gwen_Campsite2_03	A gente está pra ser levado pelo vento e você quer ficar aí conversando?
+Gwen_Campsite3_01	Odeio admitir… mas você fez um ótimo trabalho derrotando os Cabeças-do-Tempo.
+Gwen_Campsite3_02	Esses Cabeças-do-Tempo nunca aprendem, né?
+Gwen_Campsite3_03	Acho que agora a gente pode relaxar um pouco…
+Gwen_CampsiteGeneral_01	Oi.
+Gwen_CampsiteGeneral_02	Que foi?
+Gwen_CampsiteGeneral_03	O que você quer?
+Max_TutorialStart_01	Muito bem! E que autocontrole, quebrando só o graveto.
+Max_TutorialStart_02	Agora, vamos continuar. Você vai precisar ficar em forma se quiser aproveitar ao máximo esse relógio.
+Max_TutorialWarmup_Instruct_01	Claro que é sempre uma boa ideia aquecer primeiro.
+Max_TutorialWarmup_Congrats_01	Muito bom, Ben. Acho que você está pronto.
+Max_TutorialWarmup_Interrupted_01	Ah. Você já acabou. Então vamos em frente.
+Max_TutorialJump_Instruct_01	Pode parecer bobagem, mas pular é uma habilidade muito importante. Então… vamos lá. Dá um pulinho!
+Max_TutorialJump_Congrats_01	Eu sabia que você ia se sair bem. Bom trabalho!
+Max_TutorialJump_Interrupted_01	Tudo bem, então. Vamos pular direto pro próximo exercício.
+Max_TutorialDash_Instruct_01	O melhor jeito de não ser atingido é sair do caminho. Vamos ver o quão rápido você se move.
+Max_TutorialDash_Congrats_01	Essa arrancada foi mais rápida do que eu esperava. Bom trabalho!
+Max_TutorialDash_Interrupted_01	Vejo que você também é bom em fugir das minhas instruções. Mas… bom trabalho.
+Max_TutorialBenAttack_Instruct_01	Seu relógio às vezes falha, então é bom aprender a lutar sozinho. Vai lá e dá uma lição nesse boneco de treino.
+Max_TutorialBenAttack_Congrats_01	Esse boneco nem viu de onde veio! Ótimo trabalho!
+Max_TutorialBenAttack_Interrupted_01	Está com pressa, é? <suspiro> Vamos em frente.
+Max_TutorialBenCombo_Instruct_01	Quanto mais golpes você acertar, mais rápido derruba os vilões. Vai… experimenta.
+Max_TutorialBenCombo_Congrats_01	Se fosse um vilão de verdade, ele estaria cambaleando agora. Bom trabalho!
+Max_TutorialBenCombo_Interrupted_01	Ou você está ficando mais rápido ou eu estou ficando mais lento.
+Max_TutorialFourArmsAttack_Instruct_01	<suspiro> Tudo bem. Vamos ver o que o Quatro Braços sabe fazer, então. Vai em frente. O boneco está esperando.
+Max_TutorialFourArmsAttack_Congrats_01	Certo. O boneco já apanhou o bastante por hoje. Bom trabalho.
+Max_TutorialFourArmsAttack_Interrupted_01	Que vontade de brigar hoje, hein?
+Max_TutorialNoCounter_01	Quando você estiver pronto.
+Max_TutorialNoCounter_02	Tenho certeza de que a sua prima está gostando disso… mas ainda temos mais umas coisinhas pra fazer.
+Max_TutorialFormChange_Instruct_01	Já que passamos para os seus aliens, por que não experimenta agora uma das suas outras formas?
+Max_TutorialFormChange_Congrats_01	É… eu sabia que não ia precisar insistir muito.
+Max_TutorialFormChange_Interrupted_01	Vejo que você está bem na minha frente. A paciência é uma virtude, sabia?
+Max_TutorialHBRanged_Instruct_01	Cada alien seu tem pontos fortes diferentes. Por exemplo, o Chama é bom em atacar de longe. Vai em frente. Experimenta.
+Max_TutorialHBRanged_Congrats_01	Boa. Ainda bem que eu fiz esse boneco à prova de fogo.
+Max_TutorialHBRanged_Interrupted_01	Pelo jeito você está com pressa, então… próximo assunto.
+Max_TutorialCombatAbility_Instruct_01	Ataques básicos não levam você muito longe. Você precisa usar as suas habilidades.
+Max_TutorialCombatAbility_Congrats_01	Muito bem, Ben. Não deixe de experimentar as suas diferentes formas.
+Max_TutorialCombatAbility_Interrupted_01	Bem que você podia usar um pouco mais da sua paciência também.
+Max_TutorialHBUltimate_Instruct_01	Você pode causar muito estrago se não tomar cuidado, então use as suas habilidades com sabedoria. Com grandes poderes vêm grandes… hã… necessidades de autocontrole.
+Max_Tutorial_HurryUp_01	Quando você quiser.
+Max_Tutorial_HurryUp_02	Você não entendeu as minhas instruções?
+Max_Tutorial_HurryUp_03	Tudo bem. Sem pressa.
+Max_DefeatXasY_00	Por que não tenta sem o relógio dessa vez?
+Max_DefeatXasY_01	Experimenta o Quatro Braços.
+Max_DefeatXasY_02	Mostra pra eles como o Bala de Canhão rola. Hehe. Sacou?
+Max_DefeatXasY_03	Por que não tenta o Cipó Selvagem um pouco?
+Max_DefeatXasY_04	O Ameaça Aquática talvez resolva o problema.
+Max_DefeatXasY_05	Você devia usar a sua massa cinzenta. Ou só virar o Massa Cinzenta.
+Max_DefeatXasY_06	Que tal tentar o Diamante?
+Max_DefeatXasY_07	Vai em frente, tenta o Insectóide. Daqui a gente não sente o cheiro.
+Max_DefeatXasY_08	Eu iria de Chama agora.
+Max_DefeatXasY_09	Rápido! Usa o XLR8! Sacou?
+Max_DefeatXasY_10	Talvez você devesse dar uma chance ao Ultra-T.
+Max_CounterHint_01	Lembre-se, Ben… contra-ataque!
+Max_BlockHint_01	Ben, não esqueça de bloquear!
+Max_UltimateAsY_01	Hora de ver o que o Supremo do Quatro Braços sabe fazer!
+Max_UltimateAsY_02	Hora de jogar boliche com o Bala de Canhão!
+Max_UltimateAsY_03	É a hora perfeita pra girar uns cipós!
+Max_UltimateAsY_04	Hora de fazer onda com esse seu Supremo…
+Max_UltimateAsY_05	Hora do Massa Cinzenta Supremo!
+Max_UltimateAsY_06	Os diamantes são os piores amigos dos vilões.
+Max_UltimateAsY_07	Grita "Insectóide!" e solta as nuvens de gás!
+Max_UltimateAsY_08	Nenhuma barraca à vista… pode mandar fogo!
+Max_UltimateAsY_09	Pensa rápido e usa o seu Supremo!
+Max_UltimateAsY_10	Olho neles… é hora do Supremo!
+Max_CombatAsY_01	Hora da habilidade de combate, vezes quatro!
+Max_CombatAsY_02	Bota essa habilidade de combate pra girar.
+Max_CombatAsY_03	Hora das habilidades de combate. Solta o lado selvagem!
+Max_CombatAsY_04	Hora da pancada do Ameaça Aquática!
+Max_CombatAsY_05	Mostra pra eles a gravidade da situação…
+Max_CombatAsY_06	Mostra pra eles o que o Diamante sabe fazer.
+Max_CombatAsY_07	Tudo que sobe tem que descer!
+Max_CombatAsY_08	Chama? Solta a chama!
+Max_CombatAsY_09	Devagar e sempre perde a luta.
+Max_CombatAsY_10	É uma ótima hora pra um derretimento.
+Max_ComboHint_01	Faz esses combos valerem, Ben!
+Max_NoDamageHint_01	Tenta não ser atingido…
+Max_WinFastHint_01	Quanto mais rápido você passar por isso, melhor!
+Max_Campsite1_01	Espero mesmo que você tenha aprendido a lição. Seus atos têm consequências!
+Max_Campsite1_02	Você está mesmo pegando o jeito desse relógio. Estou impressionado.
+Max_Campsite1_03	Vai ver o Zombozo teve uma infância infeliz. Aposto que o avô dele nunca levou ele numa aventura pelo país!
+Max_Campsite2_01	Acho que essa tempestade está é piorando!
+Max_Campsite2_02	Essa tempestade não tem nada de natural. Precisamos descobrir o que está acontecendo.
+Max_Campsite2_03	Eu achava que a Rainha Abelha só soltava ar quente… mas ela não chega aos pés dessa tempestade!
+Max_Campsite3_01	Bom trabalho com aquele Cabeça-do-Tempo gigante. Tomara que fosse o único que eles tinham…
+Max_Campsite3_02	É bom não ter uma crise pra resolver, pra variar.
+Max_Campsite3_03	É impressão minha ou os Cabeças-do-Tempo estão ficando meio previsíveis?
+Max_CampsiteGeneral_01	Oi.
+Max_CampsiteGeneral_02	E aí?
+Max_CampsiteGeneral_03	Precisa de alguma coisa?
+Zombozo_Taunt_01	E aí, já está se divertindo?
+Zombozo_Taunt_02	Isso é uma EXPLOSÃO de alegria!
+Zombozo_Taunt_03	Você está pelo menos tentando ganhar?
+Zombozo_Cheer_01	Uuuh! Essa vai deixar marca!
+Zombozo_Cheer_02	Bum! Rá rá rá!
+Zombozo_Cheer_03	Na mosca!
+Zombozo_Frustrated_01	Fica parado!
+Zombozo_Frustrated_02	Aaaargh!
+Zombozo_Frustrated_03	Quero jogar de novo!
+Zombozo_Frustrated_04	Grrrr!
+Zombozo_Frustrated_05	NÃO!!!!!
+Zombozo_Activate_01	Vamos, vamos, VAMOS!
+Zombozo_Activate_02	Canhão idiota, eu devia…
+Zombozo_Activate_03	Qual é o SEU problema?
+Zombozo_PhaseSwitch_01	Você não está jogando limpo!
+Zombozo_PhaseSwitch_02	Eu exijo que você pare de ganhar!
+Zombozo_PhaseSwitch_03	Isso não tem mais graça!
+Zombozo_Victory_01	Apesar das aparências, eu não estou de palhaçada.
+Zombozo_Victory_02	Obrigado por jogar.
+Zombozo_Victory_03	A vida no circo é assim, garoto.
+Zombozo_IsHit_04	Ai!
+Zombozo_IsHit_05	Para com isso!
+QueenBee_OpeningLine_01	Esta surra violenta está sendo gravada diante de uma plateia ao vivo!
+QueenBee_Fans_01	Liguem os ventiladores!
+QueenBee_Fans_02	Ventiladores ligados!
+QueenBee_Fans_03	Ventiladores no máximo!
+QueenBee_Curtains_01	Cortinas!
+QueenBee_Curtains_02	Fechem as cortinas!
+QueenBee_Curtains_03	Cortinas… agora!
+QueenBee_BigBomb_01	Fogo na colmeia!
+QueenBee_BigBomb_02	Lá vai!
+QueenBee_BigBomb_03	Pega!
+QueenBee_Frustrated_01	Isso não está no roteiro!
+QueenBee_Frustrated_02	Você está estragando a minha grande cena!
+QueenBee_Frustrated_03	Para de zumbir no meu ouvido!
+QueenBee_Frustrated_04	Aaargh!
+QueenBee_Frustrated_05	Grrrrr!
+QueenBee_DoItMyself_01	Idiotas! Eu mesma cuido dele!
+QueenBee_DoItMyself_02	Argh! Pra que eu pago essa mixaria pra vocês?
+QueenBee_DoItMyself_03	<suspiro> Se quer uma coisa bem-feita...
+QueenBee_Taunt_01	Continua! É ótimo pra audiência!
+QueenBee_Taunt_02	Sinto cheiro de contrato de reprise!
+QueenBee_Taunt_03	Melhor. Programa. DA HISTÓRIA!
+QueenBee_CallMinions_01	Zangões! A postos!
+QueenBee_CallMinions_02	Estão esperando o quê? Peguem ele!
+QueenBee_CallMinions_03	Entrem lá e lutem, seus tontos!
+QueenBee_Victory_01	Eeeeeee… corta.
+QueenBee_Victory_02	Você nunca mais vai trabalhar nesta cidade.
+QueenBee_Victory_03	Sinto muito, mas o seu programa foi cancelado.
+QueenBee_IsHit_04	Ai! Minha audiência!
+QueenBee_IsHit_05	Para com isso!
+WHPrime_Taunt_01	Você está sendo provocado. Pronto.
+WHPrime_Taunt_02	Eu me gabaria da minha destreza, mas os Cabeças-do-Tempo não se gabam.
+WHPrime_Taunt_03	Minha sub-rotina de sucesso indica que uma provocação é adequada neste momento.
+WHPrime_RArm_Destroyed_01	Ai. Meu braço.
+WHPrime_RArm_Destroyed_02	Braço direito inoperante.
+WHPrime_LArm_Destroyed_01	Fui desarmado.
+WHPrime_LArm_Destroyed_02	Braço esquerdo destruído.
+WHPrime_ChestDamaged_01	Lesão na parte superior do corpo detectada.
+WHPrime_ChestDamaged_02	Se eu sentisse dor, sentiria agora no peito.
+WHPrime_ChestDamaged_03	Minha área peitoral foi comprometida.
+WHPrime_ChestDestroyed_01	Falha no peito. Canhão desativado.
+WHPrime_ChestDestroyed_02	Sistemas do peito desligados.
+WHPrime_ChestDestroyed_03	Peito destruído. Meu coração ficaria partido se eu tivesse coração. Mas não tenho.
+WHPrime_HeadDamaged_01	Estou encarando meia derrota.
+WHPrime_HeadDamaged_02	Defeito detectado na região craniana.
+WHPrime_HeadDamaged_03	Calculo que isso vai deixar marca.
+WHPrime_Defeated_01	Deve ser isto que se sente na derrota. Eu não saberia dizer.
+WHPrime_Defeated_02	Fracassar não é uma opção. Ah. Espere.
+WHPrime_Defeated_03	Isto vai anular a minha garantia.
+WHPrime_Victory_01	Eu me deleitaria com o meu sucesso se eu me deleitasse. O que não faço.
+WHPrime_Victory_02	Se eu me vangloriasse, o que não faço, estaria me vangloriando agora.
+WHPrime_Victory_03	Inserir aqui frase adequada de superioridade robótica e/ou trocadilho de vitória.
+CPJuggler_Taunt_02	Vem me pegar!
+CPJuggler_Taunt_03	Só isso?
+CPJuggler_IsHit_04	Ai!
+CPJuggler_IsHit_05	Ei!
+CPJuggler_IncomingUltimate_04	UAU!
+CPJuggler_IncomingUltimate_05	Caramba!
+Tweedledee_Taunt_01	Olha só esse palhaço!
+Tweedledee_Taunt_02	Rã rã rá rá rá!
+Tweedledee_Taunt_03	Vem que tem!
+Tweedledee_IsHit_04	Ui!
+Tweedledee_IsHit_05	Uff!
+Tweedledee_Attack_05	Hora da marretada!
+Tweedledee_IncomingUltimate_04	OPA!
+Tweedledee_IncomingUltimate_05	SOCORRO!
+CBoxer_Taunt_01	Vem cá!
+CBoxer_Taunt_02	Levanta esses punhos!
+CBoxer_IsHit_04	Dodói!
+CBoxer_IsHit_05	Uiii!
+CBoxer_IncomingUltimate_04	CREDO!
+CBoxer_IncomingUltimate_05	SEGURA, PEÃO!
+BGSpider_Taunt_02	Muitos braços e muito perigo!
+BGSpider_Taunt_03	Eu tenho perna de vantagem sobre você…
+BGSpider_IsHit_04	Aiii!
+BGSpider_IsHit_05	Argh!
+BGSpider_IncomingUltimate_04	Xi.
+BGSpider_IncomingUltimate_05	Ai, caramba.
+BGBee_Taunt_01	Flutuo como borboleta e ferroo como… eu!
+BGBee_Taunt_02	Vou deixar o meu ponto bem afiado…
+BGBee_IsHit_04	Droga!
+BGBee_IsHit_05	Ai!
+BGBee_Attack_05	Ferroada!
+BGBee_Defeated_05	Cortaram meu zumbido!
+BGBee_IncomingUltimate_04	Iiih!
+BGBee_IncomingUltimate_05	Caramba!
+BGScorpion_Taunt_02	Sinta o meu ferrão!
+BGScorpion_Taunt_03	Você não tem nada!
+BGScorpion_IsHit_04	Meu rabo!
+BGScorpion_IsHit_05	Ui!
+BGScorpion_IncomingUltimate_04	Iiii!
+BGScorpion_IncomingUltimate_05	Aaargh!
+WHRain_Taunt_01	Inserir provocação aqui.
+WHRain_Taunt_02	Não fui programado para provocar.
+WHRain_Taunt_03	Eu riria se eu risse. Mas não rio.
+WHRain_IsHit_01	Golpe registrado.
+WHRain_IsHit_02	Ai.
+WHRain_IsHit_03	Argh.
+WHRain_IsHit_04	Uff.
+WHRain_IsHit_05	Ui.
+WHRain_Attack_05	Ataque ativado.
+WHRain_Defeated_01	Desativado.
+WHRain_IncomingUltimate_04	Opa.
+WHRain_IncomingUltimate_05	Uau.
+WHLightning_Taunt_01	Sub-rotina de provocação ativada.
+WHLightning_Taunt_02	Eu faria um trocadilho chocante se eu fizesse trocadilhos. Mas não faço.
+WHLightning_Taunt_03	Rá. Rá. Rá.
+WHLightning_IsHit_01	Impacto detectado.
+WHLightning_IsHit_02	Argh.
+WHLightning_IsHit_03	Ui.
+WHLightning_IsHit_04	Dodói.
+WHLightning_IsHit_05	Ai.
+WHLightning_Attack_01	Atacando…
+WHLightning_Attack_02	Zap.
+WHLightning_Defeated_01	Unidade destruída.
+WHLightning_IncomingUltimate_04	Perigo detectado.
+WHLightning_IncomingUltimate_05	Ah, não.
+WHWind_Taunt_01	Tentando resposta espirituosa sobre vento…
+WHWind_Taunt_02	Eu provocaria se eu provocasse. O que não faço.
+WHWind_Taunt_03	Ativar risada maligna. Muahahá.
+WHWind_IsHit_01	Impacto registrado.
+WHWind_IsHit_02	Argh.
+WHWind_IsHit_03	Uff.
+WHWind_IsHit_04	Ui.
+WHWind_IsHit_05	Ai.
+WHWind_Attack_01	Ativando ataque.
+WHWind_Attack_02	Soprando…
+WHWind_Defeated_01	Queimei um fusível…
+WHWind_IncomingUltimate_04	Xi.
+WHWind_IncomingUltimate_05	Nada bom.
+Vox_Scn1_Tut_01	Não tente fritar isso em casa!
+Vox_Scn1_Tut_02	Ops.
+Vox_Scn1_Tut_03	Que nome você dá pra ISSO?!?
+Vox_Scn1_Tut_04	Irado? Não, pera... SUPREMO!
+Vox_Scn1_Tut_05	Eu comprei essa barraca semana passada.
+Vox_Scn1_Tut_06	Agora você se deu mal!
+Vox_Scn1_Tut_07	Desculpa, Vovô Max.
+Vox_Scn1_Tut_08	Não tem problema. É só uma desculpa pra eu visitar aquela loja nova de artigos esportivos quando a gente chegar na cidade!
+Vox_Scn1_Tut_10	Além do mais, é pra isso que serve a sua mesada. Acho que uns seis meses dela compram uma substituta bem boa...
+Vox_Scn2_PARADE_01	...quem sabe eles estejam fazendo uma liquidação de barracas na inauguração! Alguma coisa na faixa de três ou quatro meses de mesada.
+Vox_Scn2_PARADE_02	Acho que a gente não vai descobrir tão cedo. Parece que é dia de desfile. Não tem como passar por essa multidão.
+Vox_Scn2_PARADE_03	Legal! Parece divertido! Vamos ver!
+Vox_Scn2_PARADE_04	Eles com certeza não parecem estar se divertindo...
+Vox_Scn2_PARADE_05	É... e eu sei por quê!
+Vox_Scn2_PARADE_06	Isto é a coisa mais divertida DO MUNDO ou sou só eu? Ah, é. SOU só eu! A essa altura, a felicidade de vocês já deve estar quase toda sugada!
+Vox_Scn2_PARADE_07	Tenho que deter ele! Ele está roubando a felicidade das pessoas!
+Vox_Scn2_PARADE_08	Não estou nada feliz com você enfrentando o Zombozo sozinho...
+Vox_Scn2_PARADE_09	É... talvez não seja uma ideia tão boa assim...
+Vox_Scn2_PARADE_10	Já deve estar afetando vocês! Relaxa... deixa comigo!
+Vox_Scn2_PARADE_11	Ora, vejam só quem está aqui! Ainda bem que desta vez eu estou preparado pra você!
+Vox_Scn2_PARADE_12	Opa, opa, OPAAA!
+Vox_Scn2_PARADE_14	Rá! Eu adoraria ficar pra diversão, mas não aguento ficar perto desses tristonhos! Peguem ele, rapazes.
+Vox_Scn3_RELAYS_01	Bom trabalho, Ben! Mas parece que o Zombozo fugiu.
+Vox_Scn3_RELAYS_02	É. E parece que o pessoal da cidade continua na fossa. Seja lá o que o Zombozo está fazendo pra roubar a felicidade deles, ele ainda está fazendo. E vocês? Continuam felizes?
+Vox_Scn3_RELAYS_03	Tanto quanto sempre ficamos quando você está sendo todo... você.
+Vox_Scn3_RELAYS_04	Agora não é hora. Gwen, conte ao Ben o que você descobriu.
+Vox_Scn3_RELAYS_05	Certo! Bom, eu reparei que tem um monte de aparelhos esquisitos por aqui. Parecem algum tipo de transmissor ou retransmissor...
+Vox_Scn3_RELAYS_06	Hã? Quê? Foi mal... cochilo científico. O que você estava dizendo?
+Vox_Scn3_RELAYS_07	Eu estava dizendo que esses retransmissores ou transmissores são...
+Vox_Scn3_RELAYS_09	...que eles PODEM ser o que o Zombozo está usando pra sugar a felicidade das pessoas!
+Vox_Scn3_RELAYS_10	Hã? Quer dizer... é. Por isso que eu estava tão entediado. Eu já tinha sacado isso, tipo, faz séculos.
+Vox_Scn3_RELAYS_11	Sei. Ben... por que você não tenta encontrar o Zombozo e talvez procurar um jeito de acabar com tudo isso?
+Vox_Scn3_RELAYS_12	Mas e o sugador de felicidade? Ele não vai, sabe... sugar a minha felicidade também?
+Vox_Scn3_RELAYS_13	O relógio deve proteger você. Mas eu vou levar a Gwen de volta pra Lata Velha. Lá dentro devemos ficar a salvo dos efeitos.
+Vox_Scn3_RELAYS_14	Eu vou ficar bem! É melhor vocês irem o mais longe que puderem!
+Vox_Scn3_RELAYS_15	Boa ideia! Já estou me sentindo mais feliz!
+Vox_Scn4_CHASE_01	Ei, cara de palhaço! Se afasta do sugador de felicidade.
+Vox_Scn4_CHASE_02	O nome é Bateria Corta-Barato.
+Vox_Scn4_CHASE_03	É… esse é melhor mesmo. Enfim, você já era, Zombozo.
+Vox_Scn4_CHASE_04	Na verdade, eu estou só começando!
+Vox_Scn4_CHASE_05	Eu vou te pegar mesmo assim, sabia?
+Vox_Scn5_PUZZLE_01	Não fiquem aí parados, seus idiotas. Ele está logo atrás de mim! Abram o portão!
+Vox_Scn5_PUZZLE_02	E não esqueçam o cartão-chave de novo!
+Vox_Scn5_PUZZLE_03	Por que eu só me cerco de idiotas?
+Vox_Scn5_PUZZLE_04	Hum. Acho que vou ter que pôr as mãos naquele cartão-chave.
+Vox_Scn6_ZOMBOZO_01	Você nunca desiste, né?
+Vox_Scn6_ZOMBOZO_02	Só de arrumar o meu quarto. E do dever de matemática. E isto não é nenhuma dessas coisas.
+Vox_Scn6_ZOMBOZO_03	Muito bem! Por acaso você caiu direitinho na minha armadilha favorita… a Roda do Infortúnio!
+Vox_Scn6_ZOMBOZO_04	Você sabe que eu vou sair dessa sua armadilha desnecessariamente complicada e chutar o seu traseiro, né?
+Vox_Scn6_ZOMBOZO_05	Não vai, não.
+Vox_Scn6_ZOMBOZO_06	Vou, sim!
+Vox_Scn6_ZOMBOZO_07	Não vai, não vai!
+Vox_Scn6_ZOMBOZO_08	Vou, sim, vou, sim!
+Vox_Scn6_ZOMBOZO_09	Não v… AAARGH! Só…
+Vox_Scn7_ZOMDEFEAT_01	Ben! Você conseguiu!
+Vox_Scn7_ZOMDEFEAT_02	Bom trabalho, Ben!
+Vox_Scn7_ZOMDEFEAT_03	Moleza. Aliás, bem que eu comeria um bolo agora. Ah, quase esqueci. O problema da barraca está oficialmente resolvido. E esta aqui é bem mais espaçosa que a antiga.
+Vox_Scn7_ZOMDEFEAT_04	Obrigado, Ben. Espero que você tenha aprendido alguma coisa com isso.
+Vox_Scn7_ZOMDEFEAT_05	É… da próxima vez, vou tomar mais cuidado quando for testar um poder novo. Posso acabar machucando mais do que uma barraca.
+Vox_Scn7_ZOMDEFEAT_06	Mas que era um poder bem legal, era…
+Vox_Scn7_ZOMDEFEAT_07	Né? Será que todas as minhas formas têm um poder Supremo assim?
+Vox_Scn7_ZOMDEFEAT_08	Vamos descobrir isso… depois.
+Vox_Scn7_ZOMDEFEAT_09	Isso vai te ensinar. Idiota…
+Vox_Scn7_ZOMDEFEAT_10	Abeeeeeeeeeeeeeeelhaaaaaas!!!!!
+Vox_Scn8_START2_01	Se você continuar fazendo isso, só vai deixar ela mais brava.
+Vox_Scn8_START2_02	Se quer um conselho…
+Vox_Scn8_START2_03	Que <argh>. Eu <ergh>. Não <uff>. Quero <agh>.
+Vox_Scn8_START2_04	Tanto faz. Só não vem chorar pra mim quando levar uma ferroada.
+Vox_Scn8_START2_05	Depois de todos os vilões que eu derrotei, alguns, tipo, um zilhão de vezes maiores que uma abelha, você devia ter mais respeito pelos meus golpes incríveis.
+Vox_Scn8_START2_06	Iaaaaah!
+Vox_Scn8_START2_07	Isso parece déjà vu… ou déjà zum… mas você precisa mesmo controlar esse ego, Ben. Um ego inflado sempre atrapalha o sucesso.
+Vox_Scn8_START2_08	É… mas isso não é questão de ego. É questão de…
+Vox_Scn8_START2_09	Iiiii-IAH!
+Vox_Scn8_START2_10	…ABELHONRA.
+Vox_Scn8_START2_11	Ben!!!!!
+Vox_Scn8_START2_12	Ah, qual é… esse trocadilho foi de primeira.
+Vox_Scn8_START2_13	Trocadilho não é a nossa preocupação no momento…
+Vox_Scn8_START2_14	Ah.
+Vox_Scn8_START2_15	Uma ajudinha?
+Vox_Scn8_START2_16	A Gangue dos Insetos! Não se preocupem, Gwen e Vovô!
+Vox_Scn8_START2_17	O XLR8 está no caso!
+Vox_Scn9_RAVINE_01	Ei! Você chegou bem a tempo de ver a gente…
+Vox_Scn9_RAVINE_02	…transformar este lugar em SUCATA.
+Vox_Scn9_RAVINE_03	Sério? Vai ser essa mesmo?
+Vox_Scn9_RAVINE_04	Vilão também pode fazer trocadilho!
+Vox_Scn9_RAVINE_05	Tenho que achar um jeito de passar!
+Vox_Scn9_RAVINE_06	Hummmm…
+Vox_Scn10_BOMB_01	Só estou dizendo: a Rainha Abelha não vai ficar nada feliz se a gente destruir a porta dela.
+Vox_Scn10_BOMB_02	E ela vai ficar brava se a gente contar que perdeu as chaves também. Eu voto pra gente fazer.
+Vox_Scn10_BOMB_03	Credo. Outra? Vocês são donos de uma fábrica de bombas ou o quê?
+Vox_Scn10_BOMB_04	Você! Vamos lá… vamos dar ao garoto uma recepção bem ENXAMEADA!
+Vox_Scn10_BOMB_05	Tá… essa até que foi boa.
+Vox_Scn11_HIVE_01	Mas o que…?
+Vox_Scn11_HIVE_02	Antes de apresentar a minha próxima convidada… eu… vamos ter uma grande salva de palmas para….
+Vox_Scn11_HIVE_03	MIM!
+Vox_Scn11_HIVE_04	Uuuuuuuuh!
+Vox_Scn11_HIVE_05	Uuuuuuuuh!
+Vox_Scn11_HIVE_06	Estou tendo um dia horríííííííííível!
+Vox_Scn11_HIVE_07	Não saiam daí, a gente volta num ZUM.
+Vox_Scn11_HIVE_08	Ah, não! Tenho que achar esse lugar e salvar a Gwen e o Vovô Max!
+Vox_Scn12_QUEEN_01	Opa! Hã… hum-hum.
+Vox_Scn12_QUEEN_02	Ser ou não ser… abelha!
+Vox_Scn12_QUEEN_03	Uuuh!
+Vox_Scn12_QUEEN_04	Uuuh! Uuuh!
+Vox_Scn12_QUEEN_05	Credo. Que plateia difícil.
+Vox_Scn12_QUEEN_06	Não, seu balão de água ambulante… a plateia é que é MINHA. Estou prestes a fazer história com o programa ao vivo de maior audiência já produzido com uma apresentadora insetoide.
+Vox_Scn12_QUEEN_07	Bom, sinto muito, mas vou ter que jogar um balde de ÁGUA FRIA nos seus planos.
+Vox_Scn12_QUEEN_08	Uuuh!
+Vox_Scn12_QUEEN_09	Ah, acho que não. Tenho a impressão de que a minha audiência vai explodir. Quando eu explodir você!
+Vox_Scn12_QUEEN_10	Pode vir, dona abelha!
+Vox_Scn13_EP2END_01	Não precisa me agradecer, mundo… mas de nada!
+Vox_Scn13_EP2END_02	Hã… Ben? Odeio ter que te dar a notícia, mas quando vocês dois começaram a brigar, o transmissor foi destruído.
+Vox_Scn13_EP2END_03	Ah, não! Então ninguém viu.
+Vox_Scn13_EP2END_04	Nós vimos, Ben. E você salvou a gente… e todas essas pessoas.
+Vox_Scn13_EP2END_05	É mesmo!
+Vox_Scn13_EP2END_06	Muito bem, pessoal… a fila das selfies é à direita! Sem empurra-empurra. Tem tempo pra todo mundo.
+Vox_Scn13_EP2END_07	…E o que realmente importa é o que você faz quando ninguém está olhando e SEM esperar recompensa.
+Vox_Scn13_EP2END_08	É. Foi mal. Ego sob controle… confere. Acho melhor a gente chamar a polícia pra levar a Rainha Abelha. Depois, a gente…
+Vox_Scn13_EP2END_09	Eu não me arrependo de naaaaaaaaaaaaaaaaada…
+Vox_Scn13_EP2END_10	Opa!
+Vox_Scn13_EP2END_11	Isso não parece nada bom!
+Vox_Scn13_EP2END_12	Tenho que fazer alguma coisa pra parar isso!
+Vox_Scn13_EP2END_13	Ainda não! Precisamos bolar um plano pra lidar com isso! Vamos tirar essas pessoas daqui e nos reagrupar no acampamento.
+Vox_Scn14_START3_01	Nunca vi uma tempestade tão forte!
+Vox_Scn14_START3_02	Tem alguma coisa errada nisso. Ela apareceu de repente demais e é forte demais pra ser natural.
+Vox_Scn14_START3_03	Vovô! Ben! Acho que estou vendo alguém ali!
+Vox_Scn14_START3_04	Vamos, crianças. Eles podem precisar da nossa ajuda!
+Vox_Scn14_START3_05	Era de se esperar…
+Vox_Scn14_START3_06	O nosso bem-sucedido retorno a este mundo foi seguido por um início igualmente bem-sucedido da nossa nova iniciativa de terraformação.
+Vox_Scn14_START3_07	Eu estaria em êxtase com esta reviravolta, se eu sentisse emoções. O que não sinto.
+Vox_Scn14_START3_08	Lá se vai a investigação do que eles estão tramando. Adoro vilão que explica o plano todo.
+Vox_Scn14_START3_09	Agora só falta a pancadaria.
+Vox_Scn14_START3_10	Deveríamos sentir vergonha por revelar nossos planos de um jeito tão estereotipado, e preocupação com o alienígena que se aproxima.
+Vox_Scn14_START3_11	Se sentíssemos vergonha. Ou medo.
+Vox_Scn14_START3_12	O que não sentimos.
+Vox_Scn14_START3_13	Vamos, Vovô!
+Vox_Scn14_START3_14	Não! A tempestade está perigosa demais. Vamos voltar pra Lata Velha. O Ben dá conta disso.
+Vox_Scn15_UPGRADE_01	Uaaaaaaaaaaaaaaau!
+Vox_Scn15_UPGRADE_02	Ben! Você está bem?
+Vox_Scn15_UPGRADE_03	Tô. Na verdade, estou me sentindo incrível! Aquele raio meio que deu um upgrade no Ultra-T!
+Vox_Scn15_UPGRADE_04	Ótimo! Que tal usar bem esse upgrade de broca do Ultra-T?	Ótimo! Que tal usar bem essa broca do Ultra-T?
+Vox_Scn15_UPGRADE_05	Vou fazer o meu FURO… digo, a minha parte.
+Vox_Scn15_UPGRADE_06	Éééé. É melhor você continuar treinando isso…
+Vox_Scn16_TORNADO_01	Argh! Tenho que treinar esses pousos…
+Vox_Scn16_TORNADO_02	Olha só! Isso parece importante.
+Vox_Scn16_TORNADO_03	Parece que tem algum tipo de interruptor lá em cima. Aposto que, se eu desligar essa torre, a tempestade para.
+Vox_Scn16_TORNADO_04	Então é melhor eu achar um jeito de subir lá.
+Vox_Scn16_TORNADO_05	E quanto mais rápido, melhor.
+Vox_Scn17_PRIME_01	Ah, não. Eu devia saber que estava fácil demais…
+Vox_Scn17_PRIME_02	Ei, grandão. Como está o tempo aí em cima?
+Vox_Scn17_PRIME_03	O seu trocadilho não teria graça nem que fosse algo que eu pudesse apreciar. E eu, o Cabeça-do-Tempo Prime, ficaria furioso com a sua intromissão se eu sentisse fúria, o que…
+Vox_Scn17_PRIME_04	Tá, tá, tá. O que vocês não sentem. Acho que vocês já bateram nessa tecla até não poder mais.
+Vox_Scn17_PRIME_05	Não. Quem vai apanhar até não poder mais… é você. Agora.
+Vox_Scn17_PRIME_06	Ai, caramba…
+Vox_Scn18_ENDING_01	Impossível compensar a gravidade e o impulso. Colisão que encerra a trama iminente!
+Vox_Scn18_ENDING_02	Aaaaaaaaaaaaah!
+Vox_Scn18_ENDING_03	Ah, não!
+Vox_Scn18_ENDING_04	Ben!!!!!
+Vox_Scn18_ENDING_05	Não estou vendo ele! Você está vendo? BEN!!!!!
+Vox_Scn18_ENDING_06	Alguém chamou um herói?
+Vox_Scn18_ENDING_07	Ai! Por que isso?
+Vox_Scn18_ENDING_08	Por assustar a gente, por isso!
+Vox_Scn18_ENDING_09	Então… hã. Não faz mais isso.
+Vox_Scn18_ENDING_10	Só estamos felizes por você estar bem.
+Vox_Scn18_ENDING_11	Bem? Eu fui, tipo, SUPER-IRADO!
+Vox_Scn18_ENDING_12	Eu fiz, tipo, "BAM!" E o robozão gigante fez, tipo, "RAWR!"
+Vox_Scn18_ENDING_13	Aí ele falou, tipo, "Eu não sinto sentimentos", e eu falei, tipo, "Aposto que ISSO você vai sentir!" E, aí…
+Vox_Scn18_ENDING_14	Não tem nada que a gente possa fazer pra você calar a boca, né?
+Vox_Scn18_ENDING_15	Não.
+Vox_Scn18_ENDING_16	Tá bom. O que você estava dizendo?
+Vox_Scn18_ENDING_17	Onde eu estava? Ah, é! Aí eu falei, tipo, "isso você vai sentir", e ele fez, tipo, BUUSH! …
+Achievement_Name_01	Hora do Herói
+Achievement_Name_02	O Prime Destrutivo
+Achievement_Name_03	E Então Eram Dez
+Achievement_Name_04	Ben 10%
+Achievement_Name_05	SUMÔ Azul
+Achievement_Name_06	SUMÔ Vermelho
+Achievement_Name_07	SUMÔ Dourado
+Achievement_Name_08	Quem Ri Por Último
+Achievement_Name_09	Zum Pra Lá
+Achievement_Name_10	Dano Colateral
+Achievement_Name_11	Fuga da Cidade
+Achievement_Name_12	Casa Nada Maluca
+Achievement_Name_13	Ferro na Briga
+Achievement_Name_14	Toca Aqui, Colmeia
+Achievement_Name_15	Cânion-seguiu?
+Achievement_Name_16	Tor-na-do, Tor-ná-do
+Achievement_Name_17	Golpes Doces
+Achievement_Name_18	Herói de Ação
+Achievement_Name_19	Strike!
+Achievement_Name_20	Que Explosão!
+Achievement_Name_21	Domando a Tempestade
+Achievement_Name_22	Pé no Chão
+Achievement_Name_23	Ser ou Não Ser Abelha
+Achievement_Name_24	Hora de Arremessar Coisas
+Achievement_Name_25	...na Velocidade do Som
+Achievement_Name_26	Bem Passado
+Achievement_Name_27	A Mente Vence a Matéria
+Achievement_Name_28	Usina Verde
+Achievement_Name_29	Devagar Não Dá
+Achievement_Name_30	Ponto Final
+Achievement_Name_31	Anel de Diamante
+Achievement_Name_32	Surfando nos Corpos
+Achievement_Name_33	Uma Exibição Atordoante
+Achievement_Name_34	Objetivamente Habilidoso
+Achievement_Name_35	Nem Senti
+Achievement_Name_36	Força Suprema
+Achievement_Name_37	Essa Eles Sentiram
+Achievement_Name_38	Omnitruques
+Achievement_Name_39	Bentuição
+Achievement_Descr_01	Ganhe todos os troféus do jogo
+Achievement_Descr_02	Termine o jogo em qualquer dificuldade
+Achievement_Descr_03	Reforce todos os alienígenas por completo
+Achievement_Descr_04	Reforce um alienígena por completo
+Achievement_Descr_05	Pegue uma carta Sumô Slammer
+Achievement_Descr_06	Pegue metade das cartas Sumô Slammer
+Achievement_Descr_07	Pegue todas as cartas Sumô Slammer
+Achievement_Descr_08	Derrote o Zombozo
+Achievement_Descr_09	Derrote a Rainha Abelha
+Achievement_Descr_10	Destrua 5 objetos com um inimigo arremessado
+Achievement_Descr_11	Conclua "A Cidade" em menos de 15 minutos
+Achievement_Descr_12	Conclua "A Casa Maluca" em menos de 15 minutos
+Achievement_Descr_13	Conclua "O Ferro-Velho" em menos de 15 minutos
+Achievement_Descr_14	Conclua "A Colmeia" em menos de 15 minutos
+Achievement_Descr_15	Conclua "O Cânion" em menos de 15 minutos
+Achievement_Descr_16	Conclua "O Tornado" em menos de 15 minutos
+Achievement_Descr_17	Faça um combo de 50
+Achievement_Descr_18	Faça um combo de 100
+Achievement_Descr_19	Acerte 5 inimigos com um único Tweedledee rolando
+Achievement_Descr_20	Cause uma reação em cadeia de 5 Abelhões explodindo
+Achievement_Descr_21	Chegue ao topo da Torre dos Cabeças-do-Tempo sem cair
+Achievement_Descr_22	Derrote o Zombozo sem sofrer dano
+Achievement_Descr_23	Derrote a Rainha Abelha sem sofrer dano
+Achievement_Descr_24	Derrote 3 inimigos com um único arremesso do Quatro Braços
+Achievement_Descr_25	Derrote 5 inimigos com uma única rolada do Bala de Canhão
+Achievement_Descr_26	Derrote 3 inimigos com um único uso da habilidade do Chama.
+Achievement_Descr_27	Acerte 5 inimigos diferentes com um único tiro do Massa Cinzenta
+Achievement_Descr_28	Derrote 5 inimigos com um único uso da habilidade do Cipó Selvagem
+Achievement_Descr_29	Derrote um Malabarista de Tortas com a habilidade do XLR8 antes que a torta dele caia no chão
+Achievement_Descr_30	Desvie do raio de um Cabeça-do-Tempo e depois acerte o inimigo que atacou usando a habilidade do Ultra-T
+Achievement_Descr_31	Acerte 10 inimigos com um único uso da habilidade do Diamante.
+Achievement_Descr_32	Derrote 3 inimigos com um único uso da habilidade do Ameaça Aquática.
+Achievement_Descr_33	Atordoe um Abelhão autodestrutivo com a habilidade do Insectóide
+Achievement_Descr_34	Conclua 30 Objetivos Bônus
+Achievement_Descr_35	Derrote o Cabeça-do-Tempo Prime sem sofrer dano
+Achievement_Descr_36	Derrote 10 inimigos com uma única Habilidade Suprema
+Achievement_Descr_37	Derrote 2 inimigos com um Drone dos Cabeças-do-Tempo
+Achievement_Descr_38	Derrote um inimigo com cada um dos 10 alienígenas numa só luta
+Achievement_Descr_39	Derrote 10 inimigos como Ben
+Achievement_Descr_40	Alcance a Lata Velha sem sofrer dano
+Tutorial_Prompt_01	Aperte &Counter; para contra-atacar um ataque inimigo
+Tutorial_Prompt_02	Use &Move; para se mover
+Tutorial_Prompt_03	Use &Move; ou &Move2; para se mover
+Tutorial_Prompt_04	Aperte &Jump; para pular
+Tutorial_Prompt_05	Aperte &Attack; para atacar
+Tutorial_Prompt_06	Use &Alien Select; para trocar de alienígena
+Tutorial_Prompt_07	Aperte &Combat Ability; para usar a habilidade única do seu alienígena	Aperte e segure &Combat Ability; para usar a habilidade única do seu alienígena
+Tutorial_Prompt_08	Aperte &Ultimate; para liberar o seu verdadeiro poder!
+Tutorial_Prompt_09	Aperte &Dash; para dar uma arrancada para a frente
+Tutorial_Prompt_10	Aperte &Dash; ou &Dash2; para dar uma arrancada para a frente
+Tutorial_Prompt_11	Aperte &Coup-de-gras; para dar o golpe final
+Tutorial_Prompt_12	Aperte &Interact; para passar por certos obstáculos
+Tutorial_Prompt_13	Aperte &Alien Select; para virar o Quatro Braços
+Tutorial_Prompt_14	Aperte &Alien Select; para virar o Bala de Canhão
+Tutorial_Prompt_15	Aperte &Alien Select; para virar o Cipó Selvagem
+Tutorial_Prompt_16	Aperte &Alien Select; para virar o Ultra-T
+Tutorial_Prompt_17	Aperte &Alien Select; para virar o Chama
+Tutorial_Prompt_18	Aperte &Alien Select; para virar o Massa Cinzenta
+Tutorial_Prompt_19	Aperte &Alien Select; para virar o XLR8
+Tutorial_Prompt_20	Aperte &Alien Select; para virar o Diamante
+Tutorial_Prompt_21	Aperte &Alien Select; para virar o Insectóide
+Tutorial_Prompt_22	Aperte &Alien Select; para virar o Ameaça Aquática
+Tutorial_Prompt_23	Quer pular o tutorial?
+Time_01	Segundos
+Time_02	Minutos
+Time_03	Horas
+Loading_Screen_01	Você se cansa se der arrancadas demais. Tente só dar arrancadas quando precisar mesmo!
+Loading_Screen_02	Fortaleça seus alienígenas gastando os pontos coletados na tela de Reforço.
+Loading_Screen_03	Alguns alienígenas se saem melhor contra certos inimigos.
+Loading_Screen_04	As habilidades alienígenas mais poderosas gastam mais energia. Fique de olho em quanto ainda resta!
+Loading_Screen_05	O Cipó Selvagem e o Quatro Braços podem jogar inimigos de precipícios para um nocaute fácil.
+Loading_Screen_06	Não consegue acompanhar um inimigo rápido? Tente um alienígena com ataques de longo alcance.
+Loading_Screen_07	Não há penalidade por trocar de alienígena. Não tenha medo de experimentar!
+Loading_Screen_08	Os Objetivos Bônus são um ótimo jeito de ganhar pontos para Reforços. Tente cumprir o máximo que puder!
+Loading_Screen_09	Há 3 cartas Sumô Slammer escondidas em cada fase. Tente achar todas!
+Loading_Screen_10	Se sofrer dano demais, você volta à forma humana. Evite o perigo até poder se transformar de novo!
+Loading_Screen_11	Quebre objetos e inimigos para ganhar pontos de reforço.  Você pode gastá-los nas estações de reforço para deixar seus alienígenas mais poderosos!	Quebre objetos e inimigos para ganhar pontos de reforço. Você pode gastá-los nas estações de reforço para deixar seus alienígenas mais poderosos!
+Loading_Screen_12	Cada alienígena tem uma habilidade de combate única, usada com &Combat Ability;.  Cada uso gasta energia.  Mas não se preocupe: socar inimigos recarrega a energia.	Cada alienígena tem uma habilidade de combate única, usada com &Combat Ability;. Cada uso gasta energia. Mas não se preocupe: socar inimigos recarrega a energia.
+Loading_Screen_13	Nocautear inimigos enche o seu Omnitrix.  Quando estiver cheio, aperte &Ultimate; para liberar o poder supremo de um alienígena!	Nocautear inimigos enche o seu Omnitrix. Quando estiver cheio, aperte &Ultimate; para liberar o poder supremo de um alienígena!
+Loading_Screen_14	Se precisar fugir rápido, aperte &Dash; para dar uma arrancada.
+XB1_Achievement_Description_01	Você completou todas as Conquistas de Ben 10! Parabéns!
+XB1_Achievement_Description_02	Você terminou o jogo. Obrigado por jogar!
+XB1_Achievement_Description_03	Você liberou todos os Reforços de todas as suas formas alienígenas! Hora de exibir suas habilidades incríveis!
+XB1_Achievement_Description_04	Você liberou todos os Reforços de um dos seus alienígenas! Não esqueça de experimentar os outros.
+XB1_Achievement_Description_05	Você achou sua primeira carta Sumô Slammer. Continue aumentando a coleção!
+XB1_Achievement_Description_06	Você descobriu metade das cartas Sumô Slammer do jogo!
+XB1_Achievement_Description_07	Você achou todas as cartas Sumô Slammer do jogo! Muito bem!
+XB1_Achievement_Description_08	Você sobreviveu à Roda do Infortúnio e acabou com os planos malignos do Zombozo.
+XB1_Achievement_Description_09	Você sobreviveu à Colmeia e salvou a plateia "cativa" da Rainha Abelha.
+XB1_Achievement_Description_10	Você acabou com cinco objetos e com o dia de um inimigo num só arremesso.
+XB1_Achievement_Description_11	Deve ser hora do rush! Você concluiu "A Cidade" em menos de 15 minutos.
+XB1_Achievement_Description_12	Você estragou o dia do Zombozo concluindo "A Casa Maluca" em menos de 15 minutos!
+XB1_Achievement_Description_13	Tem que salvar a Gwen e o Max! Você concluiu "O Ferro-Velho" em menos de 15 minutos.
+XB1_Achievement_Description_14	Você sobreviveu ao pior programa já feito e concluiu "A Colmeia" em menos de 15 minutos!
+XB1_Achievement_Description_15	Você foi rápido como um raio e concluiu "O Cânion" em menos de 15 minutos!
+XB1_Achievement_Description_16	Essa eles sentiram! Você concluiu "O Tornado" em menos de 15 minutos!
+XB1_Achievement_Description_17	Você fez um combo de 50 ou mais e irritou uns 50 vilões no processo.
+XB1_Achievement_Description_18	Você fez um combo de 100 ou mais e mostrou que domina a arte de socar muito.
+XB1_Achievement_Description_19	Você dominou a arte perdida do boliche de palhaço e acertou 5 inimigos com um Tweedledee rolando.
+XB1_Achievement_Description_20	Você derrotou 5 Abelhões quase sem levantar um dedo.
+XB1_Achievement_Description_21	Chegue ao topo da Torre dos Cabeças-do-Tempo sem cair.
+XB1_Achievement_Description_22	Você derrotou o Zombozo sem sofrer nenhum ponto de dano! Muito bem!
+XB1_Achievement_Description_23	Você derrotou a Rainha Abelha sem sofrer nenhum ponto de dano! Incrível!
+XB1_Achievement_Description_24	Você derrotou três inimigos especialmente aerodinâmicos com um único arremesso do Quatro Braços.
+XB1_Achievement_Description_25	Você achatou 6 inimigos com uma única rolada do Bala de Canhão!
+XB1_Achievement_Description_26	O negócio está esquentando! Você derrotou 3 inimigos com um único uso da habilidade de combate do Chama.
+XB1_Achievement_Description_27	Quem precisa de cérebro quando tem laser? Você acertou 5 inimigos com um único tiro do Massa Cinzenta!
+XB1_Achievement_Description_28	Você levou 5 inimigos pra dar uma volta e derrotou todos com um único uso da habilidade do Cipó Selvagem!
+XB1_Achievement_Description_29	Você confundiu um Malabarista de Tortas derrotando ele com a habilidade do XLR8 enquanto a torta estava no ar.
+XB1_Achievement_Description_30	Você deu um choque num Cabeça-do-Tempo desviando do raio e respondendo com um soco do Ultra-T.
+XB1_Achievement_Description_31	Você estragou o dia de 10 inimigos acertando todos ao mesmo tempo com a habilidade do Diamante.
+XB1_Achievement_Description_32	Três inimigos foram por água abaixo depois que você derrotou eles com um único uso da habilidade do Ameaça Aquática.
+XB1_Achievement_Description_33	Você salvou um Abelhão atordoando ele antes da autodestruição (e depois, provavelmente, derrotou ele mesmo assim).
+XB1_Achievement_Description_34	Você provou que é um combatente habilidoso (e um bom ouvinte) concluindo 30 objetivos bônus.
+XB1_Achievement_Description_35	Você derrotou o Cabeça-do-Tempo Prime sem ser atingido! Incrível!
+XB1_Achievement_Description_36	Você mostrou pouquíssimo autocontrole derrotando 10 inimigos com uma única Habilidade Suprema.
+XB1_Achievement_Description_37	Hora de quicar! Você derrotou 2 inimigos com um Drone dos Cabeças-do-Tempo girando.
+XB1_Achievement_Description_38	Você mostrou que domina o Omnitrix usando todas as formas numa só luta.
+XB1_Achievement_Description_39	Que bom que você está tão animado, mas use o Omnitrix, por favor. Deu muito trabalho fazer ele.
+UI_NobodyisSignedIn	Ninguém está conectado
+UI_OutOfMemory_ps4	O seu sistema PlayStation®4 está sem memória.
+UI_HappinessSucker_01	Destrua o Sugador de Felicidade
+UI_HappinessSucker_02	Destrua a Bateria Corta-Barato
+UI_Generator	Destrua o Gerador
+XB1_HeroStats_Name_01	Maior combo
+XB1_HeroStats_Name_02	Cânion mais rápido
+XB1_HeroStats_Name_03	Cidade mais rápida
+XB1_HeroStats_Name_04	Casa Maluca mais rápida
+XB1_HeroStats_Name_05	Colmeia mais rápida
+XB1_HeroStats_Name_06	Ferro-Velho mais rápido
+XB1_HeroStats_Name_07	Tornado mais rápido
+XB1_Presence_01	No acampamento
+XB1_Presence_02	Sendo herói na Cidade
+XB1_Presence_03	Sendo herói na Casa "Maluca"
+XB1_Presence_04	Sendo herói no Ferro-Velho
+XB1_Presence_05	Sendo herói na Colmeia da Rainha Abelha
+XB1_Presence_06	Sendo herói no Cânion
+XB1_Presence_07	Sendo herói no Tornado

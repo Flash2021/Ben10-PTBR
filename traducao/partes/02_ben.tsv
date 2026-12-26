@@ -1,0 +1,87 @@
+Ben_CombatStart_01	Xi, lá vêm eles!
+Ben_CombatStart_02	Lá vem!
+Ben_CombatStart_03	Eu acabo com vocês com dez aliens amarrados nas costas do relógio!
+Ben_CombatEnd_01	Nem precisei de alien!
+Ben_CombatEnd_02	Talento.
+Ben_CombatEnd_03	Sou bom ou não sou?
+Ben_LastChance_01	<Gemido> Tenho que pegar leve…
+Ben_LastChance_02	Argh… isso não é bom!
+Ben_LastChance_03	Isso NÃO está indo bem.
+Ben_LastChance_04	Tá, eu tô começando a… AI!
+Ben_LastChance_05	Isso é… <ofegante> …o melhor que você tem?
+Ben_LastChance_06	Você… <ofegante> …vai me pagar!
+Ben_LastChance_07	Já… argh… cansou?
+Ben_LastChance_08	Isso tá feio…
+Ben_LastChance_09	Isso tá começando a doer…
+Ben_LastChance_10	Qual é! Para com isso de uma vez!
+Ben_Counter_01	Rá! Errou!
+Ben_Counter_02	Lento demais!
+Ben_Counter_03	Toma de volta!
+Ben_Block_01	Ufa! Essa foi por pouco!
+Ben_Block_02	Opa! Essa eu não vi vindo!
+Ben_Block_03	Uau… quase me pegou!
+Ben_Death_01	Isso é muito chato.
+Ben_Death_02	Ah, qual é!
+Ben_Death_03	Talento… argh.
+Ben_IsHit_06	Ai!
+Ben_IsHit_07	Ei!
+Ben_IsHit_08	Para!
+Ben_IsHit_09	Já chega!
+Ben_IsHit_10	Ui!
+Ben_Fritz_01	Hã?
+Ben_Fritz_02	Quê?
+Ben_Fritz_03	Ah, qual é!
+Ben_Fritz_04	De novo, não!
+Ben_UltReady_01	Supremo pronto!
+Ben_UltReady_02	Pronto pra virar Supremo!
+Ben_UltReady_03	É hora do Supremo!
+Ben_FinalHit_01	E… acabou pra você.
+Ben_FinalHit_02	Você acabou de levar uma surra de uma criança!
+Ben_FinalHit_03	Ben um, vilão zero.
+Ben_NeedAlien_01	Acho melhor eu tentar um dos meus aliens.
+Ben_NeedAlien_02	Acho que é hora do herói… ALIENÍGENA…
+Ben_NeedAlien_03	Algumas coisas são bem mais fáceis quando você é um alien…
+Ben_FallRespawn_01	Tá, então não é por aí…
+Ben_FallRespawn_02	O primeiro passo é o mais difícil…
+Ben_FallRespawn_03	Eeeeee… voltamos.
+Ben_Checkpoint_01	Parece que estou no caminho certo.
+Ben_Checkpoint_02	No rumo certo? Confere.
+Ben_Checkpoint_03	Com certeza estou no caminho certo.
+Ben_OmnitrixFritz_01	Ah, qual é, o que está acontecendo com essa coisa?
+Ben_Idle_01	Cadê as cartas de Sumô Slammer quando a gente precisa delas?
+Ben_Idle_02	Que divertido. Só que não.
+Ben_Idle_03	Se eu quisesse ficar sem fazer nada, tinha ficado na Lata Velha…
+Ben_CardCollect_01	Maneiro! Essa eu não tinha!
+Ben_HealthCollect_01	Eu tava precisando disso!
+Ben_HealthCollect_02	Ufa! Assim é melhor!
+Ben_HealthCollect_03	Já estou me sentindo melhor!
+Ben_TutoriaFourArmsChange_01	Por mais incrível que eu seja, lutar como eu mesmo é sem graça. Conheço um jeito de deixar isso quatro vezes mais divertido!
+Ben_CounterHint_01	Vamos ver quantos contra-ataques eu consigo fazer.
+Ben_BlockHint_01	Quantos ataques será que eu consigo bloquear?
+Ben_ComboHint_01	Começar a bater e não parar mais… esse é o meu lema.
+Ben_NoDamageHint_01	Não vou deixar eles encostarem um dedo em mim!
+Ben_WinFastHint_01	Vamos acabar logo com isso!
+Ben_InspectTent_01	Muito melhor do que gastar seis meses de mesada numa barraca nova.
+Ben_InspectTent_02	O Zombozo não vai precisar daquela barraca pra onde ele vai.
+Ben_InspectTent_03	Acho que o Vovô Max vai gostar mais dessa do que da outra barraca dele.
+Ben_InspectCamera_01	Dava pra filmar um filme de ação irado com essa belezinha…
+Ben_InspectCamera_02	Estou MUITO pronto pro meu close…
+Ben_InspectCamera_03	Ei… e se eu começasse meu próprio programa de entrevistas? "A Força Alienígena de Ben Tennyson!" Título provisório.
+Ben_InspectLightningRod_01	Eu não ia querer ficar muito perto disso numa tempestade…
+Ben_InspectLightningRod_02	Muita gente acharia um para-raios uma lembrancinha esquisita. Eu não.
+Ben_InspectLightningRod_03	Dava pra usar isso como estaca de barraca. Ou taco de beisebol. Ou, sei lá… como para-raios.
+Ben_InspectGeneric_01	Hum-hum. É.
+Ben_InspectGeneric_02	Até que é legal. Acho.
+Ben_InspectGeneric_03	Coisa nunca é demais.
+Ben_Hello_01	Ei!
+Ben_Hello_02	E aí?
+Ben_Hello_03	Como é que vai?
+Ben_Goodbye_01	Até mais!
+Ben_Goodbye_02	Falou!
+Ben_Goodbye_03	Tchau!
+Ben_Yes_01	Sim.
+Ben_Yes_02	Aham!
+Ben_Yes_03	Uhum.
+Ben_No_01	Não.
+Ben_No_02	Nem!
+Ben_No_03	Nã-não.

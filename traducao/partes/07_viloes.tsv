@@ -1,0 +1,151 @@
+Zombozo_Taunt_01	E aí, já está se divertindo?
+Zombozo_Taunt_02	Isso é uma EXPLOSÃO de alegria!
+Zombozo_Taunt_03	Você está pelo menos tentando ganhar?
+Zombozo_Cheer_01	Uuuh! Essa vai deixar marca!
+Zombozo_Cheer_02	Bum! Rá rá rá!
+Zombozo_Cheer_03	Na mosca!
+Zombozo_Frustrated_01	Fica parado!
+Zombozo_Frustrated_02	Aaaargh!
+Zombozo_Frustrated_03	Quero jogar de novo!
+Zombozo_Frustrated_04	Grrrr!
+Zombozo_Frustrated_05	NÃO!!!!!
+Zombozo_Activate_01	Vamos, vamos, VAMOS!
+Zombozo_Activate_02	Canhão idiota, eu devia…
+Zombozo_Activate_03	Qual é o SEU problema?
+Zombozo_PhaseSwitch_01	Você não está jogando limpo!
+Zombozo_PhaseSwitch_02	Eu exijo que você pare de ganhar!
+Zombozo_PhaseSwitch_03	Isso não tem mais graça!
+Zombozo_Victory_01	Apesar das aparências, eu não estou de palhaçada.
+Zombozo_Victory_02	Obrigado por jogar.
+Zombozo_Victory_03	A vida no circo é assim, garoto.
+Zombozo_IsHit_04	Ai!
+Zombozo_IsHit_05	Para com isso!
+QueenBee_OpeningLine_01	Esta surra violenta está sendo gravada diante de uma plateia ao vivo!
+QueenBee_Fans_01	Liguem os ventiladores!
+QueenBee_Fans_02	Ventiladores ligados!
+QueenBee_Fans_03	Ventiladores no máximo!
+QueenBee_Curtains_01	Cortinas!
+QueenBee_Curtains_02	Fechem as cortinas!
+QueenBee_Curtains_03	Cortinas… agora!
+QueenBee_BigBomb_01	Fogo na colmeia!
+QueenBee_BigBomb_02	Lá vai!
+QueenBee_BigBomb_03	Pega!
+QueenBee_Frustrated_01	Isso não está no roteiro!
+QueenBee_Frustrated_02	Você está estragando a minha grande cena!
+QueenBee_Frustrated_03	Para de zumbir no meu ouvido!
+QueenBee_Frustrated_04	Aaargh!
+QueenBee_Frustrated_05	Grrrrr!
+QueenBee_DoItMyself_01	Idiotas! Eu mesma cuido dele!
+QueenBee_DoItMyself_02	Argh! Pra que eu pago essa mixaria pra vocês?
+QueenBee_DoItMyself_03	<suspiro> Se quer uma coisa bem-feita...
+QueenBee_Taunt_01	Continua! É ótimo pra audiência!
+QueenBee_Taunt_02	Sinto cheiro de contrato de reprise!
+QueenBee_Taunt_03	Melhor. Programa. DA HISTÓRIA!
+QueenBee_CallMinions_01	Zangões! A postos!
+QueenBee_CallMinions_02	Estão esperando o quê? Peguem ele!
+QueenBee_CallMinions_03	Entrem lá e lutem, seus tontos!
+QueenBee_Victory_01	Eeeeeee… corta.
+QueenBee_Victory_02	Você nunca mais vai trabalhar nesta cidade.
+QueenBee_Victory_03	Sinto muito, mas o seu programa foi cancelado.
+QueenBee_IsHit_04	Ai! Minha audiência!
+QueenBee_IsHit_05	Para com isso!
+WHPrime_Taunt_01	Você está sendo provocado. Pronto.
+WHPrime_Taunt_02	Eu me gabaria da minha destreza, mas os Cabeças-do-Tempo não se gabam.
+WHPrime_Taunt_03	Minha sub-rotina de sucesso indica que uma provocação é adequada neste momento.
+WHPrime_RArm_Destroyed_01	Ai. Meu braço.
+WHPrime_RArm_Destroyed_02	Braço direito inoperante.
+WHPrime_LArm_Destroyed_01	Fui desarmado.
+WHPrime_LArm_Destroyed_02	Braço esquerdo destruído.
+WHPrime_ChestDamaged_01	Lesão na parte superior do corpo detectada.
+WHPrime_ChestDamaged_02	Se eu sentisse dor, sentiria agora no peito.
+WHPrime_ChestDamaged_03	Minha área peitoral foi comprometida.
+WHPrime_ChestDestroyed_01	Falha no peito. Canhão desativado.
+WHPrime_ChestDestroyed_02	Sistemas do peito desligados.
+WHPrime_ChestDestroyed_03	Peito destruído. Meu coração ficaria partido se eu tivesse coração. Mas não tenho.
+WHPrime_HeadDamaged_01	Estou encarando meia derrota.
+WHPrime_HeadDamaged_02	Defeito detectado na região craniana.
+WHPrime_HeadDamaged_03	Calculo que isso vai deixar marca.
+WHPrime_Defeated_01	Deve ser isto que se sente na derrota. Eu não saberia dizer.
+WHPrime_Defeated_02	Fracassar não é uma opção. Ah. Espere.
+WHPrime_Defeated_03	Isto vai anular a minha garantia.
+WHPrime_Victory_01	Eu me deleitaria com o meu sucesso se eu me deleitasse. O que não faço.
+WHPrime_Victory_02	Se eu me vangloriasse, o que não faço, estaria me vangloriando agora.
+WHPrime_Victory_03	Inserir aqui frase adequada de superioridade robótica e/ou trocadilho de vitória.
+CPJuggler_Taunt_02	Vem me pegar!
+CPJuggler_Taunt_03	Só isso?
+CPJuggler_IsHit_04	Ai!
+CPJuggler_IsHit_05	Ei!
+CPJuggler_IncomingUltimate_04	UAU!
+CPJuggler_IncomingUltimate_05	Caramba!
+Tweedledee_Taunt_01	Olha só esse palhaço!
+Tweedledee_Taunt_02	Rã rã rá rá rá!
+Tweedledee_Taunt_03	Vem que tem!
+Tweedledee_IsHit_04	Ui!
+Tweedledee_IsHit_05	Uff!
+Tweedledee_Attack_05	Hora da marretada!
+Tweedledee_IncomingUltimate_04	OPA!
+Tweedledee_IncomingUltimate_05	SOCORRO!
+CBoxer_Taunt_01	Vem cá!
+CBoxer_Taunt_02	Levanta esses punhos!
+CBoxer_IsHit_04	Dodói!
+CBoxer_IsHit_05	Uiii!
+CBoxer_IncomingUltimate_04	CREDO!
+CBoxer_IncomingUltimate_05	SEGURA, PEÃO!
+BGSpider_Taunt_02	Muitos braços e muito perigo!
+BGSpider_Taunt_03	Eu tenho perna de vantagem sobre você…
+BGSpider_IsHit_04	Aiii!
+BGSpider_IsHit_05	Argh!
+BGSpider_IncomingUltimate_04	Xi.
+BGSpider_IncomingUltimate_05	Ai, caramba.
+BGBee_Taunt_01	Flutuo como borboleta e ferroo como… eu!
+BGBee_Taunt_02	Vou deixar o meu ponto bem afiado…
+BGBee_IsHit_04	Droga!
+BGBee_IsHit_05	Ai!
+BGBee_Attack_05	Ferroada!
+BGBee_Defeated_05	Cortaram meu zumbido!
+BGBee_IncomingUltimate_04	Iiih!
+BGBee_IncomingUltimate_05	Caramba!
+BGScorpion_Taunt_02	Sinta o meu ferrão!
+BGScorpion_Taunt_03	Você não tem nada!
+BGScorpion_IsHit_04	Meu rabo!
+BGScorpion_IsHit_05	Ui!
+BGScorpion_IncomingUltimate_04	Iiii!
+BGScorpion_IncomingUltimate_05	Aaargh!
+WHRain_Taunt_01	Inserir provocação aqui.
+WHRain_Taunt_02	Não fui programado para provocar.
+WHRain_Taunt_03	Eu riria se eu risse. Mas não rio.
+WHRain_IsHit_01	Golpe registrado.
+WHRain_IsHit_02	Ai.
+WHRain_IsHit_03	Argh.
+WHRain_IsHit_04	Uff.
+WHRain_IsHit_05	Ui.
+WHRain_Attack_05	Ataque ativado.
+WHRain_Defeated_01	Desativado.
+WHRain_IncomingUltimate_04	Opa.
+WHRain_IncomingUltimate_05	Uau.
+WHLightning_Taunt_01	Sub-rotina de provocação ativada.
+WHLightning_Taunt_02	Eu faria um trocadilho chocante se eu fizesse trocadilhos. Mas não faço.
+WHLightning_Taunt_03	Rá. Rá. Rá.
+WHLightning_IsHit_01	Impacto detectado.
+WHLightning_IsHit_02	Argh.
+WHLightning_IsHit_03	Ui.
+WHLightning_IsHit_04	Dodói.
+WHLightning_IsHit_05	Ai.
+WHLightning_Attack_01	Atacando…
+WHLightning_Attack_02	Zap.
+WHLightning_Defeated_01	Unidade destruída.
+WHLightning_IncomingUltimate_04	Perigo detectado.
+WHLightning_IncomingUltimate_05	Ah, não.
+WHWind_Taunt_01	Tentando resposta espirituosa sobre vento…
+WHWind_Taunt_02	Eu provocaria se eu provocasse. O que não faço.
+WHWind_Taunt_03	Ativar risada maligna. Muahahá.
+WHWind_IsHit_01	Impacto registrado.
+WHWind_IsHit_02	Argh.
+WHWind_IsHit_03	Uff.
+WHWind_IsHit_04	Ui.
+WHWind_IsHit_05	Ai.
+WHWind_Attack_01	Ativando ataque.
+WHWind_Attack_02	Soprando…
+WHWind_Defeated_01	Queimei um fusível…
+WHWind_IncomingUltimate_04	Xi.
+WHWind_IncomingUltimate_05	Nada bom.
